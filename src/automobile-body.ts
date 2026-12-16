@@ -751,10 +751,6 @@ export function frontDoor(g:Build,c:Car,s:number){
   const mirror=markTrim(g)
   wingMirror(g,c,s)
   mirror(s)
-  if(c.patrol){
-    const d=g.at(s*(W+.005),0,.204,s*half)
-    d.sign(0,.417,.005,.611,.17,'学园巡逻',0xfff4d5,-1,'plate')
-  }
   if(mini){
     const d=g.at(s*(W+.003),.561,.387,s*half)
     panel(d,0,0,.003,.176,.049,.01,.012,c.trim)
@@ -928,7 +924,6 @@ function simple(g:Build,c:Car,display=false){
       g.quad(b(s),q(s),[s*t,1.429,-.533],[s*(W-.085),.85,-.987],tone,K.car)
       if(patrol){
         const door=g.at(s*(W+.006),.502,.041,s*half)
-        door.sign(0,-.082,0,.716,.164,'学园巡逻',0xfff4d5,-1,'plate')
         door.box(0,-.177,0,1.478,.039,.015,ivory)
       }
     }

@@ -11,6 +11,7 @@ uniform float aaMode;
 uniform float motionScale;
 uniform float wetness;
 uniform mat4 cameraWorld;
+uniform vec4 burstLight;
 uniform vec3 subject;
 uniform vec3 soleL;
 uniform vec3 soleR;
@@ -315,7 +316,11 @@ void main(){
   if(artTag!=0.&&ortho<.5){
     c=reflectedDetail(c,materialID,uv,d,z,l,r,b,t,1.-smoothstep(.17,1.3,coc));
   }
-  if(driving>.5&&any(notEqual(lampStrength,vec4(0.)))&&ortho<.5&&z<42.){
+  // Reuse scene depth and the lamp receiver normal. The idle path
+  // needs no additional texture samples, light passes or render targets.
+  bool headlightsOn=driving>.5&&any(notEqual(lampStrength,vec4(0.)))&&z<42.;
+  bool flashOn=burstLight.w>.001&&abs(dot(cameraWorld[2].xyz,cameraWorld[3].xyz-burstLight.xyz)-z)<6.;
+  if((headlightsOn||flashOn)&&ortho<.5&&depth<1.){
     // The four depth taps used for contour ink also recover the receiver
     // plane. Use the side least likely to span a kerb, windscreen or railing.
     vec3 view=vec3((uv*2.-1.)*tangent,-1.);
@@ -325,12 +330,22 @@ void main(){
     vec3 dx=abs(r-z)<abs(l-z)?tx*r+view*(r-z):tx*l+view*(z-l);
     vec3 dy=abs(t-z)<abs(b-z)?ty*t+view*(t-z):ty*b+view*(z-b);
     vec3 n=mat3(cameraWorld)*normalize(cross(dx,dy));
-    vec3 ray=mat3(cameraWorld)*normalize(view);
-    vec3 pigment=clamp(c*(1.+night*.72),.086,.931);
-    float film=wetness*smoothstep(.45,.949,n.y);
-    vec3 spot=vehicleIllumination(p,n,reflect(ray,n),pigment,.664-film*.424,film);
-    spot=mix(spot,vec3(.973,.879,.731)*luma(spot),artWeight(7.));
-    c+=spot*(.313+.641*night+.263*dusk+.117*cloudCover);
+    if(flashOn){
+      vec3 toward=burstLight.xyz-p;
+      float d2=dot(toward,toward);
+      float receiver=max(0.,dot(n,toward)*inversesqrt(.012+d2));
+      float energy=max(0.,1.-d2/36.);
+      float power=burstLight.w*energy*energy*receiver/(1.+.31*d2);
+      c+=vec3(1.,.52,.145)*(.35+min(c,vec3(.75)))*power*(1.24+.52*night);
+    }
+    if(headlightsOn){
+      vec3 ray=mat3(cameraWorld)*normalize(view);
+      vec3 pigment=clamp(c*(1.+night*.72),.086,.931);
+      float film=wetness*smoothstep(.45,.949,n.y);
+      vec3 spot=vehicleIllumination(p,n,reflect(ray,n),pigment,.664-film*.424,film);
+      spot=mix(spot,vec3(.973,.879,.731)*luma(spot),artWeight(7.));
+      c+=spot*(.313+.641*night+.263*dusk+.117*cloudCover);
+    }
   }
   vec4 delta=(vec4(l,r,b,t)-z)/max(z,.01);
   vec4 jump=abs(delta);

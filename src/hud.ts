@@ -14,7 +14,6 @@ import {
 } from './sandbox-panel'
 import type {DriverView} from './contracts'
 import {clamp} from './math'
-import {bytes} from './resources'
 import {JobPanel,jobBoard,type JobSection} from './job-ui'
 import {adjustPalette,clickPalette,paletteKey,palettePanel,paletteBar} from './palette-ui'
 import type {Bulletin,RunView,Finish} from './challenges'
@@ -697,7 +696,8 @@ export class Hud {
       html='<div class="two home-places">'+button('phone','校园手机'+key('N'),'sandbox','main')+button('phone','活动与委托'+key('J'),'flag','jobs')+'</div>'+
         '<div class="two home-places">'+button('map','学院地图'+key('M'),'map')+button('photo','自由摄影'+key('P'),'photo')+'</div>'+
         '<button data-go="jobs" class="route-link">'+icon('flag')+'<span>'+task+'</span><b>查看任务</b>'+icon('arrow')+'</button>'+
-        saves(opt)
+        saves(opt)+
+        '<a class="project-link" href="https://github.com/yiyue-bapig/Grand-Theft-Blue-Archive" target="_blank" rel="noopener noreferrer" aria-label="在新标签页打开 GitHub 项目仓库">GitHub<span aria-hidden="true">↗</span></a>'
     }
     if(this.tab==='garage'){
       html='<div class="two home-places">'+button('phone','车行与改装','sedan','workshop')+button('phone','轻骑与租船','map','bikes')+'</div>'+group('选择载具',vehicles(true)+
@@ -751,26 +751,19 @@ export class Hud {
       }
     }
     if(this.tab==='tuning')this.updateRenderSize()
-    if(this.tab==='home'){
-      const details=document.createElement('details'),title=document.createElement('summary')
-      details.className='recording-credits'
-      title.textContent='制作人员与第三方许可'
-      details.append(title)
-      details.ontoggle=async()=>{
-        if(!details.open||details.querySelector('pre'))return
-        const list=document.createElement('pre')
-        details.append(list)
-        list.tabIndex=0
-        list.setAttribute('aria-label','项目与素材来源')
-        const embedded=document.getElementById('campus-credits')?.textContent
-        if(embedded){list.textContent=embedded.trim();return}
-        try{
-          const parts=await Promise.all(['local/credits.txt','sound/credits.txt'].map(async name=>
-            new TextDecoder().decode(await bytes(name))))
-          list.textContent=parts.join('\n\n')
-        }catch{list.textContent='暂时无法读取制作说明。'}
+    if(this.tab==='keys'&&document.getElementById('campus-credits')){
+      const link=document.createElement('a')
+      link.className='project-link'
+      link.textContent='下载离线许可与署名'
+      link.download='Grand-Theft-Blue-Archive-credits.txt'
+      link.href='#campus-credits'
+      link.onclick=()=>{
+        const text=document.getElementById('campus-credits')!.textContent!
+        const url=URL.createObjectURL(new Blob([text],{type:'text/plain;charset=utf-8'}))
+        link.href=url
+        setTimeout(()=>URL.revokeObjectURL(url),2000)
       }
-      this.content.append(details)
+      this.content.append(link)
     }
   }
   update(area:string,hour:number,stars:number,car:DriverView|null,prompt:string,promptKey:string,perf:string){

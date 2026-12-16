@@ -129,6 +129,7 @@ export class Game {
       }
       this.sound.cue(k,p,v)
       this.live?.call('cue',k,p,v)
+      if(k==='gearBlast'&&p)this.live?.call('world:shock',p,.93)
       this.fx.cue(k,p,v)
       const effect=k==='palmHit'?'punchHit':k==='kickHit'?'punchHeavy':k==='pushHit'?((v??0)>.9?'punchHeavy':'punchHit'):k
       this.actionFX.cue(effect,p,v)
@@ -139,7 +140,8 @@ export class Game {
       if(k==='alight'&&p)this.life?.depart(p,v??0,undefined,driverLook)
     }
     this.life=new StreetLife(city,cue)
-    this.life.onPlayerConflict=(guard,target)=>this.live?.call('heat:incident',guard?'干扰玄龙门执勤':'街头冲突',guard?1.5:1,target)
+    this.life.onPlayerConflict=(guard,target,blast)=>this.live?.call('heat:incident',
+      blast?'爆炸伤人':guard?'干扰玄龙门执勤':'街头冲突',guard?1.5:1,target,blast)
     this.walker=new Walker(city,cue)
     this.nitro=new Nitro(cue)
     this.combat=new Combat(city,this.walker,this.life,cue)
@@ -1074,6 +1076,7 @@ export class Game {
       this.lens.hurt=max(this.combat.hurt,this.damage.shake)
       this.lens.opponent=this.combat.active&&!this.equipment.style?this.combat.target?.pos??null:null
       this.lens.update(dt,this.elapsed,this.walker,this.view)
+      if(this.input.panel==='play')this.equipment.fx.jolt(this.elapsed,this.lens.shake)
       this.render(worldRuns(this.input.panel)?scaled:0,frameDelta)
       this.counter++
       if(now-this.perfTime>600){

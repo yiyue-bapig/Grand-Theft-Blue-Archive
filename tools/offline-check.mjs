@@ -62,10 +62,15 @@ try{
         }
         g.sound.unlock()
         g.mode('menu','home')
-        document.querySelector('.recording-credits summary').click()
+        const link=document.querySelector('#paper a.project-link')
+        if(link?.href!=='https://github.com/yiyue-bapig/Grand-Theft-Blue-Archive'||
+           link.target!=='_blank'||!link.relList.contains('noopener')||!link.getClientRects().length||
+           document.querySelector('#paper .recording-credits'))throw Error('Roam menu project link')
+        document.querySelector('#paper [data-tab="keys"]').click()
+        if(!document.querySelector('#paper a[download="Grand-Theft-Blue-Archive-credits.txt"]'))throw Error('Offline notices link')
         const bank=g.sound.recordings
         await bank.ready
-        const text=document.querySelector('.recording-credits pre')?.textContent||''
+        const text=document.querySelector('#campus-credits')?.textContent||''
         const notices=['Apache-2.0','ASSETS_LICENSE.md','CC-BY-3.0','Poly Haven','MIT License'].every(t=>text.includes(t))
         g.mode('play')
         return {tier:s.quality,profile:window.__shScene?.detail,districts:city.spots.length,sounds:bank.buffers.size,failures:bank.failures,notices,

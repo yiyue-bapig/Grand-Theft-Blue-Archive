@@ -13,6 +13,8 @@ export type FightPose={
   move:'ready'|Strike|'guard'|'dodge'|'hit'|'down'|'rise'
   phase:number;side:number;weight:number
 }
+// Shared by all confirmed NPC contacts in one player-caused event.
+export type BlastReport={counted:boolean}
 export interface Combatant {
   pos:T.Vector3;yaw:number;hp:number;down:boolean;angry:boolean;style:number;windup?:number
   readonly isPatrolMember?:boolean

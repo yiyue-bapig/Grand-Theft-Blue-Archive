@@ -5,7 +5,7 @@ import {sat} from './math'
 // Screen-facing marks, thin strokes in space, and stamps on a real surface
 // all share a depth-tested draw. Only the brief hot centres add light.
 export const Mark={
-  speed:0,flash:1,smoke:2,chip:3,spark:4,water:5,crack:6,drop:7,leaf:8,sliver:9,burst:10
+  speed:0,flash:1,smoke:2,chip:3,spark:4,water:5,crack:6,drop:7,leaf:8,sliver:9,burst:10,plume:11,glow:12,char:13
 } as const
 const vertex=`
 attribute vec4 center;
@@ -41,7 +41,7 @@ void main(){
     pixel=2.*invHeight*max(.072,-eye.z)/projectionMatrix[1][1];
     float width=min(max(shape.x,(kind==0?1.22:1.05)*pixel),.014*pixel/invHeight);
     eye+=normalize(side)*q.y*width;
-  }else if(kind==5||kind==6){
+  }else if(kind==5||kind==6||kind==13){
     eye+=mat3(viewMatrix)*(axis.xyz*q.x+shape.xyz*q.y);
   }else{
     float c=cos(axis.z),s=sin(axis.z);
@@ -55,7 +55,7 @@ void main(){
     eye.xy+=mat2(c,s,-s,c)*local;
   }
   alpha*=smoothstep(.06,.33,-eye.z);
-  bool hot=kind==0||kind==1||kind==4||kind==10;
+  bool hot=kind==0||kind==1||kind==4||kind==10||kind==11||kind==12;
   vec3 light=hot?vec3(1.):mix(vec3(1.),mix(ambientTint,highTint,.63),kind==2?.63:.78);
   shade=vec4(ink.rgb*light,alpha);
   gl_Position=projectionMatrix*vec4(eye,1.);
@@ -116,6 +116,36 @@ void main(){
     color=mix(color,vec3(1.,.988,.942),1.-smoothstep(.09,.63,r));
     opacity=(1.-smoothstep(.13,.82,r))*(.82+.18*curl);
     cover=.65+.15*curl;
+  }else if(kind==11){
+    // Advect the lobes continuously. Each hot pocket darkens in place
+    // instead of dissolving from an orange disc to unrelated smoke.
+    vec2 uv=q*3.45+vec2(seed*15.7,seed*23.1-age*4.3);
+    vec2 warp=texture2D(windNoise,(uv*.61+vec2(.75*age,0.))/256.).rg-.5;
+    uv+=warp*1.96;
+    float a=grain(uv);
+    float b=grain(uv*2.39+vec2(age*1.2,-age*1.7));
+    float c=grain(uv*5.8+age*2.7);
+    float curl=(a-.5)*.54+(b-.5)*.29+(c-.5)*.17;
+    float r=length(q)+.53*curl;
+    float volume=(1.-smoothstep(.52,.94,r))*(1.-smoothstep(.86,1.,length(q)));
+    float heat=clamp(1.38-age*3.26-r*.67+curl*1.21,0.,1.);
+    float crest=clamp(.42+q.y*.46-q.x*.16+curl*.53,0.,1.);
+    vec3 ash=mix(vec3(.093,.083,.082),vec3(.51,.493,.477),crest*(.67+.33*crest));
+    ash*=mix(vec3(.68),shade.rgb,.78);
+    vec3 ember=mix(vec3(.37,.048,.009),vec3(1.,.275,.023),smoothstep(.0,.47,heat));
+    ember=mix(ember,vec3(1.33,.9,.28),smoothstep(.39,.86,heat));
+    ember=mix(ember,vec3(1.44,1.32,.89),smoothstep(.78,1.,heat));
+    color=mix(ash,ember,smoothstep(.0,.29,heat));
+    opacity=volume*(.87+.13*a)*(1.-.38*smoothstep(.41,.99,age));
+    cover=1.-.17*heat;
+  }else if(kind==12){
+    float r=dot(q,q);
+    opacity=exp(-4.8*r)*(1.-smoothstep(.48,1.,r));
+    cover=.085;
+  }else if(kind==13){
+    float r=length(q);
+    float n=grain(q*5.+seed*13.)*.7+.3*grain(q*19.+seed);
+    opacity=(1.-smoothstep(.19,.92,r+.38*(n-.5)))*(.6+.4*n)*(1.-smoothstep(.84,1.,r));
   }else if(kind==2){
     vec2 p=q;
     vec2 loc=p*3.6+vec2(seed*27.,seed*13.-age*.89);

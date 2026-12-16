@@ -3,6 +3,7 @@ import type {City} from './city'
 import {WATER} from './render'
 import {abs,atan2,clamp,cos,max,min,random,sin,smooth,TAU,vec} from './math'
 import {Mark,PulseDraw} from './world-pulse-draw'
+import {BlastVisuals} from './blast-visuals'
 import {GroundDust} from './world-pulse-dust'
 import {media,medium,paintPatch,type PaintPatch,type PulseSurface} from './world-pulse-surface'
 import {wideImpact} from './gear-profile'
@@ -30,7 +31,7 @@ export type PulseEntry={
   a:T.Vector3;b:T.Vector3;time:number;style:number;span:number;hit:boolean;own:boolean;seed:number
   delay:number;surface:PulseSurface;len:number;floor:number;angle:number;wave:boolean
   dir:T.Vector3;side:T.Vector3;up:T.Vector3;patch:PaintPatch|null;bits:Mote[]
-  dust?:GroundDust
+  vehicle:boolean;dust?:GroundDust
 }
 
 function flecks(surface:PulseSurface,style:number,seed:number):Mote[]{
@@ -59,6 +60,7 @@ function flecks(surface:PulseSurface,style:number,seed:number):Mote[]{
 export class WorldPulses{
   readonly entries:PulseEntry[]=[]
   private draw:PulseDraw
+  private blast:BlastVisuals
   private seed=0
   private right=vec()
   private up=vec()
@@ -67,10 +69,14 @@ export class WorldPulses{
   private wind=0
   constructor(private city:City){
     this.draw=new PulseDraw(city)
+    this.blast=new BlastVisuals(city,this.draw)
+  }
+  jolt(t:number,amount:number){
+    this.blast.jolt(this.entries,t,amount)
   }
   get n(){return this.draw.count}
   get mesh(){return this.draw.mesh}
-  show(a:T.Vector3,b:T.Vector3,t:number,style:number,hit:boolean,own:boolean,surface='stone'){
+  show(a:T.Vector3,b:T.Vector3,t:number,style:number,hit:boolean,own:boolean,surface='stone',vehicle=false){
     const len=a.distanceTo(b)
     if(!styles[style]||!style||!Number.isFinite(len+t)||len<.05)return
     const delay=effectDelay(a,b,style)
@@ -85,13 +91,14 @@ export class WorldPulses{
     const support=this.city.space.ground(b.x,b.z,b.y+.047,undefined,false)
     if(kind==='water'&&abs(at.y-WATER)<.26)at.y=WATER
     const floor=kind==='water'?at.y:max(WATER,min(b.y,support.height))
-    const patch=media[kind].scar?paintPatch(this.city,at,angle,.156*styles[style].scale):null
-    const span=delay+(patch?style===5?3.6:2.54:style===5?1.56:kind==='air'?.41:kind==='water'?.91:1.02)
+    const patch=media[kind].scar?paintPatch(this.city,at,angle,style===5?1.46:.156*styles[style].scale):null
+    const span=delay+(style===5?(patch?6.5:kind==='air'||kind==='water'||vehicle?1.56:3.42):patch?2.54:kind==='air'?.41:kind==='water'?.91:1.02)
     if(this.entries.length>=72)this.entries.shift()
     this.entries.push({a:a.clone(),b:at,time:t,style,span,hit,own,seed,delay,surface:kind,len,
-      floor,angle,wave:false,dir,side,up,patch,bits:flecks(kind,style,seed)})
+      floor,angle,vehicle,wave:false,dir,side,up,patch,bits:flecks(kind,style,seed)})
   }
   clear(){
+    this.blast.reset()
     this.entries.length=0
     this.draw.count=0
     this.draw.commit()
@@ -102,7 +109,9 @@ export class WorldPulses{
     if(age<-.000001)return
     if(patch?.body.active){
       const fade=1-smooth(.44,1,age/(e.span-e.delay))
-      this.draw.stamp(Mark.crack,patch.center,patch.across,patch.along,patch.radius,
+      if(style===5)this.draw.stamp(Mark.char,patch.center,patch.across,patch.along,patch.radius,
+        0x241915,.82*fade,angle)
+      this.draw.stamp(Mark.crack,patch.center,patch.across,patch.along,patch.radius*(style===5?.64:1),
         media[surface].scar,.73*fade,angle)
     }
     if(surface!=='water'){
@@ -146,20 +155,8 @@ export class WorldPulses{
       }
     }
     if(wide){
-      // Soft, separated puffs stay behind in world space. Their ages are
-      // tied to the effect clock, so pausing a photo freezes every curl.
-      const count=clamp(Math.ceil(e.len*.58),4,23)
-      for(let j=1;j<count;j++){
-        const f=j/count,k=(t-f*delay)/.42
-        if(k<0||k>=1)continue
-        const seed=angle+j*1.764
-        const r=(.061+.167*k)*(.92+.16*cos(seed))
-        this.p.lerpVectors(a,b,f).addScaledVector(side,r*.46*sin(seed+k))
-        this.p.x+=.17*this.wind*k
-        this.p.y+=r*.36*cos(seed)+.19*k
-        this.draw.face(Mark.smoke,this.p,r,r*.94,.32*sin(seed),j%2?0xb0aeaa:0x8d9090,
-          .34*(1-k)*smooth(0,.14,f),seed,k,.056)
-      }
+      this.blast.trail(e,t,this.wind)
+      if(!water)return
     }
     const age=t-delay
     if(age<-.000001||surface==='air'&&!wide)return
@@ -231,22 +228,19 @@ export class WorldPulses{
   }
   private scatter(e:PulseEntry,t:number){
     const {b,style:s,dir,side,up,surface,bits,angle}=e
-    if(surface==='air'||t<-.000001||t>1.06)return
+    if(surface==='air'||t<-.000001)return
+    if(s===5)this.blast.render(e,max(0,t),this.wind)
+    if(t>1.06)return
     const wide=s===5,water=surface==='water',cloth=surface==='cloth'
     const scale=styles[s].scale
-    const blink=max(0,t)/(wide?.245:.109)
-    if(blink<1&&!water){
-      const hot=surface==='metal'||surface==='stone'||wide
-      const radius=(wide?.58:cloth?.103:.167*scale)*(1+.61*sin(blink*Math.PI))
-      const view=wide?.58+.42*smooth(.49,9,b.distanceToSquared(this.city.studio.camera.position)):1
-      const fade=(1-smooth(.16,1,blink))*(hot?.98:.68)*view
+    const blink=max(0,t)/.109
+    if(!wide&&blink<1&&!water){
+      const hot=surface==='metal'||surface==='stone'
+      const radius=(cloth?.103:.167*scale)*(1+.61*sin(blink*Math.PI))
+      const fade=(1-smooth(.16,1,blink))*(hot?.98:.68)
       this.p.copy(b).addScaledVector(dir,-.039)
-      if(e.patch?.body.active)this.p.addScaledVector(e.patch.normal,radius*(wide?.52:.57))
-      this.draw.face(wide?Mark.burst:Mark.flash,this.p,radius,radius*.85,angle,hot?warm:0xf1ebd6,fade,angle,blink,.128)
-      if(wide){
-        this.p.y+=.23*radius
-        this.draw.face(Mark.burst,this.p,radius*.8,radius*1.19,angle+1.13,cream,fade*.64,angle+1,blink,.122)
-      }
+      if(e.patch?.body.active)this.p.addScaledVector(e.patch.normal,radius*.57)
+      this.draw.face(Mark.flash,this.p,radius,radius*.85,angle,hot?warm:0xf1ebd6,fade,angle,blink,.128)
     }
     for(const bit of bits){
       const f=max(0,t)/bit.life
@@ -276,6 +270,7 @@ export class WorldPulses{
   }
   update(t:number){
     const {camera,u}=this.city.studio
+    this.blast.reset()
     this.wind=u.windStrength.value
     this.right.set(1,0,0).applyQuaternion(camera.quaternion)
     this.up.set(0,1,0).applyQuaternion(camera.quaternion)

@@ -396,7 +396,7 @@ export class Studio {
         nearClip:{value:.1},farClip:{value:1800},night:this.u.night,dusk:this.u.dusk,ortho:this.u.viewMode,
         aaMode:{value:0},grade:{value:0},artInspect:{value:0},motionScale:{value:0},motionLimit:{value:.048*this.motionAmount},freezeMotion:{value:0},previousClip:{value:new T.Matrix4()},
         eyeShift:{value:new T.Vector4()},cloudCover:this.u.cloudCover,mist:this.u.mist,
-        cameraWorld:{value:this.camera.matrixWorld},wetness:this.u.wetness,...this.carLight.uniforms,
+        cameraWorld:{value:this.camera.matrixWorld},burstLight:{value:v4()},wetness:this.u.wetness,...this.carLight.uniforms,
         subtle:{value:1},edgePower:{value:1},frameTime:this.u.clockSec,sunPoint:{value:vec()},
         tangent:{value:new T.Vector2()},fullFx:{value:1},ambient:{value:this.screenAO.texture},
         bloom:{value:this.bloomBlur.texture},glow:{value:this.wideGlow.texture},bloomGain:{value:0},rain:this.u.rain,

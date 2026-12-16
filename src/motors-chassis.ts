@@ -261,6 +261,23 @@ export class Car implements DriverView {
     this.brake=false
     this.sync()
   }
+  // Use the same skid, suspension and traffic recovery as a side impact.
+  pushFromBurst(origin:Vector3,weight:number){
+    if(weight<.045||this.tumble||this.contactLock||this.wear.disabled||!this.body.active)return
+    const x=this.pos.x-origin.x,z=this.pos.z-origin.z,length=hypot(x,z)
+    if(length<.03)return
+    const nx=x/length,nz=z/length
+    const side=nx*this.body.c-nz*this.body.s,along=nx*this.body.s+nz*this.body.c
+    const force=weight*clamp(Math.sqrt(1460/this.spec.mass),.53,1.45)
+    this.wear.jolt(min(1,force),side*.81,along*.6)
+    if(force<.12)return
+    this.vel.x+=nx*force*5.4
+    this.vel.z+=nz*force*5.4
+    this.yawRate=clamp(this.yawRate+side*along*force*1.62,-2.3,2.3)
+    this.shock=max(this.shock,min(.76,.12+.57*force))
+    if(this.traffic)this.traffic.pause=max(this.traffic.pause,.31+this.shock)
+    if(force>.49)this.jump(.28*(force-.42)**2)
+  }
   takeDamage(loss:number,point:Vector3){
     if(this.wear.wrecked||loss<=0||!Number.isFinite(loss+point.x+point.y+point.z))return
     this.strike(point,min(1,.15+1.95*loss))

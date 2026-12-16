@@ -3,7 +3,7 @@ import { Euler,Frustum,Matrix4,Quaternion,Sphere,Vector4 } from 'three'
 import { compact } from './build-mode'
 import { WATER } from './render'
 import type { City, Walk } from './city'
-import type { CabinTarget, Combatant, DriverView, GameCue, Person, Strike } from './contracts'
+import type { BlastReport, CabinTarget, Combatant, DriverView, GameCue, Person, Strike } from './contracts'
 import type { Relics } from './relic'
 import { abs, angle, atan2, clamp, cos, damp, hypot, max, min, mix, random, sin, smooth, turn, vec, type XZ } from './math'
 import { Student, Wardrobe, pedestrianRange,patrolPose,clearPatrolPose,type ReferenceStyle } from './streetlife-model'
@@ -1418,7 +1418,7 @@ export class StreetLife {
   onCounter:(from:T.Vector3,power:number)=>void=()=>{}
   onVehicleContact:ContactCue=()=>{}
   onPlayerContact:ContactCue=()=>{}
-  onPlayerConflict?:(guard:boolean,target?:Combatant)=>boolean
+  onPlayerConflict?:(guard:boolean,target?:Combatant,blast?:BlastReport)=>boolean
   private traffic=new TrafficContacts()
   private readonly neighbors=new StreetCells<T.Vector3>(6)
   private readonly obstacles=new StreetCells<LooseItem>(8)
@@ -1788,13 +1788,16 @@ export class StreetLife {
     for(const cat of this.cats)cat.hear(at)
     if(helper)this.feedback('附近的护卫注意到了动静',helper.pos)
   }
-  private react(target:Combatant,from:T.Vector3,power:number,side:number,gear:boolean,move?:Strike){
+  private react(target:Combatant,from:T.Vector3,power:number,side:number,gear:boolean,move?:Strike,blast?:BlastReport){
+    // A delayed event can arrive after the player has jumped or boarded.
+    // Keep the target checks and peace mode independent of the player's pose.
+    if((!this.fightingAllowed&&!blast)||this.mode==='peace')return false
     if(target.cabin){
       const ok=this.reactInCar(target,from,power,side,gear,move)
-      if(ok)this.bystanders(target,true,this.onPlayerConflict?.(false,target))
+      if(ok)this.bystanders(target,true,this.onPlayerConflict?.(false,target,blast))
       return ok
     }
-    if(!this.fightingAllowed||this.mode==='peace'||!(target instanceof Pedestrian)||!this.targets.includes(target))return false
+    if(!(target instanceof Pedestrian)||!this.targets.includes(target))return false
     // Equipment already checked the ray to the actual contact point. A
     // second test against the target's feet would reject upper galleries.
     const distance=target.pos.distanceToSquared(from)
@@ -1802,7 +1805,7 @@ export class StreetLife {
       canTouchSeated(this.city.space,from,target,2.1):inReach(this.city.space,from,target.pos,2.1)))return false
     if(target.company){
       if(!target.company.patrol||target.doorAction||!target.receive(from,power,side,move,false))return false
-      this.onPlayerConflict?.(true,target)
+      this.onPlayerConflict?.(true,target,blast)
       return true
     }
     const kind=target.identity,chaos=this.mode==='chaos'
@@ -1810,7 +1813,7 @@ export class StreetLife {
       kind==='student'&&target.style!==2&&target.style!==5||kind==='driver'))
     const former=target.opponent
     if(!target.receive(from,power,side,move,answer&&target.mobile))return false
-    const pursuit=this.onPlayerConflict?.(kind==='guard',target)
+    const pursuit=this.onPlayerConflict?.(kind==='guard',target,blast)
     if(target.seatedWeight>0)target.holdRecovery(3.2)
     target.memory.alarmed(true,from,3.7)
     if(former)former.disengage()
@@ -1834,8 +1837,8 @@ export class StreetLife {
   strike(target:Combatant,from:T.Vector3,power:number,side:number,move?:Strike){
     return this.react(target,from,power,side,false,move)
   }
-  relicHit(target:Combatant,from:T.Vector3,power:number,side=1){
-    return this.react(target,from,power,side,true)
+  relicHit(target:Combatant,from:T.Vector3,power:number,side=1,blast?:BlastReport){
+    return this.react(target,from,power,side,true,undefined,blast)
   }
   private styleFor(p:Pedestrian){
     // Preserve an existing prop throughout a scene. A briefcase or serving
@@ -1895,7 +1898,7 @@ export class StreetLife {
   }
   private reactInCar(target:Combatant,from:T.Vector3,power:number,side:number,gear:boolean,move?:Strike){
     const driver=target as CabinTarget
-    if(!this.fightingAllowed||this.mode==='peace'||!driver.live||!driver.cabin.active||
+    if(!driver.live||!driver.cabin.active||
       !this.cabinTargets.includes(driver)||!Number.isFinite(from.x+from.y+from.z+power)||power<=0||
       !gear&&!canTouchSeated(this.city.space,from,driver,2.1))return false
     return driver.receive(from,power,side,move)

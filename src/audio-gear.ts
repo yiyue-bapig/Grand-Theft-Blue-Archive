@@ -4,7 +4,7 @@ import type {Body} from './space'
 import {bus,ease,stereo,type Synth} from './audio-synth'
 import {ExchangeSound} from './audio-exchange'
 export {cueLoadProgress,playerLoadCue} from './audio-exchange'
-import {abs,clamp,hypot,max,min,sat} from './math'
+import {abs,clamp,hypot,max,min,sat,smooth} from './math'
 import {gearCycle,gearLoadTime} from './gear-profile'
 import type {GearTake,Recordings} from './recordings'
 
@@ -144,10 +144,15 @@ export class GearCues {
       return
     }
     if(key==='gearBlast'){
-      b.gear('blast',out,t,.698*strength,.967)
-      b.gear('return',stereo(this.s.fx,pan*.36),t+.161,.21*strength*attenuation,.799,false)
-      b.gear('chip',out,t+.233+rand()*.089,.119*strength,.826,false)
-      if(material==='water')this.touch(material,out,t+.104,.93*strength,1)
+      const water=material==='water',far=smooth(4,38,distance)
+      b.gear('blast',out,t,(water?.56:.78)*strength,.91-.11*far)
+      const tail=stereo(this.s.fx,pan*.36)
+      b.gear('return',tail,t+.123+.079*far,.29*strength*attenuation,.72,false)
+      if(water)this.touch(material,out,t+.104,.93*strength,1)
+      else{
+        this.touch(material,out,t+.057,.85*strength,.86)
+        b.gear('chip',out,t+.27+rand()*.089,.145*strength,.81,false)
+      }
       return
     }
     const id=clamp(Number(key.at(-1))||1,1,5) as SetId

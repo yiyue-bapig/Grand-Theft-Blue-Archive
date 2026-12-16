@@ -300,7 +300,7 @@ export class Equipment {
       this.from.copy(this.city.studio.camera.position).addScaledVector(this.ray,.67)
       this.from.y-=.17
     }
-    this.fx.show(this.from,to,t,s,hit,true,surface)
+    this.fx.show(this.from,to,t,s,hit,true,surface,body?.feature==='vehicle')
     this.cue('relic'+s,this.from,.92)
     if(hit)this.schedule(this.from,to,s,true,false,person,surface,body,undefined,w.pos)
   }
@@ -335,6 +335,10 @@ export class Equipment {
     const {style:s,from,to,person,own,player,surface,onPeer}=e
     const peaceful=this.life.mode==='peace'
     if(!own&&peaceful)return
+    const blast=own&&s===5&&!peaceful?{counted:false}:undefined
+    // The cabin is vacated synchronously when the vehicle is removed.
+    const occupant=blast&&e.body?.feature==='vehicle'?
+      this.life.cabinTargets.find(q=>q.live&&!q.down&&q.cabin===e.body):undefined
     const vehicle=e.body?.feature==='vehicle'||s===5?this.vehicle.contact(e.body,to,s):null
     const instant=s===5&&vehicle?.wear.wrecked&&!!e.body&&(vehicle.body===e.body||'parts' in vehicle&&vehicle.parts.includes(e.body))
     // An immediate wreck already emitted its own audio, debris and scenery
@@ -342,6 +346,7 @@ export class Equipment {
     if(s===5){if(!instant)this.cue('gearBlast',to,own?.93:.59)}
     else this.cue('relicTouch'+s+':'+surface,to,own?.72:.48)
     if(own){
+      if(instant&&occupant)this.life.onPlayerConflict?.(!!occupant.isPatrolMember,occupant,blast)
       if(vehicle){
         const wear=vehicle.wear
         const label='parts' in vehicle?'直升机':'车辆'
@@ -349,7 +354,7 @@ export class Equipment {
       }
       if(!peaceful&&person&&(s!==5||person.pos.distanceToSquared(to)<12.25)){
         const before=person.hp
-        if(this.life.relicHit(person,from,gearPower[s],this.spin)){
+        if(this.life.relicHit(person,from,gearPower[s],this.spin,blast)){
           const tag=person.cabin?'司机 ':''
           this.feedback(tag+'−'+Math.round(before-person.hp))
         }
@@ -366,8 +371,9 @@ export class Equipment {
           else{this.ghost.copy(other.pos);this.ghost.y+=.78}
           const d=this.ghost.distanceTo(center)
           if(d>=wideImpact.people||!this.exposed(center,this.ghost,d,instant?vehicle?.body:undefined,other.cabin))continue
-          const loss=Math.ceil(26-5*d/wideImpact.scale)
-          if(this.life.relicHit(other,from,loss,this.spin))this.highlight=1
+          const falloff=1-d/wideImpact.people
+          const loss=Math.ceil(7+53*falloff*falloff)
+          if(this.life.relicHit(other,from,loss,this.spin,blast))this.highlight=1
         }
       }
     }else{
@@ -375,7 +381,7 @@ export class Equipment {
       onPeer?.()
     }
     if(instant||surface==='air'||(s!==5&&(!own||surface==='cloth')))return
-    const count=this.props.pulse(to,s===5?wideImpact.objects:.97,s===5?13:s===4?8:5)
+    const count=this.props.pulse(to,s===5?wideImpact.objects:.97,s===5?17:s===4?8:5)
     if(count&&own)this.highlight=max(this.highlight,.67)
     if(!peaceful&&(s===5||count))this.life.disturb(to,s===5?.87:.28)
   }

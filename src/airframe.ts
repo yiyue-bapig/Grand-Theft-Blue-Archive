@@ -3,6 +3,8 @@ import {abs,cos,sin,vec} from './math'
 import {Body,type Space} from './space'
 import {VehicleWear,impactLoss,landingLoss} from './vehicle-wear'
 
+const aircraftWearMultiplier=6
+
 // The parked chassis is a physical obstacle. While airborne the flight
 // controller resolves its own motion, so only scene contacts see the hull.
 export class Airframe{
@@ -53,13 +55,13 @@ export class Airframe{
     }
   }
   takeDamage(loss:number,at:Vector3){
-    this.impact=loss*3;this.impactPoint.copy(at)
-    this.wear.damage(loss*3)
+    this.impact=loss*aircraftWearMultiplier;this.impactPoint.copy(at)
+    this.wear.damage(this.impact)
   }
   collision(speed:number,landing=false){
     const loss=landing?landingLoss(speed):impactLoss(speed,0)
     if(loss<=.001||this.wear.disabled)return
     this.impact=speed;this.impactPoint.copy(this.pos);this.impactPoint.y+=.83
-    this.wear.collision(loss*3)
+    this.wear.collision(loss*aircraftWearMultiplier)
   }
 }

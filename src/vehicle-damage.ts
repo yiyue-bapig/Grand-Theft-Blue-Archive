@@ -57,7 +57,7 @@ export class VehicleDamage {
       return this.fleet.wreckNow(direct)?direct:null
     }
     if(intact)direct.takeDamage(loss,at)
-    const nearby=style===5?this.spread(at,direct,wideImpact.vehicles,.31):null
+    const nearby=style===5?this.spread(at,direct,wideImpact.vehicles,.52,true):null
     return intact?direct:nearby
   }
   private clearPath(a:Vector3,b:Vector3,ignore:Body|undefined,dest:Body){
@@ -71,7 +71,7 @@ export class VehicleDamage {
   }
   // Distance is measured to the visible car footprint, not the pivot.
   // Only the initial event can call blast. Neighbours start their own timers.
-  private spread(p:Vector3,skip:Target|null,radius:number,loss:number){
+  private spread(p:Vector3,skip:Target|null,radius:number,loss:number,push=false){
     let nearest:Target|null=null,best=radius
     const cars=this.fleet.all
     for(let i=0;i<cars.length+this.aircraft.length;i++){
@@ -85,7 +85,9 @@ export class VehicleDamage {
       const d=p.distanceTo(this.near)
       if(d>=radius||!this.clearPath(p,this.near,skip?.body,b))continue
       if(skip&&skip.wear.playerCause>0)other.wear.playerCause=7
-      other.takeDamage(loss*(1-d/radius)**1.27,this.near)
+      const amount=(1-d/radius)**1.27
+      if(push&&!('parts' in other))other.pushFromBurst(p,amount)
+      other.takeDamage(loss*amount,this.near)
       if(d<best){nearest=other;best=d}
     }
     return nearest
@@ -96,8 +98,8 @@ export class VehicleDamage {
     this.cue('carBlast',car.pos,1)
     const rec=this.tracked.get(car)
     if(rec)rec.burn=false
-    this.spread(p,car,immediate?wideImpact.vehicles:5.45,.42)
-    this.props.pulse(p,immediate?wideImpact.objects:6.3,15,immediate||car.wear.playerCause>0)
+    this.spread(p,car,immediate?wideImpact.vehicles:5.45,immediate?.59:.42,immediate)
+    this.props.pulse(p,immediate?wideImpact.objects:6.3,immediate?17:15,immediate||car.wear.playerCause>0)
     if(this.life.mode!=='peace')this.life.disturb(p,1)
     const near=clamp(1-this.city.studio.camera.position.distanceTo(p)/23,0,1)
     this.tremor=max(this.tremor,.85*near)

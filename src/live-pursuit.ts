@@ -1,5 +1,6 @@
 import type {Vector3} from 'three'
 import type {Campus,Module} from './campus-api'
+import type {BlastReport} from './contracts'
 import type {Pedestrian} from './streetlife'
 import type {PursuitTarget} from './motors-traffic'
 import {abs,clamp,hypot,max,min,sat,vec,type Pt} from './math'
@@ -279,7 +280,7 @@ export default function pursuit(h:Campus):Module{
   h.on('heat:state',()=>state)
   h.on('heat:spot',()=>air.spot)
   h.on('heat:abort',()=>{reset();rest=5;return true})
-  h.on('heat:incident',(cause:string,amount=1,actor?:{down:boolean;isPatrolMember?:boolean})=>{
+  h.on('heat:incident',(cause:string,amount=1,actor?:{down:boolean;isPatrolMember?:boolean},blast?:BlastReport)=>{
     if(!ready||rest>0||!Number.isFinite(amount)||amount<=0)return false
     const guard=amount>1
     // All contacts of the action that opened a pursuit share its first tick.
@@ -288,7 +289,15 @@ export default function pursuit(h:Campus):Module{
       state.armed=true
       escape(0,true)
     }
-    if(automatic())report(score.conflict(guard,actor),cause,5,guard||!!actor?.down)
+    // One confirmed incident, even when the same explosion also hit a
+    // driver and several pedestrians. Don't consume the melee score budget.
+    if(blast){
+      if(!blast.counted&&automatic()&&!state.locked){
+        blast.counted=true
+        if(state.level<5)setLevel(state.level+1,false,cause)
+        else escape(0,true)
+      }
+    }else if(automatic())report(score.conflict(guard,actor),cause,5,guard||!!actor?.down)
     return state.level>0
   })
   h.on('heat:suspend',suspend)

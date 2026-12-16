@@ -11,7 +11,7 @@ export const gearPeer=[0,9,13,5,22,29] as const
 export const gearWear=[0,.018,.026,.012,.078,1] as const
 // Arcade feedback distances. The animation and the simulation read the
 // same scale, including the frame in which a vehicle becomes a wreck.
-const spreadScale=1.4
+const spreadScale=1.68
 export const wideImpact={
   scale:spreadScale,people:3.75*spreadScale,vehicles:4.55*spreadScale,objects:5.24*spreadScale
 } as const
