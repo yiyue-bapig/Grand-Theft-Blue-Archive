@@ -1,0 +1,25 @@
+/* Keep the pursuit clock visible while the main row shows a percentage. */
+.ax-heat>small{
+  grid-column:1/-1;display:flex;align-items:baseline;justify-content:space-between;
+  gap:.2em;margin-top:.25em;border-top:1px solid #ffffff30;padding-top:.22em;
+  color:#fff3ee;font-size:.88em;letter-spacing:0;line-height:1.23;font-variant-numeric:tabular-nums
+}
+.ax-heat>small em{color:#ffe8c1;font-style:normal;font-weight:600}
+.ax-heat>small.ax-best em{font-weight:900;color:#ffdf5a}
+#stars[data-rank="5"]~.ax-stack>.ax-heat:is([data-phase=live],[data-phase=dispatch]){
+  background:linear-gradient(116deg,#422447f7,#9b2543f7)
+}
+#stars[data-rank="5"]~.ax-stack>.ax-heat:not([data-phase=search]) time{color:#fff}
+.cp-news .wanted{--marker:#983856}
+@media(prefers-reduced-motion:no-preference){
+  #stars[data-rank="5"]:not([data-phase=search])::after{
+    content:"";position:absolute;inset:-1px;border-radius:inherit;
+    box-shadow:inset 0 3px 0 #ff6477,0 -2px 9px #fa365b55;
+    pointer-events:none;animation:ax-alert 1.12s ease-in-out infinite alternate
+  }
+  @keyframes ax-alert{from{opacity:.25}to{opacity:1}}
+}
+@media(max-width:430px){
+  .ax-stack>.ax-heat:has(small:not([hidden])){padding-inline:6px}
+  .ax-heat>small{font-size:10px}
+}

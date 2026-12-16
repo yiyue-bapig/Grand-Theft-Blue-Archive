@@ -1,0 +1,582 @@
+山海经学院 · 音效录音与许可
+配乐与部分环境层采用 Web Audio 实时生成。下列录音和游戏拟音随本地版离线加载。五组装备声音由烟花、机械开关、物件接触与游戏特效重新剪辑混合，玩家和路人使用同一套采样。
+
+【步行与落地】
+
+Impact Sounds + Different steps on wood, stone, leaves, gravel and mud · Kenney and TinyWorlds
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://kenney.nl/assets/impact-sounds
+Mono PCM 16-bit, 32 kHz. Onsets trimmed, DC and subsonic rumble removed, attack and release faded, levels matched and transient peaks softened. Heel and surface takes layered at different timings and pitches. TinyWorlds second layer from https://opengameart.org/content/different-steps-on-wood-stone-leaves-gravel-and-mud
+stone1.wav  stone2.wav  stone3.wav  stone4.wav  wood1.wav  wood2.wav  wood3.wav  wood4.wav  grass1.wav  grass2.wav  grass3.wav  grass4.wav
+
+Impact Sounds — footstep_carpet · Kenney
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://kenney.nl/assets/impact-sounds
+Mono PCM 16-bit, 32 kHz. Onsets trimmed, DC and subsonic rumble removed, attack and release faded, levels matched and transient peaks softened. Four mixes of three distinct carpet sources, varied onset, pitch and low-pass.
+carpet1.wav  carpet2.wav  carpet3.wav  carpet4.wav
+
+Footsteps on different surfaces — fboots on aluminum ladder 01 · congusbongus, derived from Eelke
+CC-BY-3.0　https://creativecommons.org/licenses/by/3.0/
+https://opengameart.org/content/footsteps-on-different-surfaces
+Mono PCM 16-bit, 32 kHz. Onsets trimmed, DC and subsonic rumble removed, attack and release faded, levels matched and transient peaks softened. Pack license https://creativecommons.org/licenses/by/3.0/ Original credits and licenses from footsteps/metal/license.txt — Derived from fboots on aluminum ladder 01 by Eelke
+https://freesound.org/people/Eelke/sounds/462598/
+
+http://creativecommons.org/licenses/by/3.0/
+metal1.wav  metal2.wav  metal3.wav  metal4.wav
+
+Footsteps on different surfaces — footstep-concrete.wav and Squeaky footstep.wav · congusbongus, derived from swuing and ceberation
+CC-BY-3.0　https://creativecommons.org/licenses/by/3.0/
+https://opengameart.org/content/footsteps-on-different-surfaces
+Mono PCM 16-bit, 32 kHz. Onsets trimmed, DC and subsonic rumble removed, attack and release faded, levels matched and transient peaks softened. Pack license https://creativecommons.org/licenses/by/3.0/ Original credits and licenses from footsteps/tile/license.txt — Derived from footstep-concrete.wav by swuing
+http://www.freesound.org/people/swuing/sounds/38873/
+
+And Squeaky footstep.wav from ceberation
+https://freesound.org/people/ceberation/sounds/235524/
+
+http://creativecommons.org/licenses/by/3.0/
+tile1.wav  tile2.wav  tile3.wav  tile4.wav
+
+Footsteps on different surfaces — Water Footsteps and footstep-concrete.wav · congusbongus, derived from EminYILDIRIM and swuing
+CC-BY-3.0　https://creativecommons.org/licenses/by/3.0/
+https://opengameart.org/content/footsteps-on-different-surfaces
+Mono PCM 16-bit, 32 kHz. Onsets trimmed, DC and subsonic rumble removed, attack and release faded, levels matched and transient peaks softened. Pack license https://creativecommons.org/licenses/by/3.0/ Original credits and licenses from footsteps/water/license.txt — Derived from Water Footsteps by EminYILDIRIM
+https://freesound.org/people/EminYILDIRIM/sounds/608663/
+
+And footstep-concrete.wav by swuing
+http://www.freesound.org/people/swuing/sounds/38873/
+
+http://creativecommons.org/licenses/by/3.0/
+water1.wav  water2.wav  water3.wav  water4.wav
+
+Footsteps on different surfaces — Gravel Footsteps · congusbongus, derived from Ali_6868
+CC-BY-3.0　https://creativecommons.org/licenses/by/3.0/
+https://opengameart.org/content/footsteps-on-different-surfaces
+Mono PCM 16-bit, 32 kHz. Onsets trimmed, DC and subsonic rumble removed, attack and release faded, levels matched and transient peaks softened. Pack license https://creativecommons.org/licenses/by/3.0/ Original credits and licenses from footsteps/gravel/license.txt — Derived from Pack: Gravel Footsteps by Ali_6868
+https://freesound.org/people/Ali_6868/packs/21608/
+
+https://creativecommons.org/publicdomain/zero/1.0/
+sand1.wav  sand2.wav  sand3.wav  sand4.wav
+
+【汽车与轮胎】
+
+Car_door_SFX · looneybits
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://opengameart.org/content/cardoorsfx
+剪取、单声道混合、滤波、调整响度与转码。循环音已交叠衔接，事件音补了短淡入淡出。
+latch.ogg  close.ogg
+
+Car engine start up running and turning off.wav · sound_catcher99
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/sound_catcher99/sounds/425158/
+剪取、单声道混合、滤波、调整响度与转码。循环音已交叠衔接，事件音补了短淡入淡出。
+starter.ogg  idle.ogg
+
+Car Engine Contact Recording-Mini Cooper S 2019.wav · TheLittleCrow
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/TheLittleCrow/sounds/669618/
+剪取、单声道混合、滤波、调整响度与转码。循环音已交叠衔接，事件音补了短淡入淡出。
+cruise.ogg  drive.ogg
+
+Car Engine: Maserati GranTurismo Switch to Sport Mode and Launch · myeclecticself
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/myeclecticself/sounds/585215/
+剪取、单声道混合、滤波、调整响度与转码。循环音已交叠衔接，事件音补了短淡入淡出。
+rumble.ogg  surge.ogg
+
+honkhonk.wav · Mihacappy
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/Mihacappy/sounds/827215/
+剪取、单声道混合、滤波、调整响度与转码。循环音已交叠衔接，事件音补了短淡入淡出。
+horn.ogg
+
+Car tire squeal skid loop · audible-edge (Tom Haigh), loop by qubodup
+CC-BY-3.0　https://creativecommons.org/licenses/by/3.0/
+https://opengameart.org/content/car-tire-squeal-skid-loop
+https://freesound.org/people/audible-edge/sounds/71739/
+剪取、单声道混合、滤波、调整响度与转码。循环音已交叠衔接，事件音补了短淡入淡出。
+skid.ogg
+
+【行人接触与衣物滑擦】
+
+S36-23 Man falling on car hood; foley.wav (USC Cinema collection) · craigsmith
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/craigsmith/sounds/675472/
+从原录音节选，去除底噪与过长的尾音，调整频率、响度及时间差。组合后做成单声道 Ogg 采样。
+hood1.ogg  hood2.ogg  hood3.ogg  hood4.ogg
+
+One Heavy Thud (Southwestern Illinois College) · AVstudent
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/AVstudent/sounds/732783/
+从原录音节选，去除底噪与过长的尾音，调整频率、响度及时间差。组合后做成单声道 Ogg 采样。
+hood1.ogg  hood2.ogg  hood3.ogg  hood4.ogg
+
+Bag Drop Soft Surface 1 · BenjaminNelan
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/BenjaminNelan/sounds/584442/
+从原录音节选，去除底噪与过长的尾音，调整频率、响度及时间差。组合后做成单声道 Ogg 采样。
+soft.ogg  slide.ogg
+
+【车身与悬挂】
+
+轻碰 · 引擎盖与密封门体 · soundman9826, nmscher, RutgerMuller, egomassive
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/soundman9826/sounds/410134/
+car hood close / soundman9826 https://freesound.org/people/soundman9826/sounds/410134/
+Car_Hood-Open_metalic-hollow-springy.aif / nmscher https://freesound.org/people/nmscher/sounds/86233/
+Car Door Porter Closing Muffled.wav / RutgerMuller https://freesound.org/people/RutgerMuller/sounds/50698/
+CarDoor.ogg / egomassive https://freesound.org/people/egomassive/sounds/536734/
+Car_hood-Slam-hollow-metallic.aif / nmscher https://freesound.org/people/nmscher/sounds/86236/
+实录剪辑，分层错位混合、变速、限频、渐隐、调整响度、转为单声道 32 kHz Ogg Vorbis。
+tap1.ogg  tap2.ogg  tap3.ogg
+
+重碰 · 金属板冲击、引擎盖与五金件碰擦 · nmscher, soundman9826, egomassive, SamsterBirdies, belanhud
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/nmscher/sounds/86236/
+Car_hood-Slam-hollow-metallic.aif / nmscher https://freesound.org/people/nmscher/sounds/86236/
+car hood close / soundman9826 https://freesound.org/people/soundman9826/sounds/410134/
+CarDoor.ogg / egomassive https://freesound.org/people/egomassive/sounds/536734/
+Scrap metal dropping / crashing / SamsterBirdies https://freesound.org/people/SamsterBirdies/sounds/587443/
+Metal Drag Short.mp3 / belanhud https://freesound.org/people/belanhud/sounds/543625/
+Car_Hood-Open_metalic-hollow-springy.aif / nmscher https://freesound.org/people/nmscher/sounds/86233/
+实录剪辑，分层错位混合、变速、限频、渐隐、调整响度、转为单声道 32 kHz Ogg Vorbis。
+crunch1.ogg  crunch2.ogg  crunch3.ogg
+
+侧擦 · 混凝土与钢板摩擦 · Rvgerxini, belanhud, taure
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/Rvgerxini/sounds/488901/
+Metal scrape on concrete.mp3 / Rvgerxini https://freesound.org/people/Rvgerxini/sounds/488901/
+Metal Drag Short.mp3 / belanhud https://freesound.org/people/belanhud/sounds/543625/
+metal soft scrape.wav / taure https://freesound.org/people/taure/sounds/341280/
+实录剪辑，分层错位混合、变速、限频、渐隐、调整响度、转为单声道 32 kHz Ogg Vorbis。
+scrape1.ogg  scrape2.ogg
+
+机械余震 · 机盖活动锁扣、铰链和金属回振 · nmscher, egomassive
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/nmscher/sounds/86233/
+Car_Hood-Open_metalic-hollow-springy.aif / nmscher https://freesound.org/people/nmscher/sounds/86233/
+Car_hood-Slam-hollow-metallic.aif / nmscher https://freesound.org/people/nmscher/sounds/86236/
+CarDoor.ogg / egomassive https://freesound.org/people/egomassive/sounds/536734/
+实录剪辑，分层错位混合、变速、限频、渐隐、调整响度、转为单声道 32 kHz Ogg Vorbis。
+rattle1.ogg  rattle2.ogg
+
+【徒手动作与衣料】
+
+Body_Hit_Coat_Against_Wall.wav · jcdecha
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/jcdecha/sounds/235451/
+取大衣撞击墙面的三段短促接触声，剪出包覆感，调整音调、均衡和衰减，再与棉垫、袖口声错时混合。
+hit1.wav  hit2.wav  hit3.wav  heavy1.wav  heavy2.wav  heavy3.wav  guard1.wav  guard2.wav  guard3.wav
+
+Soft Impact - Pillow Hit · KoimeMatsuchiya
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/KoimeMatsuchiya/sounds/872227/
+取枕头压缩和回弹的中低频，作为接触声的柔软内层。分段变速与均衡后混入。
+hit1.wav  hit2.wav  hit3.wav
+
+Leather Gloves Clench Fist · Err0rC0de
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/Err0rC0de/sounds/704770/
+裁取皮手套收紧时的细小摩擦声，调整速度与频带，作为护具压缩细节。
+hit1.wav  hit2.wav  hit3.wav  heavy1.wav  heavy2.wav  heavy3.wav  guard1.wav  guard2.wav  guard3.wav
+
+Fabric flaps · PelicanPolice
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/PelicanPolice/sounds/580967/
+裁取多段抖动棉衫的实录，去掉多余空间尾音，变速后叠入衣摆和接触衣料声。
+hit1.wav  hit2.wav  hit3.wav  heavy1.wav  heavy2.wav  heavy3.wav  fall1.wav  fall2.wav  cloth1.wav  cloth2.wav  cloth3.wav
+
+Large duffel bag drop · vintage2005
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/vintage2005/sounds/438988/
+截取旅行袋着地时的闷响，按需要变速、滤波和错开落点。
+heavy1.wav  heavy2.wav  heavy3.wav  fall1.wav  fall2.wav
+
+found matress hit.wav · apinasaundi
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/apinasaundi/sounds/405705/
+截取床垫回弹，去除次声和多余尾音，仅用作低频衬底。
+heavy1.wav  heavy2.wav  heavy3.wav
+
+Floppy Bag Taps · GammaGool
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/GammaGool/sounds/855307/
+截取轻敲充气包的弹性起音，降低音调，削弱尖锐高频，叠入布料和皮革声。
+guard1.wav  guard2.wav  guard3.wav
+
+clothxtra foley flap.wav · martian
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/martian/sounds/19290/
+截取袖子甩动的不同段落，缩短起音及尾音，按动作长度变速，再与衣物摩擦声叠合。
+guard1.wav  guard2.wav  guard3.wav  swing1.wav  swing2.wav  swing3.wav  cloth1.wav  cloth2.wav  cloth3.wav
+
+Bag Drops.aif · Anakronizm
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/Anakronizm/sounds/494615/
+取真实背包落地和擦地的两次不同录音，处理包络、速度与频段，用于着地与重心移动。
+fall1.wav  fall2.wav
+
+Bag Drop Soft Surface 1 · BenjaminNelan
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/BenjaminNelan/sounds/584442/
+取背包落在软垫上的两段声音，抑制低频风噪，分层安排二次着地时序。
+fall1.wav  fall2.wav
+
+Foley_Whoosh_Clothes.wav · Nox_Sound
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/Nox_Sound/sounds/495390/
+分别取夹克每次挥动的布料声，去除风压噪声，再与衣袖及衣料收势混合。
+fall1.wav  fall2.wav  swing1.wav  swing2.wav  swing3.wav  cloth1.wav  cloth2.wav  cloth3.wav
+
+Jacket/Cloth Rustle 7 · brandondelehoy
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/brandondelehoy/sounds/494793/
+裁取夹克摩擦声，用于擦过时的短暂衣料细节。
+swing1.wav  swing2.wav  swing3.wav
+
+【风雨和水岸】
+
+Sea and river wave sounds · RandomMind
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://opengameart.org/content/sea-and-river-wave-sounds
+节选维斯瓦河实录 VistulaShort.mp3，削减风噪，交叉衔接成循环，调整响度并转为 Ogg Vorbis。
+waves.ogg
+
+Park ambiences · Thimras
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://opengameart.org/content/park-ambiences
+节选 Adelaide 公园的低堰落水、林间鸟鸣和风声三条立体声录音，分别滤除低频扰动、交叉衔接、调整响度并转为 Ogg Vorbis。
+fall.ogg  wind.ogg  birds.ogg
+
+Rain (loopable) · Ylmir
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://opengameart.org/content/rain-loopable
+节选 Rain OGG.zip 中 3.ogg 的窗前雨声，削减低频，交叉衔接、调整响度并转为 Ogg Vorbis。
+rain.ogg
+
+6 Short water splashes · ezwa (submitted by qubodup)
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://opengameart.org/content/6-short-water-splashes
+从 ezwa-water_splash.7z 选用 02、01、04 三个水花样本，裁切首尾、衰减边界、调整响度并转为 Ogg Vorbis。
+splash1.ogg  splash2.ogg  splash3.ogg
+
+【校园近场动作、器物、日常活动与空间环境】
+
+Soft Hand Impacts · JelloApocalypse
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/JelloApocalypse/sounds/802602/
+掌心轻触表面的不同实录，保留指腹与掌根间的极短时差。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。
+palm1.ogg  press1.ogg  palm2.ogg  press2.ogg  palm3.ogg  press3.ogg
+
+Soft Impact - Pillow Hit · KoimeMatsuchiya
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/KoimeMatsuchiya/sounds/872227/
+枕头受压回弹，用作掌心的柔软衬底。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。
+palm1.ogg  palm2.ogg  palm3.ogg
+
+Fabric flaps · PelicanPolice
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/PelicanPolice/sounds/580967/
+棉衫抖开和收力的布纹。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。
+palm1.ogg  kick1.ogg  flick1.ogg  palm2.ogg  kick2.ogg  flick2.ogg  palm3.ogg  kick3.ogg  flick3.ogg
+
+Soccer Kick.wav · musita182
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/musita182/sounds/261267/
+鞋面接触足球的起音和球皮振动。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。
+kick1.ogg  kick2.ogg  kick3.ogg  football.ogg
+
+Large duffel bag drop · vintage2005
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/vintage2005/sounds/438988/
+旅行包落下和滑移的内层。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。
+kick1.ogg  kick2.ogg  kick3.ogg
+
+Bag Drops.aif · Anakronizm
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/Anakronizm/sounds/494615/
+背包放下时的搭扣和皮面声。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。
+kick1.ogg  bag1.ogg  kick2.ogg  bag2.ogg  kick3.ogg  bag3.ogg
+
+Shoes scrapes on concrete · LPA134
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/LPA134/sounds/329514/
+橡胶鞋底擦过粗糙地面。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。
+kick1.ogg  pivot1.ogg  kick2.ogg  pivot2.ogg  kick3.ogg  pivot3.ogg  paving1.ogg  paving2.ogg  paving3.ogg  paving4.ogg
+
+Body_Hit_Coat_Against_Wall.wav · jcdecha
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/jcdecha/sounds/235451/
+大衣接触墙面时的中低频。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。
+press1.ogg  press2.ogg  press3.ogg
+
+found matress hit.wav · apinasaundi
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/apinasaundi/sounds/405705/
+床垫回弹，仅保留低频支撑。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。
+press1.ogg  press2.ogg  press3.ogg
+
+Jacket/Cloth Rustle 7 · brandondelehoy
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/brandondelehoy/sounds/494793/
+夹克的细碎摩擦声。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。
+press1.ogg  flick1.ogg  bag1.ogg  press2.ogg  flick2.ogg  bag2.ogg  press3.ogg  flick3.ogg  bag3.ogg
+
+Foley_Whoosh_Clothes.wav · Nox_Sound
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/Nox_Sound/sounds/495390/
+夹克经过话筒时的布料掠动。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。
+press1.ogg  press2.ogg  press3.ogg
+
+clothxtra foley flap.wav · martian
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/martian/sounds/19290/
+衣袖翻动和收势的轻响。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。
+flick1.ogg  flick2.ogg  flick3.ogg
+
+Impact Sounds · footstep_concrete · Kenney
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://kenney.nl/assets/impact-sounds
+水泥地鞋底实录，分离脚跟与脚尖。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。
+pivot1.ogg  pivot2.ogg  pivot3.ogg  road1.ogg  paving1.ogg  road2.ogg  paving2.ogg  road3.ogg  paving3.ogg  road4.ogg  paving4.ogg
+
+Leather - Rub & creaks · Vrymaa
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/Vrymaa/sounds/734630/
+截出皮革受力时的短小摩擦。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。
+bag1.ogg  bag2.ogg  bag3.ogg
+
+Beads - Manipulation · Vrymaa
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/Vrymaa/sounds/807390/
+串珠沿绳线移动的小响声。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。
+bag1.ogg  detent1.ogg  bag2.ogg  detent2.ogg  bag3.ogg  detent3.ogg
+
+Bracelets jingling.wav · _lourii
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/_lourii/sounds/491749/
+手链与珠饰的轻响。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。
+bead1.ogg  bead2.ogg  bead3.ogg
+
+glass beads 02.wav · Anthousai
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/Anthousai/sounds/399006/
+小串玻璃珠碰触。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。
+bead1.ogg  bead2.ogg  bead3.ogg
+
+Wood_Knocks.aif · RutgerMuller
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/RutgerMuller/sounds/103998/
+木件受到敲击的多次近距离实录。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。
+wood1.ogg  pot1.ogg  fruit1.ogg  detent1.ogg  wood2.ogg  pot2.ogg  fruit2.ogg  detent2.ogg  wood3.ogg  pot3.ogg  fruit3.ogg  detent3.ogg  door1.ogg  door2.ogg
+
+Wooden blocks falling.wav · sophiehall3535
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/sophiehall3535/sounds/245919/
+木块倾倒时散落和滚动的细节。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。
+wood1.ogg  wood2.ogg  wood3.ogg  crack1.ogg  crack2.ogg
+
+Scrap metal dropping / crashing · SamsterBirdies
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/SamsterBirdies/sounds/587443/
+金属零件落地的局部，缩短高频余响。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。
+metal1.ogg  metal2.ogg  metal3.ogg
+
+Sheet Metal 6.wav · ingudios
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/ingudios/sounds/119490/
+金属薄片受力时的低频共振。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。
+metal1.ogg  metal2.ogg  metal3.ogg
+
+Cup and Saucer · bowlingballout
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/bowlingballout/sounds/568757/
+小杯放回碟面的轻磕。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。
+pot1.ogg  pot2.ogg  pot3.ogg  shatter1.ogg  shatter2.ogg
+
+Tea Cup Clank.wav · RossBell
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/RossBell/sounds/389432/
+两个茶杯的瓷沿碰触。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。
+pot1.ogg  pot2.ogg  pot3.ogg
+
+basketball bounce.wav · toddcircle
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/toddcircle/sounds/451642/
+球在软面弹起，按接触材质取不同频段。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。
+fruit1.ogg  fruit2.ogg  fruit3.ogg  cone1.ogg  cone2.ogg  ball1.ogg  ball2.ogg  ball3.ogg
+
+Floppy Bag Taps · GammaGool
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/GammaGool/sounds/855307/
+轻拍软包的回弹声，柔化瞬态。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。
+fruit1.ogg  fruit2.ogg  fruit3.ogg  cone1.ogg  cone2.ogg
+
+Different steps on wood, stone, leaves, gravel and mud · TinyWorlds
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://opengameart.org/content/different-steps-on-wood-stone-leaves-gravel-and-mud
+碎砾路面摩擦声。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。
+road1.ogg  road2.ogg  road3.ogg  road4.ogg
+
+Foley_Elements_Wood_Breaking-Ply_StereoSP_192000.wav · Sonicquinn
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/Sonicquinn/sounds/518791/
+夹板断裂时较细的纤维声。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。
+crack1.ogg  crack2.ogg
+
+snapped wood · markdalderup
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/markdalderup/sounds/624150/
+干木折断时的短裂声。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。
+crack1.ogg  crack2.ogg
+
+Tile Breaking · Fission9
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/Fission9/sounds/583310/
+瓷砖碎裂时的细节。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。
+shatter1.ogg  shatter2.ogg
+
+ceramic cup shatters on tile floor · geraldfiebig
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/geraldfiebig/sounds/524999/
+瓷杯落地破裂及碎片散落。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。
+shatter1.ogg  shatter2.ogg
+
+S06-09 Sliding wooden door; open close & lock.wav · craigsmith
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/craigsmith/sounds/675875/
+木制推拉门上的滚动与停止声。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。
+door1.ogg  door2.ogg
+
+Book Page Turn · Kodack
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/Kodack/sounds/256475/
+纸页翻动及摩擦声。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。
+ink1.ogg  ink2.ogg  paper1.ogg  paper2.ogg
+
+Leather Gloves Clench Fist · Err0rC0de
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/Err0rC0de/sounds/704770/
+截取软革握紧的摩擦声。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。
+ink1.ogg  ink2.ogg
+
+Drinking.wav · 170026
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/170026/sounds/407733/
+从数次喝水声中截取两个短片段。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。
+sip1.ogg  sip2.ogg
+
+Pouring Boiling Water into Cup · Erbsland-Music
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/Erbsland-Music/sounds/634133/
+茶杯里注入热水的两个片段。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。
+pour1.ogg  pour2.ogg
+
+Coins.wav · Rainkiljoy
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/Rainkiljoy/sounds/268824/
+分离木桌上几枚硬币的起音。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。
+coin1.ogg
+
+Two falling coins - Short · Wastefield
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/Wastefield/sounds/692071/
+硬币落在木桌上时的连续小跳。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。
+coin2.ogg
+
+pigeons flying wings noise.wav · 5ro4
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/5ro4/sounds/701283/
+两段鸽群振翅声，缩短尾音。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。
+flap1.ogg  flap2.ogg
+
+Koshi Wind Chime · Kinoton
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/Kinoton/sounds/376001/
+竹筒内的金属风铃声。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。
+chime1.ogg  chime2.ogg
+
+WOODEN WINDCHIMES.wav · Alex_hears_things
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/Alex_hears_things/sounds/412416/
+风吹竹管时的碰触。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。
+bamboo1.ogg  bamboo2.ogg
+
+eau qui coule - water dripping · vfrattaroli
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/vfrattaroli/sounds/843505/
+水滴接触积水。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。
+drop1.ogg  drop2.ogg
+
+Drop - Water · mattfinarelli
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/mattfinarelli/sounds/533146/
+独立一滴水落下的水泡。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。
+bubble.ogg
+
+rain dropping from a roof · florianreichelt
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/florianreichelt/sounds/434852/
+屋檐滴水，分离较清晰的单滴。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。
+eave1.ogg  eave2.ogg  eave3.ogg  runoff.ogg
+
+Rain Droplets on Tin Roof · moviebuffgavin
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/moviebuffgavin/sounds/428889/
+雨后树叶上的水滴落在铁皮屋檐。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。
+roof1.ogg  roof2.ogg  roof3.ogg
+
+Rain From Inside a Car Loop (2) · OwlStorm
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/OwlStorm/sounds/541290/
+从汽车内听到的顶棚与侧窗落雨。节选、滤波、响度调整和交叉衔接，转为 Ogg Vorbis。
+cabin.ogg
+
+Soft Room Tone · callmethefoo
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/callmethefoo/sounds/744447/
+木屋中低声压的立体声房间底噪。节选、滤波、响度调整和交叉衔接，转为 Ogg Vorbis。
+room.ogg
+
+Cafe' Atmosphere.wav · Nautzera
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/Nautzera/sounds/478115/
+咖啡厅内无配乐的底声，分别截取多段、打散语序和叠合，保留远桌交谈的群声。节选、滤波、响度调整和交叉衔接，转为 Ogg Vorbis。
+murmur.ogg
+
+【五组游戏装备、切换、补充与材质反馈】
+
+25 CC0 bang / firework SFX · rubberduck
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://opengameart.org/content/25-cc0-bang-firework-sfx
+节选烟花实录的短响、低频空气振动与余响，按游戏音色分层。 制作时做过均衡、起止衰减、峰值控制及 Ogg Vorbis 转换。
+snap1.ogg  body1.ogg  snap2.ogg  body2.ogg  snap3.ogg  body3.ogg  snap4.ogg  body4.ogg  fast1.ogg  fast2.ogg  fast3.ogg  fast4.ogg  fast5.ogg  deep1.ogg  sweep1.ogg  blast1.ogg  return1.ogg  deep2.ogg  sweep2.ogg  blast2.ogg  return2.ogg  deep3.ogg  sweep3.ogg  blast3.ogg  return3.ogg
+
+75 CC0 breaking / falling / hit sfx · rubberduck
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx
+选取木件、落石、金属、玻璃及软接触等游戏拟音，分别分频、裁剪、变速、组合。 制作时做过均衡、起止衰减、峰值控制及 Ogg Vorbis 转换。
+snap1.ogg  body1.ogg  clack1.ogg  snap2.ogg  body2.ogg  clack2.ogg  snap3.ogg  body3.ogg  clack3.ogg  snap4.ogg  body4.ogg  clack4.ogg  fast1.ogg  fast2.ogg  fast3.ogg  fast4.ogg  fast5.ogg  blast1.ogg  chip1.ogg  alloy1.ogg  fibre1.ogg  silica1.ogg  pad1.ogg  blast2.ogg  chip2.ogg  alloy2.ogg  fibre2.ogg  silica2.ogg  pad2.ogg  blast3.ogg  chip3.ogg  alloy3.ogg  fibre3.ogg  silica3.ogg  pad3.ogg
+
+51 UI sound effects (buttons, switches and clicks) · Kenney Vleugels / www.kenney.nl
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://opengameart.org/content/51-ui-sound-effects-buttons-switches-and-clicks
+从 UI_SFX_Set.zip 取多段机械开关和点击声，重新组合按钮、轮盘与过渡音。 制作时做过均衡、起止衰减、峰值控制及 Ogg Vorbis 转换。
+snap1.ogg  clack1.ogg  snap2.ogg  clack2.ogg  snap3.ogg  clack3.ogg  snap4.ogg  clack4.ogg  travel1.ogg  tab1.ogg  travel2.ogg  tab2.ogg  travel3.ogg  tab3.ogg  empty1.ogg  empty2.ogg
+
+50 CC0 Sci-Fi SFX · rubberduck
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://opengameart.org/content/50-cc0-sci-fi-sfx
+取游戏特效中的低频与气流段落，加工成厚重的起音和短尾。 制作时做过均衡、起止衰减、峰值控制及 Ogg Vorbis 转换。
+body1.ogg  body2.ogg  body3.ogg  body4.ogg  deep1.ogg  sweep1.ogg  blast1.ogg  deep2.ogg  sweep2.ogg  blast2.ogg  deep3.ogg  sweep3.ogg  blast3.ogg
+
+Mechanical Sounds · BMacZero / Brian MacIntosh
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://opengameart.org/content/mechanical-sounds
+用打字机、开关和机械制动音制作轮盘、切换、空槽与补充反馈。 制作时做过均衡、起止衰减、峰值控制及 Ogg Vorbis 转换。
+clack1.ogg  clack2.ogg  clack3.ogg  clack4.ogg  fast1.ogg  fast2.ogg  fast3.ogg  fast4.ogg  fast5.ogg  travel1.ogg  tab1.ogg  travel2.ogg  travel3.ogg  empty1.ogg  empty2.ogg
+
+Explosions · EZduzziteh
+CC0-1.0　https://creativecommons.org/publicdomain/zero/1.0/
+https://opengameart.org/content/explosions-4
+从游戏特效中截取低频冲击、空气声与扩散余响。 制作时做过均衡、起止衰减、峰值控制及 Ogg Vorbis 转换。
+sweep1.ogg  blast1.ogg  sweep2.ogg  blast2.ogg  sweep3.ogg  blast3.ogg

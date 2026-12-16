@@ -1,0 +1,12 @@
+* text=auto eol=lf
+*.bin binary
+*.webp binary
+*.wav binary
+*.ogg binary
+*.mp3 binary
+*.png binary
+*.jpg binary
+*.frag text eol=lf
+*.vert text eol=lf
+*.glsl text eol=lf
+*.ts text eol=lf

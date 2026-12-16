@@ -1,0 +1,325 @@
+{
+  "sources": [
+    {
+      "name": "25 CC0 bang / firework SFX",
+      "author": "rubberduck",
+      "url": "https://opengameart.org/content/25-cc0-bang-firework-sfx",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "files": [
+        "snap1.ogg",
+        "body1.ogg",
+        "snap2.ogg",
+        "body2.ogg",
+        "snap3.ogg",
+        "body3.ogg",
+        "snap4.ogg",
+        "body4.ogg",
+        "fast1.ogg",
+        "fast2.ogg",
+        "fast3.ogg",
+        "fast4.ogg",
+        "fast5.ogg",
+        "deep1.ogg",
+        "sweep1.ogg",
+        "blast1.ogg",
+        "return1.ogg",
+        "deep2.ogg",
+        "sweep2.ogg",
+        "blast2.ogg",
+        "return2.ogg",
+        "deep3.ogg",
+        "sweep3.ogg",
+        "blast3.ogg",
+        "return3.ogg"
+      ],
+      "changes": "节选烟花实录的短响、低频空气振动与余响，按游戏音色分层。 制作时做过均衡、起止衰减、峰值控制及 Ogg Vorbis 转换。",
+      "originals": {
+        "25-CC0-bang-sfx.zip": {
+          "download": "https://opengameart.org/sites/default/files/25-CC0-bang-sfx.zip",
+          "sha256": "c0c9ecc11e2dc0d190f0cced755569858234b8528286bc83becb6314c663407f",
+          "members": [
+            "shot_01.ogg",
+            "bang_02.ogg",
+            "bang_06.ogg",
+            "shot_02.ogg",
+            "cannon_04.ogg",
+            "bang_09.ogg",
+            "shot_03.ogg",
+            "bang_07.ogg",
+            "cannon_01.ogg",
+            "bang_05.ogg",
+            "bang_01.ogg",
+            "cannon_02.ogg",
+            "bang_04.ogg",
+            "cannon_05.ogg",
+            "fw_06.ogg",
+            "fw_02.ogg",
+            "bang_10.ogg"
+          ]
+        }
+      }
+    },
+    {
+      "name": "75 CC0 breaking / falling / hit sfx",
+      "author": "rubberduck",
+      "url": "https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "files": [
+        "snap1.ogg",
+        "body1.ogg",
+        "clack1.ogg",
+        "snap2.ogg",
+        "body2.ogg",
+        "clack2.ogg",
+        "snap3.ogg",
+        "body3.ogg",
+        "clack3.ogg",
+        "snap4.ogg",
+        "body4.ogg",
+        "clack4.ogg",
+        "fast1.ogg",
+        "fast2.ogg",
+        "fast3.ogg",
+        "fast4.ogg",
+        "fast5.ogg",
+        "blast1.ogg",
+        "chip1.ogg",
+        "alloy1.ogg",
+        "fibre1.ogg",
+        "silica1.ogg",
+        "pad1.ogg",
+        "blast2.ogg",
+        "chip2.ogg",
+        "alloy2.ogg",
+        "fibre2.ogg",
+        "silica2.ogg",
+        "pad2.ogg",
+        "blast3.ogg",
+        "chip3.ogg",
+        "alloy3.ogg",
+        "fibre3.ogg",
+        "silica3.ogg",
+        "pad3.ogg"
+      ],
+      "changes": "选取木件、落石、金属、玻璃及软接触等游戏拟音，分别分频、裁剪、变速、组合。 制作时做过均衡、起止衰减、峰值控制及 Ogg Vorbis 转换。",
+      "originals": {
+        "sfx_breaking_and_falling.zip": {
+          "download": "https://opengameart.org/sites/default/files/sfx_breaking_and_falling.zip",
+          "sha256": "e6ee04d91c5f4d30cfda1260d2c9d1faf96fda36319287215fbd07bcb1a80451",
+          "members": [
+            "bfh1_hit_02.ogg",
+            "bfh1_metal_hit_05.ogg",
+            "bfh1_wood_hit_01.ogg",
+            "bfh1_hit_08.ogg",
+            "bfh1_metal_hit_02.ogg",
+            "bfh1_rock_breaking_01.ogg",
+            "bfh1_rock_falling_01.ogg",
+            "bfh1_rock_hit_01.ogg",
+            "bfh1_rock_falling_04.ogg",
+            "bfh1_metal_hit_04.ogg",
+            "bfh1_metal_hit_01.ogg",
+            "bfh1_metal_falling_02.ogg",
+            "bfh1_wood_breaking_02.ogg",
+            "bfh1_wood_falling_02.ogg",
+            "bfh1_glass_hit_02.ogg",
+            "bfh1_glass_breaking_01.ogg",
+            "bfh1_hit_06.ogg",
+            "bfh1_hit_03.ogg",
+            "bfh1_misc_01.ogg",
+            "bfh1_rock_falling_02.ogg",
+            "bfh1_rock_falling_08.ogg",
+            "bfh1_metal_hit_06.ogg",
+            "bfh1_metal_falling_03.ogg",
+            "bfh1_wood_hit_02.ogg",
+            "bfh1_wood_breaking_03.ogg",
+            "bfh1_glass_hit_01.ogg",
+            "bfh1_glass_breaking_03.ogg",
+            "bfh1_rock_falling_03.ogg",
+            "bfh1_breaking_02.ogg",
+            "bfh1_rock_falling_06.ogg",
+            "bfh1_metal_hit_03.ogg",
+            "bfh1_metal_falling_01.ogg",
+            "bfh1_wood_hit_03.ogg",
+            "bfh1_wood_breaking_04.ogg",
+            "bfh1_glass_breaking_05.ogg",
+            "bfh1_hit_07.ogg",
+            "bfh1_hit_04.ogg"
+          ]
+        }
+      }
+    },
+    {
+      "name": "51 UI sound effects (buttons, switches and clicks)",
+      "author": "Kenney Vleugels / www.kenney.nl",
+      "url": "https://opengameart.org/content/51-ui-sound-effects-buttons-switches-and-clicks",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "files": [
+        "snap1.ogg",
+        "clack1.ogg",
+        "snap2.ogg",
+        "clack2.ogg",
+        "snap3.ogg",
+        "clack3.ogg",
+        "snap4.ogg",
+        "clack4.ogg",
+        "travel1.ogg",
+        "tab1.ogg",
+        "travel2.ogg",
+        "tab2.ogg",
+        "travel3.ogg",
+        "tab3.ogg",
+        "empty1.ogg",
+        "empty2.ogg"
+      ],
+      "changes": "从 UI_SFX_Set.zip 取多段机械开关和点击声，重新组合按钮、轮盘与过渡音。 制作时做过均衡、起止衰减、峰值控制及 Ogg Vorbis 转换。",
+      "originals": {
+        "UI_SFX_Set.zip": {
+          "download": "https://opengameart.org/sites/default/files/UI_SFX_Set.zip",
+          "sha256": "66026b9e39859b85964dbb3ee7a2d1fc46a6a406bb3e97c8b0defee0e25fb369",
+          "members": [
+            "switch3.wav",
+            "switch22.wav",
+            "switch6.wav",
+            "switch17.wav",
+            "switch14.wav",
+            "switch34.wav",
+            "switch8.wav",
+            "switch24.wav",
+            "click1.wav",
+            "switch20.wav",
+            "switch21.wav",
+            "switch26.wav",
+            "switch12.wav",
+            "switch28.wav"
+          ]
+        }
+      }
+    },
+    {
+      "name": "50 CC0 Sci-Fi SFX",
+      "author": "rubberduck",
+      "url": "https://opengameart.org/content/50-cc0-sci-fi-sfx",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "files": [
+        "body1.ogg",
+        "body2.ogg",
+        "body3.ogg",
+        "body4.ogg",
+        "deep1.ogg",
+        "sweep1.ogg",
+        "blast1.ogg",
+        "deep2.ogg",
+        "sweep2.ogg",
+        "blast2.ogg",
+        "deep3.ogg",
+        "sweep3.ogg",
+        "blast3.ogg"
+      ],
+      "changes": "取游戏特效中的低频与气流段落，加工成厚重的起音和短尾。 制作时做过均衡、起止衰减、峰值控制及 Ogg Vorbis 转换。",
+      "originals": {
+        "sci-fi-sfx.zip": {
+          "download": "https://opengameart.org/sites/default/files/sci-fi-sfx.zip",
+          "sha256": "7824c08e54b5b68d6c70ced9d8fe9e47f86ce19c1d8d47d093e1dc1b579f78ec",
+          "members": [
+            "explosion_01.ogg",
+            "rocket_01.ogg"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Mechanical Sounds",
+      "author": "BMacZero / Brian MacIntosh",
+      "url": "https://opengameart.org/content/mechanical-sounds",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "files": [
+        "clack1.ogg",
+        "clack2.ogg",
+        "clack3.ogg",
+        "clack4.ogg",
+        "fast1.ogg",
+        "fast2.ogg",
+        "fast3.ogg",
+        "fast4.ogg",
+        "fast5.ogg",
+        "travel1.ogg",
+        "tab1.ogg",
+        "travel2.ogg",
+        "travel3.ogg",
+        "empty1.ogg",
+        "empty2.ogg"
+      ],
+      "changes": "用打字机、开关和机械制动音制作轮盘、切换、空槽与补充反馈。 制作时做过均衡、起止衰减、峰值控制及 Ogg Vorbis 转换。",
+      "originals": {
+        "lightclunk1.wav": {
+          "download": "https://opengameart.org/sites/default/files/lightclunk1.wav",
+          "sha256": "d5a2aa8764c02924f6ed6fbaad0c650ab2d57ec57a626cee9e6645f941dbc8fa",
+          "members": []
+        },
+        "lightclunk2.wav": {
+          "download": "https://opengameart.org/sites/default/files/lightclunk2.wav",
+          "sha256": "987be837a5941ded9a81572c319b9bf8f57d9f89741a5781fc7104adc87d60f5",
+          "members": []
+        },
+        "rattle1.wav": {
+          "download": "https://opengameart.org/sites/default/files/rattle1.wav",
+          "sha256": "65ae71cd800986e4e4c0c1a180221c0f240f6ffd9e306f8634c0335a5e3f039a",
+          "members": []
+        },
+        "mechanical2.wav": {
+          "download": "https://opengameart.org/sites/default/files/mechanical2.wav",
+          "sha256": "27b4b6c3517c90d635295fca48fccd747950f869d680c871662f26038c3665ef",
+          "members": []
+        },
+        "typewriter.wav": {
+          "download": "https://opengameart.org/sites/default/files/typewriter.wav",
+          "sha256": "f62eade0c6b597f9faa00406ff74924d61f75ff770b906e45b90388b81907bd3",
+          "members": []
+        },
+        "mechanical1.wav": {
+          "download": "https://opengameart.org/sites/default/files/mechanical1.wav",
+          "sha256": "de520ad93fa9f4df357b31a8fdef7778d8df994574c861f9337d5241fee5db33",
+          "members": []
+        }
+      }
+    },
+    {
+      "name": "Explosions",
+      "author": "EZduzziteh",
+      "url": "https://opengameart.org/content/explosions-4",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "files": [
+        "sweep1.ogg",
+        "blast1.ogg",
+        "sweep2.ogg",
+        "blast2.ogg",
+        "sweep3.ogg",
+        "blast3.ogg"
+      ],
+      "changes": "从游戏特效中截取低频冲击、空气声与扩散余响。 制作时做过均衡、起止衰减、峰值控制及 Ogg Vorbis 转换。",
+      "originals": {
+        "explosion2.ogg": {
+          "download": "https://opengameart.org/sites/default/files/explosion2.ogg",
+          "sha256": "74de6dfd2c58d23886e14785fee7b876c02ef463fe24bb1e9ccf411d6997e246",
+          "members": []
+        },
+        "explosion1_0.ogg": {
+          "download": "https://opengameart.org/sites/default/files/explosion1_0.ogg",
+          "sha256": "5fb4f29c68513ba69c8e4e4a0820596f609827435615a713b5a8487266f37401",
+          "members": []
+        },
+        "explosion3.ogg": {
+          "download": "https://opengameart.org/sites/default/files/explosion3.ogg",
+          "sha256": "ffacf6f1f6cc8deb364cec27b1b0abcb5191d8c6b4f5dfa5b58b27aef9f75b23",
+          "members": []
+        }
+      }
+    }
+  ]
+}

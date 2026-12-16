@@ -1,0 +1,729 @@
+{
+  "sources": [
+    {
+      "name": "Soft Hand Impacts",
+      "author": "JelloApocalypse",
+      "url": "https://freesound.org/people/JelloApocalypse/sounds/802602/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "download": "https://cdn.freesound.org/previews/802/802602_3501916-hq.mp3",
+      "sha256": "1f7c88eededc4a2ab1ac646b07658a0dc05b7ff2ae4c200c18bcfb32bad5672b",
+      "files": [
+        "palm1.ogg",
+        "press1.ogg",
+        "palm2.ogg",
+        "press2.ogg",
+        "palm3.ogg",
+        "press3.ogg"
+      ],
+      "changes": "掌心轻触表面的不同实录，保留指腹与掌根间的极短时差。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。"
+    },
+    {
+      "name": "Soft Impact - Pillow Hit",
+      "author": "KoimeMatsuchiya",
+      "license": "CC0-1.0",
+      "url": "https://freesound.org/people/KoimeMatsuchiya/sounds/872227/",
+      "download": "https://cdn.freesound.org/previews/872/872227_19256798-hq.mp3",
+      "sha256": "244a081dd0e32e77559e8f0ce6adf5a01b694fb9ac6413a494d9c277924d9d5f",
+      "files": [
+        "palm1.ogg",
+        "palm2.ogg",
+        "palm3.ogg"
+      ],
+      "changes": "枕头受压回弹，用作掌心的柔软衬底。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。"
+    },
+    {
+      "name": "Fabric flaps",
+      "author": "PelicanPolice",
+      "license": "CC0-1.0",
+      "url": "https://freesound.org/people/PelicanPolice/sounds/580967/",
+      "download": "https://cdn.freesound.org/previews/580/580967_13110737-hq.mp3",
+      "sha256": "585ac326d2337c785da3fc003b0f99548b0913a3b6883c83c068f7b2b386367c",
+      "files": [
+        "palm1.ogg",
+        "kick1.ogg",
+        "flick1.ogg",
+        "palm2.ogg",
+        "kick2.ogg",
+        "flick2.ogg",
+        "palm3.ogg",
+        "kick3.ogg",
+        "flick3.ogg"
+      ],
+      "changes": "棉衫抖开和收力的布纹。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。"
+    },
+    {
+      "name": "Soccer Kick.wav",
+      "author": "musita182",
+      "url": "https://freesound.org/people/musita182/sounds/261267/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "download": "https://cdn.freesound.org/previews/261/261267_2399519-hq.mp3",
+      "sha256": "a3528faad72f837bf06a9bc2f52a5a38d0df2fcf6346c2af2f198bd1069a725c",
+      "files": [
+        "kick1.ogg",
+        "kick2.ogg",
+        "kick3.ogg",
+        "football.ogg"
+      ],
+      "changes": "鞋面接触足球的起音和球皮振动。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。"
+    },
+    {
+      "name": "Large duffel bag drop",
+      "author": "vintage2005",
+      "license": "CC0-1.0",
+      "url": "https://freesound.org/people/vintage2005/sounds/438988/",
+      "download": "https://cdn.freesound.org/previews/438/438988_4807538-hq.mp3",
+      "sha256": "3e9a55c9ed66e61dc626287409321747f4252c5ce1d18157400f4f3ce1342819",
+      "files": [
+        "kick1.ogg",
+        "kick2.ogg",
+        "kick3.ogg"
+      ],
+      "changes": "旅行包落下和滑移的内层。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。"
+    },
+    {
+      "name": "Bag Drops.aif",
+      "author": "Anakronizm",
+      "license": "CC0-1.0",
+      "url": "https://freesound.org/people/Anakronizm/sounds/494615/",
+      "download": "https://cdn.freesound.org/previews/494/494615_10532031-hq.mp3",
+      "sha256": "54d1f1aaec1e2803603dd7ba98f4d0a1ba940b3f4488f4b48baa5d7eba15a760",
+      "files": [
+        "kick1.ogg",
+        "bag1.ogg",
+        "kick2.ogg",
+        "bag2.ogg",
+        "kick3.ogg",
+        "bag3.ogg"
+      ],
+      "changes": "背包放下时的搭扣和皮面声。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。"
+    },
+    {
+      "name": "Shoes scrapes on concrete",
+      "author": "LPA134",
+      "url": "https://freesound.org/people/LPA134/sounds/329514/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "download": "https://cdn.freesound.org/previews/329/329514_424694-hq.mp3",
+      "sha256": "1a71e04fc17e1401b38d103893573380edc85af9ff2946e5c445fb13d440aef0",
+      "files": [
+        "kick1.ogg",
+        "pivot1.ogg",
+        "kick2.ogg",
+        "pivot2.ogg",
+        "kick3.ogg",
+        "pivot3.ogg",
+        "paving1.ogg",
+        "paving2.ogg",
+        "paving3.ogg",
+        "paving4.ogg"
+      ],
+      "changes": "橡胶鞋底擦过粗糙地面。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。"
+    },
+    {
+      "name": "Body_Hit_Coat_Against_Wall.wav",
+      "author": "jcdecha",
+      "license": "CC0-1.0",
+      "url": "https://freesound.org/people/jcdecha/sounds/235451/",
+      "download": "https://cdn.freesound.org/previews/235/235451_3843719-hq.mp3",
+      "sha256": "41d655cf3c0cdb7b05ece9db2bc82cfefd2d2a4e543c520a7092e8228fff6ab7",
+      "files": [
+        "press1.ogg",
+        "press2.ogg",
+        "press3.ogg"
+      ],
+      "changes": "大衣接触墙面时的中低频。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。"
+    },
+    {
+      "name": "found matress hit.wav",
+      "author": "apinasaundi",
+      "license": "CC0-1.0",
+      "url": "https://freesound.org/people/apinasaundi/sounds/405705/",
+      "download": "https://cdn.freesound.org/previews/405/405705_2469791-hq.mp3",
+      "sha256": "625482f102bd40f22d5efc5ae3bcc7b252d2eb6ad7d6b41b2b8e89adda718558",
+      "files": [
+        "press1.ogg",
+        "press2.ogg",
+        "press3.ogg"
+      ],
+      "changes": "床垫回弹，仅保留低频支撑。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。"
+    },
+    {
+      "name": "Jacket/Cloth Rustle 7",
+      "author": "brandondelehoy",
+      "license": "CC0-1.0",
+      "url": "https://freesound.org/people/brandondelehoy/sounds/494793/",
+      "download": "https://cdn.freesound.org/previews/494/494793_4682121-hq.mp3",
+      "sha256": "d913afbc9af085d6bc2017fdabc07a75946e56480dcb6028d1382aa3320e9076",
+      "files": [
+        "press1.ogg",
+        "flick1.ogg",
+        "bag1.ogg",
+        "press2.ogg",
+        "flick2.ogg",
+        "bag2.ogg",
+        "press3.ogg",
+        "flick3.ogg",
+        "bag3.ogg"
+      ],
+      "changes": "夹克的细碎摩擦声。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。"
+    },
+    {
+      "name": "Foley_Whoosh_Clothes.wav",
+      "author": "Nox_Sound",
+      "license": "CC0-1.0",
+      "url": "https://freesound.org/people/Nox_Sound/sounds/495390/",
+      "download": "https://cdn.freesound.org/previews/495/495390_9250976-hq.mp3",
+      "sha256": "2b00c696b8028a79084cf54a120d12840241d05963d89fa21cc8b83b5c6a9230",
+      "files": [
+        "press1.ogg",
+        "press2.ogg",
+        "press3.ogg"
+      ],
+      "changes": "夹克经过话筒时的布料掠动。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。"
+    },
+    {
+      "name": "clothxtra foley flap.wav",
+      "author": "martian",
+      "license": "CC0-1.0",
+      "url": "https://freesound.org/people/martian/sounds/19290/",
+      "download": "https://cdn.freesound.org/previews/19/19290_84709-hq.mp3",
+      "sha256": "109e617356df17540972ee460bc774c41aacf42e290ad3af8f50e6ddd3351b34",
+      "files": [
+        "flick1.ogg",
+        "flick2.ogg",
+        "flick3.ogg"
+      ],
+      "changes": "衣袖翻动和收势的轻响。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。"
+    },
+    {
+      "name": "Impact Sounds · footstep_concrete",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "url": "https://kenney.nl/assets/impact-sounds",
+      "files": [
+        "pivot1.ogg",
+        "pivot2.ogg",
+        "pivot3.ogg",
+        "road1.ogg",
+        "paving1.ogg",
+        "road2.ogg",
+        "paving2.ogg",
+        "road3.ogg",
+        "paving3.ogg",
+        "road4.ogg",
+        "paving4.ogg"
+      ],
+      "changes": "水泥地鞋底实录，分离脚跟与脚尖。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。"
+    },
+    {
+      "name": "Leather - Rub & creaks",
+      "author": "Vrymaa",
+      "license": "CC0-1.0",
+      "url": "https://freesound.org/people/Vrymaa/sounds/734630/",
+      "download": "https://cdn.freesound.org/previews/734/734630_13973196-hq.mp3",
+      "sha256": "dfa15b16adb6f3b89678ae6aead1f79c33d37dbd2c1d19752b7fb2bec068c166",
+      "files": [
+        "bag1.ogg",
+        "bag2.ogg",
+        "bag3.ogg"
+      ],
+      "changes": "截出皮革受力时的短小摩擦。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。"
+    },
+    {
+      "name": "Beads - Manipulation",
+      "author": "Vrymaa",
+      "url": "https://freesound.org/people/Vrymaa/sounds/807390/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "download": "https://cdn.freesound.org/previews/807/807390_13973196-hq.mp3",
+      "sha256": "91399af6964e47d950a0648d941e9dc71fc2b407adfb633a1cda8937505764ff",
+      "files": [
+        "bag1.ogg",
+        "detent1.ogg",
+        "bag2.ogg",
+        "detent2.ogg",
+        "bag3.ogg",
+        "detent3.ogg"
+      ],
+      "changes": "串珠沿绳线移动的小响声。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。"
+    },
+    {
+      "name": "Bracelets jingling.wav",
+      "author": "_lourii",
+      "url": "https://freesound.org/people/_lourii/sounds/491749/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "download": "https://cdn.freesound.org/previews/491/491749_9624076-hq.mp3",
+      "sha256": "6a4d17ce81445f28c407dd0c7dea2742c5cac513485103a3c076f64cb17bc88a",
+      "files": [
+        "bead1.ogg",
+        "bead2.ogg",
+        "bead3.ogg"
+      ],
+      "changes": "手链与珠饰的轻响。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。"
+    },
+    {
+      "name": "glass beads 02.wav",
+      "author": "Anthousai",
+      "url": "https://freesound.org/people/Anthousai/sounds/399006/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "download": "https://cdn.freesound.org/previews/399/399006_5923045-hq.mp3",
+      "sha256": "e2849a74c18553ec15d7ac3d37842696281385fcb2f9ca6fe91f00e836f3ca6c",
+      "files": [
+        "bead1.ogg",
+        "bead2.ogg",
+        "bead3.ogg"
+      ],
+      "changes": "小串玻璃珠碰触。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。"
+    },
+    {
+      "name": "Wood_Knocks.aif",
+      "author": "RutgerMuller",
+      "url": "https://freesound.org/people/RutgerMuller/sounds/103998/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "download": "https://cdn.freesound.org/previews/103/103998_179538-hq.mp3",
+      "sha256": "efb320d043007ae1accea17c0f65756d93c72209937030710082469ab944bf66",
+      "files": [
+        "wood1.ogg",
+        "pot1.ogg",
+        "fruit1.ogg",
+        "detent1.ogg",
+        "wood2.ogg",
+        "pot2.ogg",
+        "fruit2.ogg",
+        "detent2.ogg",
+        "wood3.ogg",
+        "pot3.ogg",
+        "fruit3.ogg",
+        "detent3.ogg",
+        "door1.ogg",
+        "door2.ogg"
+      ],
+      "changes": "木件受到敲击的多次近距离实录。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。"
+    },
+    {
+      "name": "Wooden blocks falling.wav",
+      "author": "sophiehall3535",
+      "url": "https://freesound.org/people/sophiehall3535/sounds/245919/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "download": "https://cdn.freesound.org/previews/245/245919_4361022-hq.mp3",
+      "sha256": "dbb9a28d50a4808fce3f9e58ae1b9e071a726de473e708df6ece08cbbf518bcf",
+      "files": [
+        "wood1.ogg",
+        "wood2.ogg",
+        "wood3.ogg",
+        "crack1.ogg",
+        "crack2.ogg"
+      ],
+      "changes": "木块倾倒时散落和滚动的细节。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。"
+    },
+    {
+      "name": "Scrap metal dropping / crashing",
+      "author": "SamsterBirdies",
+      "url": "https://freesound.org/people/SamsterBirdies/sounds/587443/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "preview": "https://cdn.freesound.org/previews/587/587443_5487341-hq.mp3",
+      "sha256": "81f7685390fe1e17d1a9f59fbc6420fc40c27b2f2516c1ed2576990a649c9d19",
+      "files": [
+        "metal1.ogg",
+        "metal2.ogg",
+        "metal3.ogg"
+      ],
+      "changes": "金属零件落地的局部，缩短高频余响。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。"
+    },
+    {
+      "name": "Sheet Metal 6.wav",
+      "author": "ingudios",
+      "url": "https://freesound.org/people/ingudios/sounds/119490/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "preview": "https://cdn.freesound.org/previews/119/119490_1819253-hq.mp3",
+      "sha256": "987fddc3511dd9ab2bb294c51fff0cc65a77eb6a2a66a412ff421d897a5c3eab",
+      "files": [
+        "metal1.ogg",
+        "metal2.ogg",
+        "metal3.ogg"
+      ],
+      "changes": "金属薄片受力时的低频共振。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。"
+    },
+    {
+      "name": "Cup and Saucer",
+      "author": "bowlingballout",
+      "url": "https://freesound.org/people/bowlingballout/sounds/568757/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "download": "https://cdn.freesound.org/previews/568/568757_485650-hq.mp3",
+      "sha256": "40f9156302915f6f8ae5d501e1ce3d613cf4b14e0c658380ac6e63ecaaad018c",
+      "files": [
+        "pot1.ogg",
+        "pot2.ogg",
+        "pot3.ogg",
+        "shatter1.ogg",
+        "shatter2.ogg"
+      ],
+      "changes": "小杯放回碟面的轻磕。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。"
+    },
+    {
+      "name": "Tea Cup Clank.wav",
+      "author": "RossBell",
+      "url": "https://freesound.org/people/RossBell/sounds/389432/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "download": "https://cdn.freesound.org/previews/389/389432_5103176-hq.mp3",
+      "sha256": "1a44a9d50b32cbdf294d32b2713b468dbfeb5d81f8a267e50aba03f0ecd8daf2",
+      "files": [
+        "pot1.ogg",
+        "pot2.ogg",
+        "pot3.ogg"
+      ],
+      "changes": "两个茶杯的瓷沿碰触。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。"
+    },
+    {
+      "name": "basketball bounce.wav",
+      "author": "toddcircle",
+      "url": "https://freesound.org/people/toddcircle/sounds/451642/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "download": "https://cdn.freesound.org/previews/451/451642_9133009-hq.mp3",
+      "sha256": "a929399f009bb826386616e0d33ce5762005ab2d19a8c393ac7ca937f9022ae9",
+      "files": [
+        "fruit1.ogg",
+        "fruit2.ogg",
+        "fruit3.ogg",
+        "cone1.ogg",
+        "cone2.ogg",
+        "ball1.ogg",
+        "ball2.ogg",
+        "ball3.ogg"
+      ],
+      "changes": "球在软面弹起，按接触材质取不同频段。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。"
+    },
+    {
+      "name": "Floppy Bag Taps",
+      "author": "GammaGool",
+      "license": "CC0-1.0",
+      "url": "https://freesound.org/people/GammaGool/sounds/855307/",
+      "download": "https://cdn.freesound.org/previews/855/855307_8908475-hq.mp3",
+      "sha256": "4f142e73c23b00264d8d0f89cdffebf67ec09aa0f9e3dea740db13f107505e6c",
+      "files": [
+        "fruit1.ogg",
+        "fruit2.ogg",
+        "fruit3.ogg",
+        "cone1.ogg",
+        "cone2.ogg"
+      ],
+      "changes": "轻拍软包的回弹声，柔化瞬态。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。"
+    },
+    {
+      "name": "Different steps on wood, stone, leaves, gravel and mud",
+      "author": "TinyWorlds",
+      "license": "CC0-1.0",
+      "url": "https://opengameart.org/content/different-steps-on-wood-stone-leaves-gravel-and-mud",
+      "files": [
+        "road1.ogg",
+        "road2.ogg",
+        "road3.ogg",
+        "road4.ogg"
+      ],
+      "changes": "碎砾路面摩擦声。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。"
+    },
+    {
+      "name": "Foley_Elements_Wood_Breaking-Ply_StereoSP_192000.wav",
+      "author": "Sonicquinn",
+      "url": "https://freesound.org/people/Sonicquinn/sounds/518791/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "download": "https://cdn.freesound.org/previews/518/518791_8913961-hq.mp3",
+      "sha256": "6af93912de50835d56a9b1b9607ef0b8813106b6a6349803f9cffb83d27c9645",
+      "files": [
+        "crack1.ogg",
+        "crack2.ogg"
+      ],
+      "changes": "夹板断裂时较细的纤维声。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。"
+    },
+    {
+      "name": "snapped wood",
+      "author": "markdalderup",
+      "url": "https://freesound.org/people/markdalderup/sounds/624150/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "download": "https://cdn.freesound.org/previews/624/624150_4447831-hq.mp3",
+      "sha256": "95ac47eb8b878e0110a738642e0807a6a6c125bba833e0da86da0d91f861a5a9",
+      "files": [
+        "crack1.ogg",
+        "crack2.ogg"
+      ],
+      "changes": "干木折断时的短裂声。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。"
+    },
+    {
+      "name": "Tile Breaking",
+      "author": "Fission9",
+      "url": "https://freesound.org/people/Fission9/sounds/583310/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "download": "https://cdn.freesound.org/previews/583/583310_9395330-hq.mp3",
+      "sha256": "cae48490e1f980485e63aeef304ce3157ff468d50a8d835430b02c3b69f754df",
+      "files": [
+        "shatter1.ogg",
+        "shatter2.ogg"
+      ],
+      "changes": "瓷砖碎裂时的细节。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。"
+    },
+    {
+      "name": "ceramic cup shatters on tile floor",
+      "author": "geraldfiebig",
+      "url": "https://freesound.org/people/geraldfiebig/sounds/524999/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "download": "https://cdn.freesound.org/previews/524/524999_4438201-hq.mp3",
+      "sha256": "bdddd8950ca6b37941a328ec436d5cb193ec01040b28ae2cfa3e1e3db948e69c",
+      "files": [
+        "shatter1.ogg",
+        "shatter2.ogg"
+      ],
+      "changes": "瓷杯落地破裂及碎片散落。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。"
+    },
+    {
+      "name": "S06-09 Sliding wooden door; open close & lock.wav",
+      "author": "craigsmith",
+      "url": "https://freesound.org/people/craigsmith/sounds/675875/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "download": "https://cdn.freesound.org/previews/675/675875_2524442-hq.mp3",
+      "sha256": "d8fa07f30f8e493cc1e08263b4a45c5e1fd2e1431f3e241cc93ad9d59d0d2a3c",
+      "files": [
+        "door1.ogg",
+        "door2.ogg"
+      ],
+      "changes": "木制推拉门上的滚动与停止声。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。"
+    },
+    {
+      "name": "Book Page Turn",
+      "author": "Kodack",
+      "url": "https://freesound.org/people/Kodack/sounds/256475/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "download": "https://cdn.freesound.org/previews/256/256475_2276808-hq.mp3",
+      "sha256": "99c0ffb127dfc64214c6ecd5d30f2a5deb3f2419328e5a54f7c070f2e341cd71",
+      "files": [
+        "ink1.ogg",
+        "ink2.ogg",
+        "paper1.ogg",
+        "paper2.ogg"
+      ],
+      "changes": "纸页翻动及摩擦声。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。"
+    },
+    {
+      "name": "Leather Gloves Clench Fist",
+      "author": "Err0rC0de",
+      "license": "CC0-1.0",
+      "url": "https://freesound.org/people/Err0rC0de/sounds/704770/",
+      "download": "https://cdn.freesound.org/previews/704/704770_6012783-hq.mp3",
+      "sha256": "7517e1fb0e664665208eb082c696b9531459a096f98ae47680c28e6e57c69820",
+      "files": [
+        "ink1.ogg",
+        "ink2.ogg"
+      ],
+      "changes": "截取软革握紧的摩擦声。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。"
+    },
+    {
+      "name": "Drinking.wav",
+      "author": "170026",
+      "url": "https://freesound.org/people/170026/sounds/407733/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "download": "https://cdn.freesound.org/previews/407/407733_7159146-hq.mp3",
+      "sha256": "eb02e9f7e249c86cea2d59e662a079fbb55cbfa0da3416f1196f1829777c818d",
+      "files": [
+        "sip1.ogg",
+        "sip2.ogg"
+      ],
+      "changes": "从数次喝水声中截取两个短片段。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。"
+    },
+    {
+      "name": "Pouring Boiling Water into Cup",
+      "author": "Erbsland-Music",
+      "url": "https://freesound.org/people/Erbsland-Music/sounds/634133/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "download": "https://cdn.freesound.org/previews/634/634133_522747-hq.mp3",
+      "sha256": "4a3d6b45518b8054b04d1926dceb8b9b6d45d35ea1bdfdd253c92a62160d730a",
+      "files": [
+        "pour1.ogg",
+        "pour2.ogg"
+      ],
+      "changes": "茶杯里注入热水的两个片段。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。"
+    },
+    {
+      "name": "Coins.wav",
+      "author": "Rainkiljoy",
+      "url": "https://freesound.org/people/Rainkiljoy/sounds/268824/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "download": "https://cdn.freesound.org/previews/268/268824_5101841-hq.mp3",
+      "sha256": "977d6b04fbf27e24f38a24d55e894a8b92d193bfce0cfa58d76432ee2076906b",
+      "files": [
+        "coin1.ogg"
+      ],
+      "changes": "分离木桌上几枚硬币的起音。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。"
+    },
+    {
+      "name": "Two falling coins - Short",
+      "author": "Wastefield",
+      "url": "https://freesound.org/people/Wastefield/sounds/692071/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "download": "https://cdn.freesound.org/previews/692/692071_15046244-hq.mp3",
+      "sha256": "962d375ac2ebec95beb30028b4e568147526e848f899722812c24f831dc90417",
+      "files": [
+        "coin2.ogg"
+      ],
+      "changes": "硬币落在木桌上时的连续小跳。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。"
+    },
+    {
+      "name": "pigeons flying wings noise.wav",
+      "author": "5ro4",
+      "url": "https://freesound.org/people/5ro4/sounds/701283/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "download": "https://cdn.freesound.org/previews/701/701283_1629501-hq.mp3",
+      "sha256": "fa59eaece695a97cb23ca3e911e44281c51f93187dbaa6a63b669938dfcb2a33",
+      "files": [
+        "flap1.ogg",
+        "flap2.ogg"
+      ],
+      "changes": "两段鸽群振翅声，缩短尾音。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。"
+    },
+    {
+      "name": "Koshi Wind Chime",
+      "author": "Kinoton",
+      "url": "https://freesound.org/people/Kinoton/sounds/376001/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "download": "https://cdn.freesound.org/previews/376/376001_2247456-hq.mp3",
+      "sha256": "91b6b5e647c09d056e2aac2123162401b51859271dce5326f8ae0dcebfd46b1e",
+      "files": [
+        "chime1.ogg",
+        "chime2.ogg"
+      ],
+      "changes": "竹筒内的金属风铃声。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。"
+    },
+    {
+      "name": "WOODEN WINDCHIMES.wav",
+      "author": "Alex_hears_things",
+      "url": "https://freesound.org/people/Alex_hears_things/sounds/412416/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "download": "https://cdn.freesound.org/previews/412/412416_2309965-hq.mp3",
+      "sha256": "be223fc0a2e18b9e405bf9ef00038b60bf05922f7dcaa4eb9a3e6bab697c621b",
+      "files": [
+        "bamboo1.ogg",
+        "bamboo2.ogg"
+      ],
+      "changes": "风吹竹管时的碰触。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。"
+    },
+    {
+      "name": "eau qui coule - water dripping",
+      "author": "vfrattaroli",
+      "url": "https://freesound.org/people/vfrattaroli/sounds/843505/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "download": "https://cdn.freesound.org/previews/843/843505_18399564-hq.mp3",
+      "sha256": "3079334334ffa2044e506eb57c9342eb0ed33d9ae7fbdbbc4bee3b67ffbedb9d",
+      "files": [
+        "drop1.ogg",
+        "drop2.ogg"
+      ],
+      "changes": "水滴接触积水。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。"
+    },
+    {
+      "name": "Drop - Water",
+      "author": "mattfinarelli",
+      "url": "https://freesound.org/people/mattfinarelli/sounds/533146/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "download": "https://cdn.freesound.org/previews/533/533146_7566729-hq.mp3",
+      "sha256": "f3df8a2665df78d57a6b3531f390fe0c2615672ec9ac219c7d16f55c2c2c0a0d",
+      "files": [
+        "bubble.ogg"
+      ],
+      "changes": "独立一滴水落下的水泡。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。"
+    },
+    {
+      "name": "rain dropping from a roof",
+      "author": "florianreichelt",
+      "url": "https://freesound.org/people/florianreichelt/sounds/434852/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "download": "https://cdn.freesound.org/previews/434/434852_6253486-hq.mp3",
+      "sha256": "a52aaa9a939d72ac1b2246371958248ce57663921d5ea1eee5c0a9ca49b85681",
+      "files": [
+        "eave1.ogg",
+        "eave2.ogg",
+        "eave3.ogg",
+        "runoff.ogg"
+      ],
+      "changes": "屋檐滴水，分离较清晰的单滴。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。"
+    },
+    {
+      "name": "Rain Droplets on Tin Roof",
+      "author": "moviebuffgavin",
+      "url": "https://freesound.org/people/moviebuffgavin/sounds/428889/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "download": "https://cdn.freesound.org/previews/428/428889_6028322-hq.mp3",
+      "sha256": "746711aae1eb5bc6754175b4f82482ea335ab7a4748c3a8cf663902318dd1d54",
+      "files": [
+        "roof1.ogg",
+        "roof2.ogg",
+        "roof3.ogg"
+      ],
+      "changes": "雨后树叶上的水滴落在铁皮屋檐。分段调速、均衡及包络处理，按动作分层后转为 Ogg Vorbis。"
+    },
+    {
+      "name": "Rain From Inside a Car Loop (2)",
+      "author": "OwlStorm",
+      "url": "https://freesound.org/people/OwlStorm/sounds/541290/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "download": "https://cdn.freesound.org/previews/541/541290_140737-hq.mp3",
+      "sha256": "3f021eb28dd0b02f2e925602d482d7e6c03c530e8f69d25689639fd1dc528913",
+      "files": [
+        "cabin.ogg"
+      ],
+      "changes": "从汽车内听到的顶棚与侧窗落雨。节选、滤波、响度调整和交叉衔接，转为 Ogg Vorbis。"
+    },
+    {
+      "name": "Soft Room Tone",
+      "author": "callmethefoo",
+      "url": "https://freesound.org/people/callmethefoo/sounds/744447/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "download": "https://cdn.freesound.org/previews/744/744447_14793871-hq.mp3",
+      "sha256": "0c0e38e634bae6e954c2cc451d331800cfb0b3c97cef5276d596f3e2aca9e1ec",
+      "files": [
+        "room.ogg"
+      ],
+      "changes": "木屋中低声压的立体声房间底噪。节选、滤波、响度调整和交叉衔接，转为 Ogg Vorbis。"
+    },
+    {
+      "name": "Cafe' Atmosphere.wav",
+      "author": "Nautzera",
+      "url": "https://freesound.org/people/Nautzera/sounds/478115/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "download": "https://cdn.freesound.org/previews/478/478115_9843966-hq.mp3",
+      "sha256": "a3203f179c442f8144ed10fde50bc467eaf7ea3948f65cc877e382f531ae47d4",
+      "files": [
+        "murmur.ogg"
+      ],
+      "changes": "咖啡厅内无配乐的底声，分别截取多段、打散语序和叠合，保留远桌交谈的群声。节选、滤波、响度调整和交叉衔接，转为 Ogg Vorbis。"
+    }
+  ]
+}

@@ -1,0 +1,412 @@
+{
+  "sources": [
+    {
+      "name": "轻碰 · 引擎盖与密封门体",
+      "author": "soundman9826, nmscher, RutgerMuller, egomassive",
+      "url": "https://freesound.org/people/soundman9826/sounds/410134/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "files": [
+        "tap1.ogg",
+        "tap2.ogg",
+        "tap3.ogg"
+      ],
+      "originalCredits": "car hood close / soundman9826 https://freesound.org/people/soundman9826/sounds/410134/\nCar_Hood-Open_metalic-hollow-springy.aif / nmscher https://freesound.org/people/nmscher/sounds/86233/\nCar Door Porter Closing Muffled.wav / RutgerMuller https://freesound.org/people/RutgerMuller/sounds/50698/\nCarDoor.ogg / egomassive https://freesound.org/people/egomassive/sounds/536734/\nCar_hood-Slam-hollow-metallic.aif / nmscher https://freesound.org/people/nmscher/sounds/86236/",
+      "originalSources": [
+        {
+          "name": "car hood close",
+          "author": "soundman9826",
+          "url": "https://freesound.org/people/soundman9826/sounds/410134/",
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "preview": "https://cdn.freesound.org/previews/410/410134_3598978-hq.mp3",
+          "sha256": "5df177cdc3088d93266127b516135a883056b37b733db1728a5e042ef4558b44"
+        },
+        {
+          "name": "Car_Hood-Open_metalic-hollow-springy.aif",
+          "author": "nmscher",
+          "url": "https://freesound.org/people/nmscher/sounds/86233/",
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "preview": "https://cdn.freesound.org/previews/86/86233_1188748-hq.mp3",
+          "sha256": "fe746a1f0af0ee7a652df42449e1e801501d45979547107f843903c10025f0d2"
+        },
+        {
+          "name": "Car Door Porter Closing Muffled.wav",
+          "author": "RutgerMuller",
+          "url": "https://freesound.org/people/RutgerMuller/sounds/50698/",
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "preview": "https://cdn.freesound.org/previews/50/50698_179538-hq.mp3",
+          "sha256": "8738a0bbd7f7834ff1e605567da7c383c6e7f8b24e9eaba3c04cec21c3305f03"
+        },
+        {
+          "name": "CarDoor.ogg",
+          "author": "egomassive",
+          "url": "https://freesound.org/people/egomassive/sounds/536734/",
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "preview": "https://cdn.freesound.org/previews/536/536734_1415754-hq.mp3",
+          "sha256": "b74034df16a79db3703171dadb8c37de277840f6b3028e25270f0e422114a12c"
+        },
+        {
+          "name": "Car_hood-Slam-hollow-metallic.aif",
+          "author": "nmscher",
+          "url": "https://freesound.org/people/nmscher/sounds/86236/",
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "preview": "https://cdn.freesound.org/previews/86/86236_1188748-hq.mp3",
+          "sha256": "1b530eb9937c7302e72eabcda80e86391165a6de76863738a9e09cc9a4ef13ae"
+        }
+      ],
+      "changes": "实录剪辑，分层错位混合、变速、限频、渐隐、调整响度、转为单声道 32 kHz Ogg Vorbis。",
+      "takes": {
+        "tap1.ogg": [
+          {
+            "id": 410134,
+            "start": 3.536,
+            "end": 3.956
+          },
+          {
+            "id": 86233,
+            "start": 1.649,
+            "end": 1.79
+          },
+          {
+            "id": 86236,
+            "start": 1.28,
+            "end": 1.73
+          }
+        ],
+        "tap2.ogg": [
+          {
+            "id": 50698,
+            "start": 0.249,
+            "end": 0.696
+          },
+          {
+            "id": 86233,
+            "start": 1.79,
+            "end": 2.077
+          },
+          {
+            "id": 536734,
+            "start": 0.572,
+            "end": 0.771
+          }
+        ],
+        "tap3.ogg": [
+          {
+            "id": 536734,
+            "start": 1.56,
+            "end": 1.848
+          },
+          {
+            "id": 410134,
+            "start": 3.54,
+            "end": 3.85
+          },
+          {
+            "id": 86233,
+            "start": 2.365,
+            "end": 2.76
+          }
+        ]
+      }
+    },
+    {
+      "name": "重碰 · 金属板冲击、引擎盖与五金件碰擦",
+      "author": "nmscher, soundman9826, egomassive, SamsterBirdies, belanhud",
+      "url": "https://freesound.org/people/nmscher/sounds/86236/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "files": [
+        "crunch1.ogg",
+        "crunch2.ogg",
+        "crunch3.ogg"
+      ],
+      "originalCredits": "Car_hood-Slam-hollow-metallic.aif / nmscher https://freesound.org/people/nmscher/sounds/86236/\ncar hood close / soundman9826 https://freesound.org/people/soundman9826/sounds/410134/\nCarDoor.ogg / egomassive https://freesound.org/people/egomassive/sounds/536734/\nScrap metal dropping / crashing / SamsterBirdies https://freesound.org/people/SamsterBirdies/sounds/587443/\nMetal Drag Short.mp3 / belanhud https://freesound.org/people/belanhud/sounds/543625/\nCar_Hood-Open_metalic-hollow-springy.aif / nmscher https://freesound.org/people/nmscher/sounds/86233/",
+      "originalSources": [
+        {
+          "name": "Car_hood-Slam-hollow-metallic.aif",
+          "author": "nmscher",
+          "url": "https://freesound.org/people/nmscher/sounds/86236/",
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "preview": "https://cdn.freesound.org/previews/86/86236_1188748-hq.mp3",
+          "sha256": "1b530eb9937c7302e72eabcda80e86391165a6de76863738a9e09cc9a4ef13ae"
+        },
+        {
+          "name": "car hood close",
+          "author": "soundman9826",
+          "url": "https://freesound.org/people/soundman9826/sounds/410134/",
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "preview": "https://cdn.freesound.org/previews/410/410134_3598978-hq.mp3",
+          "sha256": "5df177cdc3088d93266127b516135a883056b37b733db1728a5e042ef4558b44"
+        },
+        {
+          "name": "CarDoor.ogg",
+          "author": "egomassive",
+          "url": "https://freesound.org/people/egomassive/sounds/536734/",
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "preview": "https://cdn.freesound.org/previews/536/536734_1415754-hq.mp3",
+          "sha256": "b74034df16a79db3703171dadb8c37de277840f6b3028e25270f0e422114a12c"
+        },
+        {
+          "name": "Scrap metal dropping / crashing",
+          "author": "SamsterBirdies",
+          "url": "https://freesound.org/people/SamsterBirdies/sounds/587443/",
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "preview": "https://cdn.freesound.org/previews/587/587443_5487341-hq.mp3",
+          "sha256": "81f7685390fe1e17d1a9f59fbc6420fc40c27b2f2516c1ed2576990a649c9d19"
+        },
+        {
+          "name": "Metal Drag Short.mp3",
+          "author": "belanhud",
+          "url": "https://freesound.org/people/belanhud/sounds/543625/",
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "preview": "https://cdn.freesound.org/previews/543/543625_11979494-hq.mp3",
+          "sha256": "28f412b525988d2d8d27c4f71398586ea0579413b60d533a66c59f27f7bff6bd"
+        },
+        {
+          "name": "Car_Hood-Open_metalic-hollow-springy.aif",
+          "author": "nmscher",
+          "url": "https://freesound.org/people/nmscher/sounds/86233/",
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "preview": "https://cdn.freesound.org/previews/86/86233_1188748-hq.mp3",
+          "sha256": "fe746a1f0af0ee7a652df42449e1e801501d45979547107f843903c10025f0d2"
+        }
+      ],
+      "changes": "实录剪辑，分层错位混合、变速、限频、渐隐、调整响度、转为单声道 32 kHz Ogg Vorbis。",
+      "takes": {
+        "crunch1.ogg": [
+          {
+            "id": 86236,
+            "start": 1.05,
+            "end": 1.76
+          },
+          {
+            "id": 410134,
+            "start": 3.545,
+            "end": 3.877
+          },
+          {
+            "id": 587443,
+            "start": 0,
+            "end": 0.376
+          },
+          {
+            "id": 543625,
+            "start": 0.072,
+            "end": 0.447
+          }
+        ],
+        "crunch2.ogg": [
+          {
+            "id": 410134,
+            "start": 3.543,
+            "end": 3.962
+          },
+          {
+            "id": 86236,
+            "start": 1.047,
+            "end": 1.664
+          },
+          {
+            "id": 587443,
+            "start": 10.75,
+            "end": 11.246
+          },
+          {
+            "id": 86233,
+            "start": 1.289,
+            "end": 1.604
+          }
+        ],
+        "crunch3.ogg": [
+          {
+            "id": 536734,
+            "start": 1.548,
+            "end": 1.847
+          },
+          {
+            "id": 86236,
+            "start": 1.054,
+            "end": 1.715
+          },
+          {
+            "id": 587443,
+            "start": 4.687,
+            "end": 5.007
+          },
+          {
+            "id": 543625,
+            "start": 2.13,
+            "end": 2.561
+          }
+        ]
+      }
+    },
+    {
+      "name": "侧擦 · 混凝土与钢板摩擦",
+      "author": "Rvgerxini, belanhud, taure",
+      "url": "https://freesound.org/people/Rvgerxini/sounds/488901/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "files": [
+        "scrape1.ogg",
+        "scrape2.ogg"
+      ],
+      "originalCredits": "Metal scrape on concrete.mp3 / Rvgerxini https://freesound.org/people/Rvgerxini/sounds/488901/\nMetal Drag Short.mp3 / belanhud https://freesound.org/people/belanhud/sounds/543625/\nmetal soft scrape.wav / taure https://freesound.org/people/taure/sounds/341280/",
+      "originalSources": [
+        {
+          "name": "Metal scrape on concrete.mp3",
+          "author": "Rvgerxini",
+          "url": "https://freesound.org/people/Rvgerxini/sounds/488901/",
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "preview": "https://cdn.freesound.org/previews/488/488901_9453283-hq.mp3",
+          "sha256": "44e51309f4b59d21fe724880a9fb6ad9194c00e2f7f2f0f09b6dea0568ace3b0"
+        },
+        {
+          "name": "Metal Drag Short.mp3",
+          "author": "belanhud",
+          "url": "https://freesound.org/people/belanhud/sounds/543625/",
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "preview": "https://cdn.freesound.org/previews/543/543625_11979494-hq.mp3",
+          "sha256": "28f412b525988d2d8d27c4f71398586ea0579413b60d533a66c59f27f7bff6bd"
+        },
+        {
+          "name": "metal soft scrape.wav",
+          "author": "taure",
+          "url": "https://freesound.org/people/taure/sounds/341280/",
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "preview": "https://cdn.freesound.org/previews/341/341280_2940947-hq.mp3",
+          "sha256": "464163ddf6eec55cda539bdb2ce0ccad7580b13f67a705f33349d3ba4d9e783c"
+        }
+      ],
+      "changes": "实录剪辑，分层错位混合、变速、限频、渐隐、调整响度、转为单声道 32 kHz Ogg Vorbis。",
+      "takes": {
+        "scrape1.ogg": [
+          {
+            "id": 488901,
+            "start": 0.084,
+            "end": 0.817
+          },
+          {
+            "id": 543625,
+            "start": 0.064,
+            "end": 0.711
+          },
+          {
+            "id": 341280,
+            "start": 7.732,
+            "end": 8.61
+          }
+        ],
+        "scrape2.ogg": [
+          {
+            "id": 543625,
+            "start": 0.139,
+            "end": 0.976
+          },
+          {
+            "id": 488901,
+            "start": 0.372,
+            "end": 0.794
+          },
+          {
+            "id": 341280,
+            "start": 5.748,
+            "end": 6.745
+          }
+        ]
+      }
+    },
+    {
+      "name": "机械余震 · 机盖活动锁扣、铰链和金属回振",
+      "author": "nmscher, egomassive",
+      "url": "https://freesound.org/people/nmscher/sounds/86233/",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "files": [
+        "rattle1.ogg",
+        "rattle2.ogg"
+      ],
+      "originalCredits": "Car_Hood-Open_metalic-hollow-springy.aif / nmscher https://freesound.org/people/nmscher/sounds/86233/\nCar_hood-Slam-hollow-metallic.aif / nmscher https://freesound.org/people/nmscher/sounds/86236/\nCarDoor.ogg / egomassive https://freesound.org/people/egomassive/sounds/536734/",
+      "originalSources": [
+        {
+          "name": "Car_Hood-Open_metalic-hollow-springy.aif",
+          "author": "nmscher",
+          "url": "https://freesound.org/people/nmscher/sounds/86233/",
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "preview": "https://cdn.freesound.org/previews/86/86233_1188748-hq.mp3",
+          "sha256": "fe746a1f0af0ee7a652df42449e1e801501d45979547107f843903c10025f0d2"
+        },
+        {
+          "name": "Car_hood-Slam-hollow-metallic.aif",
+          "author": "nmscher",
+          "url": "https://freesound.org/people/nmscher/sounds/86236/",
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "preview": "https://cdn.freesound.org/previews/86/86236_1188748-hq.mp3",
+          "sha256": "1b530eb9937c7302e72eabcda80e86391165a6de76863738a9e09cc9a4ef13ae"
+        },
+        {
+          "name": "CarDoor.ogg",
+          "author": "egomassive",
+          "url": "https://freesound.org/people/egomassive/sounds/536734/",
+          "license": "CC0-1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "preview": "https://cdn.freesound.org/previews/536/536734_1415754-hq.mp3",
+          "sha256": "b74034df16a79db3703171dadb8c37de277840f6b3028e25270f0e422114a12c"
+        }
+      ],
+      "changes": "实录剪辑，分层错位混合、变速、限频、渐隐、调整响度、转为单声道 32 kHz Ogg Vorbis。",
+      "takes": {
+        "rattle1.ogg": [
+          {
+            "id": 86233,
+            "start": 1.258,
+            "end": 1.62
+          },
+          {
+            "id": 86236,
+            "start": 1.197,
+            "end": 1.751
+          },
+          {
+            "id": 536734,
+            "start": 0.565,
+            "end": 0.793
+          }
+        ],
+        "rattle2.ogg": [
+          {
+            "id": 86236,
+            "start": 1.143,
+            "end": 1.678
+          },
+          {
+            "id": 86233,
+            "start": 1.646,
+            "end": 1.994
+          },
+          {
+            "id": 86233,
+            "start": 2.367,
+            "end": 2.681
+          }
+        ]
+      }
+    }
+  ]
+}

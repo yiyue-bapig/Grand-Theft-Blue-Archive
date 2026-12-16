@@ -1,0 +1,15 @@
+.care-lock #scene{filter:saturate(.18) contrast(1.04)}
+.care-lock #overlay{visibility:hidden}
+.care-result{position:fixed;z-index:120;inset:0;display:grid;place-items:center;color:#ff7970;background:radial-gradient(ellipse at center,transparent 18%,#12091888 100%);pointer-events:none}
+.care-result[hidden]{display:none}
+.care-result.caught{color:#77dfff;background:radial-gradient(ellipse at center,transparent 18%,#081a3280)}
+.care-result:after{content:"";position:absolute;inset:0;background:#090f1a;opacity:var(--care-veil,0)}
+.care-strip{width:100%;padding:clamp(14px,3vh,34px) 14px;text-align:center;background:linear-gradient(90deg,#09132300,#090d19cd 28% 72%,#09132300);opacity:var(--care-copy,0)}
+.care-strip strong{display:block;margin:.05em 0 .125em;font:1000 clamp(52px,10vh,144px)/1.2 var(--campus-font);letter-spacing:.12em;text-indent:.12em;transform:skew(-9deg);text-shadow:0 .04em 0 #150f259c}
+.care-strip p,.care-strip small,.care-strip div,.care-result aside{font:700 clamp(14px,1.8vh,21px)/1.52 var(--campus-font);color:#fff;letter-spacing:.08em;margin:0;text-shadow:0 1px 3px #091323}
+.care-strip small{letter-spacing:.24em}
+.care-result.caught .care-strip{align-self:start;margin-top:4vh;padding-block:1vh}
+.care-result.caught .care-strip strong{font-size:clamp(30px,6.6vh,82px);line-height:1.1}
+.care-strip div{color:#ffe5a3;font-size:14px}
+.care-result aside{position:absolute;bottom:6%;right:5%;font-size:14px;opacity:var(--care-copy,0)}
+@media(prefers-reduced-motion:reduce){.care-lock #scene{filter:none}}

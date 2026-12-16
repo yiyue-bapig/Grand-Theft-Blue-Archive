@@ -1,0 +1,487 @@
+{
+  "license": "CC0-1.0",
+  "source": "https://polyhaven.com/license",
+  "maps": [
+    {
+      "layer": 0,
+      "id": "granite_tile_03",
+      "name": "Granite Tile 03",
+      "authors": [
+        "Charlotte Baglioni"
+      ],
+      "dimensions": [
+        1802.0000457763672,
+        1802.0000457763672
+      ],
+      "page": "https://polyhaven.com/a/granite_tile_03",
+      "sources": [
+        {
+          "channel": "arm",
+          "md5": "d89e9410243f41dfd4a31bb2c15585fd",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/granite_tile_03/granite_tile_03_arm_1k.jpg"
+        },
+        {
+          "channel": "Diffuse",
+          "md5": "00d37a8ed649c60d5d9f3f6d740e3bfb",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/granite_tile_03/granite_tile_03_diff_1k.jpg"
+        },
+        {
+          "channel": "nor_gl",
+          "md5": "446391b39eec599447a4ab8b9ca35eaf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/granite_tile_03/granite_tile_03_nor_gl_1k.jpg"
+        }
+      ]
+    },
+    {
+      "layer": 1,
+      "id": "slate_floor",
+      "name": "Slate Floor",
+      "authors": [
+        "Dimitrios Savva"
+      ],
+      "dimensions": [
+        2289.9999618530273,
+        2290.0002002716064
+      ],
+      "page": "https://polyhaven.com/a/slate_floor",
+      "sources": [
+        {
+          "channel": "arm",
+          "md5": "c7fa5d368c75c48237181ce0d4307915",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/slate_floor/slate_floor_arm_1k.jpg"
+        },
+        {
+          "channel": "Diffuse",
+          "md5": "33760bd0e0668f1ff92086a6cd9c38af",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/slate_floor/slate_floor_diff_1k.jpg"
+        },
+        {
+          "channel": "nor_gl",
+          "md5": "254a48926b0bbc6cf2266586e943e90e",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/slate_floor/slate_floor_nor_gl_1k.jpg"
+        }
+      ]
+    },
+    {
+      "layer": 2,
+      "id": "marble_01",
+      "name": "Marble 01",
+      "authors": [
+        "Rob Tuytel"
+      ],
+      "dimensions": [
+        1500,
+        1500
+      ],
+      "page": "https://polyhaven.com/a/marble_01",
+      "sources": [
+        {
+          "channel": "arm",
+          "md5": "51017a4e4f320c3b58763c66727d89c1",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_01/marble_01_arm_1k.jpg"
+        },
+        {
+          "channel": "Diffuse",
+          "md5": "04325ced5018eb8a2e598a4ef69cb176",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_01/marble_01_diff_1k.jpg"
+        },
+        {
+          "channel": "nor_gl",
+          "md5": "fa073d722cde733c1bd6cc6e8897c8e3",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_01/marble_01_nor_gl_1k.jpg"
+        }
+      ]
+    },
+    {
+      "layer": 3,
+      "id": "lacquered_cherry_wood",
+      "name": "Lacquered Cherry Wood",
+      "authors": [
+        "Jenelle van Heerden",
+        "Rico Cilliers"
+      ],
+      "dimensions": [
+        1000,
+        1000
+      ],
+      "page": "https://polyhaven.com/a/lacquered_cherry_wood",
+      "sources": [
+        {
+          "channel": "arm",
+          "md5": "ca68e9ae63893aa6b3610334142772fe",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/lacquered_cherry_wood/lacquered_cherry_wood_arm_1k.jpg"
+        },
+        {
+          "channel": "Diffuse",
+          "md5": "4e72bd6e1f2eff09528a50dc297d9a6c",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/lacquered_cherry_wood/lacquered_cherry_wood_diff_1k.jpg"
+        },
+        {
+          "channel": "nor_gl",
+          "md5": "3a29aa58639aa9c1ac757334da4ac1c1",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/lacquered_cherry_wood/lacquered_cherry_wood_nor_gl_1k.jpg"
+        }
+      ]
+    },
+    {
+      "layer": 4,
+      "id": "chinese_cedar_bark",
+      "name": "Chinese Cedar Bark",
+      "authors": [
+        "Charlotte Baglioni"
+      ],
+      "dimensions": [
+        2269.9999809265137,
+        2269.9999809265137
+      ],
+      "page": "https://polyhaven.com/a/chinese_cedar_bark",
+      "sources": [
+        {
+          "channel": "arm",
+          "md5": "f745994f024fd84db0fc6588601fba21",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/chinese_cedar_bark/chinese_cedar_bark_arm_1k.jpg"
+        },
+        {
+          "channel": "Diffuse",
+          "md5": "ad3d7d486f77b8d625ac74fc7d0ec04e",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/chinese_cedar_bark/chinese_cedar_bark_diff_1k.jpg"
+        },
+        {
+          "channel": "nor_gl",
+          "md5": "a91ed96087ef1ac90a6b6f55da5ae0aa",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/chinese_cedar_bark/chinese_cedar_bark_nor_gl_1k.jpg"
+        }
+      ]
+    },
+    {
+      "layer": 5,
+      "id": "grass_ground",
+      "name": "Grass Ground",
+      "authors": [
+        "Charlotte Baglioni"
+      ],
+      "dimensions": [
+        2509.999990463257,
+        2509.999990463257
+      ],
+      "page": "https://polyhaven.com/a/grass_ground",
+      "sources": [
+        {
+          "channel": "arm",
+          "md5": "e0499d084eaddc110671ebfee26bd941",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grass_ground/grass_ground_arm_1k.jpg"
+        },
+        {
+          "channel": "Diffuse",
+          "md5": "299047258586c762735b7284d3c662c3",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grass_ground/grass_ground_diff_1k.jpg"
+        },
+        {
+          "channel": "nor_gl",
+          "md5": "d518c5b2af6f2c0297bc807b351f511f",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grass_ground/grass_ground_nor_gl_1k.jpg"
+        }
+      ]
+    },
+    {
+      "layer": 6,
+      "id": "marble_cliff_03",
+      "name": "Marble Cliff 03",
+      "authors": [
+        "Amal Kumar"
+      ],
+      "dimensions": [
+        5748.3086585998535,
+        5748.3086585998535
+      ],
+      "page": "https://polyhaven.com/a/marble_cliff_03",
+      "sources": [
+        {
+          "channel": "arm",
+          "md5": "26ab82420e2e403d6bd738bfb65d3d59",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_cliff_03/marble_cliff_03_arm_1k.jpg"
+        },
+        {
+          "channel": "Diffuse",
+          "md5": "b9ed9b691903facfabace192214cc764",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_cliff_03/marble_cliff_03_diff_1k.jpg"
+        },
+        {
+          "channel": "nor_gl",
+          "md5": "1d253eb8a24972c81886de61ad95143e",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_cliff_03/marble_cliff_03_nor_gl_1k.jpg"
+        }
+      ]
+    },
+    {
+      "layer": 7,
+      "id": "white_plaster_02",
+      "name": "White Plaster 02",
+      "authors": [
+        "Rob Tuytel"
+      ],
+      "dimensions": [
+        1000,
+        1000
+      ],
+      "page": "https://polyhaven.com/a/white_plaster_02",
+      "sources": [
+        {
+          "channel": "arm",
+          "md5": "4a5a080e2421fac4fa602680bef4c8b1",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_plaster_02/white_plaster_02_arm_1k.jpg"
+        },
+        {
+          "channel": "Diffuse",
+          "md5": "7b10c2686bcfd76d1f309a20fd06b57e",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_plaster_02/white_plaster_02_diff_1k.jpg"
+        },
+        {
+          "channel": "nor_gl",
+          "md5": "55fc03203ebf1dc703a380fde93ff502",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_plaster_02/white_plaster_02_nor_gl_1k.jpg"
+        }
+      ]
+    },
+    {
+      "layer": 8,
+      "id": "clean_asphalt",
+      "name": "Clean Asphalt",
+      "authors": [
+        "Dimitrios Savva"
+      ],
+      "dimensions": [
+        2099.9999046325684,
+        2099.9999046325684
+      ],
+      "page": "https://polyhaven.com/a/clean_asphalt",
+      "sources": [
+        {
+          "channel": "arm",
+          "md5": "8a10fddc8c708e2415d2dc5592296b1c",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/clean_asphalt/clean_asphalt_arm_1k.jpg"
+        },
+        {
+          "channel": "Diffuse",
+          "md5": "7edccb95cbf72e63889baade8455f9e5",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/clean_asphalt/clean_asphalt_diff_1k.jpg"
+        },
+        {
+          "channel": "nor_gl",
+          "md5": "24dadd366637a722b59c19a672cbbcf6",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/clean_asphalt/clean_asphalt_nor_gl_1k.jpg"
+        }
+      ]
+    },
+    {
+      "layer": 9,
+      "id": "metal_plate_02",
+      "name": "Metal Plate 02",
+      "authors": [
+        "Rob Tuytel"
+      ],
+      "dimensions": [
+        2000,
+        2000
+      ],
+      "page": "https://polyhaven.com/a/metal_plate_02",
+      "sources": [
+        {
+          "channel": "arm",
+          "md5": "ff6e0499763d76c76b1568b16f5f93f6",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate_02/metal_plate_02_arm_1k.jpg"
+        },
+        {
+          "channel": "Diffuse",
+          "md5": "531b7e067dc537e0b3c7962175e04ffd",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate_02/metal_plate_02_diff_1k.jpg"
+        },
+        {
+          "channel": "nor_gl",
+          "md5": "ce8198004fd9409f592a7f024be0c01e",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate_02/metal_plate_02_nor_gl_1k.jpg"
+        }
+      ]
+    },
+    {
+      "layer": 10,
+      "id": "marble_rock_02",
+      "name": "Marble Rock 02",
+      "authors": [
+        "Amal Kumar"
+      ],
+      "dimensions": [
+        2002.079963684082,
+        2002.0811557769775
+      ],
+      "page": "https://polyhaven.com/a/marble_rock_02",
+      "sources": [
+        {
+          "channel": "arm",
+          "md5": "41ccdb84a11c6b7b47352ed4e653e510",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_rock_02/marble_rock_02_arm_1k.jpg"
+        },
+        {
+          "channel": "Diffuse",
+          "md5": "10da23cf9e82abc7f47b5d77eccae94b",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_rock_02/marble_rock_02_diff_1k.jpg"
+        },
+        {
+          "channel": "nor_gl",
+          "md5": "d93a8d09f44ee46e7313a953659fb39e",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_rock_02/marble_rock_02_nor_gl_1k.jpg"
+        }
+      ]
+    },
+    {
+      "layer": 11,
+      "id": "concrete_layers",
+      "name": "Concrete Layers",
+      "authors": [
+        "Amal Kumar"
+      ],
+      "dimensions": [
+        1549.9999523162842,
+        1549.9999523162842
+      ],
+      "page": "https://polyhaven.com/a/concrete_layers",
+      "sources": [
+        {
+          "channel": "arm",
+          "md5": "86c95574382d38b8e1779d8eced23f92",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_layers/concrete_layers_arm_1k.jpg"
+        },
+        {
+          "channel": "Diffuse",
+          "md5": "9384ce7062ae93f065e579cec044931e",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_layers/concrete_layers_diff_1k.jpg"
+        },
+        {
+          "channel": "nor_gl",
+          "md5": "8f4dc6003b73c1f44806a686cb560a09",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_layers/concrete_layers_nor_gl_1k.jpg"
+        }
+      ]
+    },
+    {
+      "layer": 12,
+      "id": "rough_concrete",
+      "name": "Rough Concrete",
+      "authors": [
+        "Dimitrios Savva"
+      ],
+      "dimensions": [
+        1230.0000190734863,
+        1230.0000190734863
+      ],
+      "page": "https://polyhaven.com/a/rough_concrete",
+      "sources": [
+        {
+          "channel": "arm",
+          "md5": "298b19b5c072a077f4a951cd59874962",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_concrete/rough_concrete_arm_1k.jpg"
+        },
+        {
+          "channel": "Diffuse",
+          "md5": "82909f2db1e0453500703ae54e806f5c",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_concrete/rough_concrete_diff_1k.jpg"
+        },
+        {
+          "channel": "nor_gl",
+          "md5": "61f785d44cdbf0b9f3bc68e471177358",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_concrete/rough_concrete_nor_gl_1k.jpg"
+        }
+      ]
+    },
+    {
+      "layer": 13,
+      "id": "stone_pavers",
+      "name": "Stone Pavers",
+      "authors": [
+        "Amal Kumar"
+      ],
+      "dimensions": [
+        2000,
+        2000
+      ],
+      "page": "https://polyhaven.com/a/stone_pavers",
+      "sources": [
+        {
+          "channel": "arm",
+          "md5": "06dbe57b8e4bc3a94b3e85cdcbe500d5",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/stone_pavers/stone_pavers_arm_1k.jpg"
+        },
+        {
+          "channel": "Diffuse",
+          "md5": "f4105e343506abd2fbeca014fe62c22a",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/stone_pavers/stone_pavers_diff_1k.jpg"
+        },
+        {
+          "channel": "nor_gl",
+          "md5": "bcc54ee7f372d58789b28fbc56c0f417",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/stone_pavers/stone_pavers_nor_gl_1k.jpg"
+        }
+      ]
+    },
+    {
+      "layer": 14,
+      "id": "aerial_grass_rock",
+      "name": "Aerial Grass Rock",
+      "authors": [
+        "Rob Tuytel"
+      ],
+      "dimensions": [
+        15000,
+        15000
+      ],
+      "page": "https://polyhaven.com/a/aerial_grass_rock",
+      "sources": [
+        {
+          "channel": "arm",
+          "md5": "1f37fdb9b46b7fe34932ed9aa77df0bf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_grass_rock/aerial_grass_rock_arm_1k.jpg"
+        },
+        {
+          "channel": "Diffuse",
+          "md5": "e920ce36afd0abff000b8366d3d768d3",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_grass_rock/aerial_grass_rock_diff_1k.jpg"
+        },
+        {
+          "channel": "nor_gl",
+          "md5": "c8aa4c4f09b113cc7edef89ddeaccad9",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_grass_rock/aerial_grass_rock_nor_gl_1k.jpg"
+        }
+      ]
+    },
+    {
+      "layer": 15,
+      "id": "fine_grained_wood",
+      "name": "Fine Grained Wood",
+      "authors": [
+        "Rob Tuytel"
+      ],
+      "dimensions": [
+        600.0000238418579,
+        600.0000238418579
+      ],
+      "page": "https://polyhaven.com/a/fine_grained_wood",
+      "sources": [
+        {
+          "channel": "arm",
+          "md5": "e0d2eb48c2eb9c36af2786c8a10269ff",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/fine_grained_wood/fine_grained_wood_arm_1k.jpg"
+        },
+        {
+          "channel": "Diffuse",
+          "md5": "3db9decdde678e087e67ff99d30c0a73",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/fine_grained_wood/fine_grained_wood_col_1k.jpg"
+        },
+        {
+          "channel": "nor_gl",
+          "md5": "a9e33e87ea5c32945fc30553767b7046",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/fine_grained_wood/fine_grained_wood_nor_gl_1k.jpg"
+        }
+      ]
+    }
+  ]
+}

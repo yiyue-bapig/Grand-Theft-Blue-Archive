@@ -1,0 +1,88 @@
+{
+  "sources": [
+    {
+      "name": "Car_door_SFX",
+      "author": "looneybits",
+      "url": "https://opengameart.org/content/cardoorsfx",
+      "license": "CC0-1.0",
+      "files": [
+        "latch.ogg",
+        "close.ogg"
+      ],
+      "originals": {
+        "door_opening.wav": "3f8f458e388ca1e3f8ebc2e3b144655e4d53b377951556e12c9796dd2b6f029d",
+        "door_closing.wav": "0f5a47631d8705c583999998f75f4384d555fef3089a4ad61e0484800089576c"
+      },
+      "changes": "剪取、单声道混合、滤波、调整响度与转码。循环音已交叠衔接，事件音补了短淡入淡出。"
+    },
+    {
+      "name": "Car engine start up running and turning off.wav",
+      "author": "sound_catcher99",
+      "url": "https://freesound.org/people/sound_catcher99/sounds/425158/",
+      "license": "CC0-1.0",
+      "files": [
+        "starter.ogg",
+        "idle.ogg"
+      ],
+      "originals": {
+        "425158.mp3": "19b212593dcfff7035fab9da9f5b0bacdbb2d191f871ce5afb66c9e29c3f5ee7"
+      },
+      "changes": "剪取、单声道混合、滤波、调整响度与转码。循环音已交叠衔接，事件音补了短淡入淡出。"
+    },
+    {
+      "name": "Car Engine Contact Recording-Mini Cooper S 2019.wav",
+      "author": "TheLittleCrow",
+      "url": "https://freesound.org/people/TheLittleCrow/sounds/669618/",
+      "license": "CC0-1.0",
+      "files": [
+        "cruise.ogg",
+        "drive.ogg"
+      ],
+      "originals": {
+        "669618.mp3": "5f487dd82d5c4a75e44e651dcaa9c48617d36c0e475cb167987ebc57dba9f07d"
+      },
+      "changes": "剪取、单声道混合、滤波、调整响度与转码。循环音已交叠衔接，事件音补了短淡入淡出。"
+    },
+    {
+      "name": "Car Engine: Maserati GranTurismo Switch to Sport Mode and Launch",
+      "author": "myeclecticself",
+      "url": "https://freesound.org/people/myeclecticself/sounds/585215/",
+      "license": "CC0-1.0",
+      "files": [
+        "rumble.ogg",
+        "surge.ogg"
+      ],
+      "originals": {
+        "585215.mp3": "75ab505240f8449f348310c33d208f2077949ab87589059841034edc280d3d3e"
+      },
+      "changes": "剪取、单声道混合、滤波、调整响度与转码。循环音已交叠衔接，事件音补了短淡入淡出。"
+    },
+    {
+      "name": "honkhonk.wav",
+      "author": "Mihacappy",
+      "url": "https://freesound.org/people/Mihacappy/sounds/827215/",
+      "license": "CC0-1.0",
+      "files": [
+        "horn.ogg"
+      ],
+      "originals": {
+        "827215.mp3": "e6e738b2da0d9e77c176f005a6e20392bb4debd1fe423dba51c523b3cb57805d"
+      },
+      "changes": "剪取、单声道混合、滤波、调整响度与转码。循环音已交叠衔接，事件音补了短淡入淡出。"
+    },
+    {
+      "name": "Car tire squeal skid loop",
+      "author": "audible-edge (Tom Haigh), loop by qubodup",
+      "url": "https://opengameart.org/content/car-tire-squeal-skid-loop",
+      "license": "CC-BY-3.0",
+      "files": [
+        "skid.ogg"
+      ],
+      "originals": {
+        "tires_squal_loop.wav": "2b341cfa20987388fcca9fd91d8be5056cb6c6c54abc2a97846c2be5e5a4f604"
+      },
+      "changes": "剪取、单声道混合、滤波、调整响度与转码。循环音已交叠衔接，事件音补了短淡入淡出。",
+      "originalUrl": "https://freesound.org/people/audible-edge/sounds/71739/"
+    }
+  ]
+}

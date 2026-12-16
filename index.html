@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>GTA：山海经</title>
+<meta name="theme-color" content="#17121e">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%22-64%20-69%20128%20128%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23fff299%22%2F%3E%3Cstop%20offset%3D%22.5%22%20stop-color%3D%22%23ffca38%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23ffa023%22%2F%3E%3C%2FlinearGradient%3E%3Cpath%20id%3D%22s%22%20d%3D%22M0%20-52%2014.4%20-19.8%2049.5%20-16.1%2023.2%207.6%2030.6%2042.1%200%2024.4%20-30.6%2042.1%20-23.2%207.6%20-49.5%20-16.1%20-14.4%20-19.8Z%22%2F%3E%3C%2Fdefs%3E%3Cuse%20href%3D%22%23s%22%20transform%3D%22scale(1.23)%22%20fill%3D%22%23100e18%22%20stroke%3D%22%23100e18%22%20stroke-width%3D%224%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cuse%20href%3D%22%23s%22%20transform%3D%22translate(0%204)%20scale(1.038)%22%20fill%3D%22%23d0441a%22%2F%3E%3Cuse%20href%3D%22%23s%22%20fill%3D%22url(%23g)%22%2F%3E%3Cpath%20d%3D%22M0%20-52L-12%20-20L-49%20-16L-10%20-12Z%20M-30%2042L-19%207L-14%209Z%22%20fill%3D%22%23fff8bc%22%2F%3E%3Cpath%20d%3D%22M0%200L31%2042L0%2025Z%20M0%200L49%20-16L19%206Z%22%20fill%3D%22%23ec671d%22%20opacity%3D%22.62%22%2F%3E%3C%2Fsvg%3E">
+</head>
+<body>
+<canvas id="scene" aria-label="GTA：山海经 · 三维世界"></canvas>
+<main id="overlay"></main>
+<section id="loading" data-stage="0" aria-label="GTA：山海经">
+  <picture class="arrival">
+    <source media="(max-aspect-ratio: 20/13)" srcset="/covers/classic.webp">
+    <img id="arrivalScene" src="/art/arrival.webp" alt="GTA：山海经" fetchpriority="high">
+  </picture>
+  <footer class="loadInfo">
+    <div class="loadMessage">
+      <div class="loadKeys"><span><kbd>WASD</kbd> 移动</span><span><kbd>Shift</kbd> 奔跑</span><span><kbd>E</kbd> 互动</span><span><kbd>F</kbd> 上下载具</span><span><kbd>Tab</kbd> 装备轮盘</span><span><kbd>M</kbd> 地图</span><span><kbd>Esc</kbd> 菜单</span></div>
+      <div class="loadStatus" role="status"><span id="progress">准备漫游</span><b id="loadPercent">4%</b></div>
+    </div>
+    <div id="loadingRail" aria-hidden="true"><span></span></div>
+  </footer>
+</section>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>

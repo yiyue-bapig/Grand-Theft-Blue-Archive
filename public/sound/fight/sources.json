@@ -1,0 +1,203 @@
+{
+  "sources": [
+    {
+      "name": "Body_Hit_Coat_Against_Wall.wav",
+      "author": "jcdecha",
+      "license": "CC0-1.0",
+      "url": "https://freesound.org/people/jcdecha/sounds/235451/",
+      "download": "https://cdn.freesound.org/previews/235/235451_3843719-hq.mp3",
+      "sha256": "41d655cf3c0cdb7b05ece9db2bc82cfefd2d2a4e543c520a7092e8228fff6ab7",
+      "files": [
+        "hit1.wav",
+        "hit2.wav",
+        "hit3.wav",
+        "heavy1.wav",
+        "heavy2.wav",
+        "heavy3.wav",
+        "guard1.wav",
+        "guard2.wav",
+        "guard3.wav"
+      ],
+      "changes": "取大衣撞击墙面的三段短促接触声，剪出包覆感，调整音调、均衡和衰减，再与棉垫、袖口声错时混合。"
+    },
+    {
+      "name": "Soft Impact - Pillow Hit",
+      "author": "KoimeMatsuchiya",
+      "license": "CC0-1.0",
+      "url": "https://freesound.org/people/KoimeMatsuchiya/sounds/872227/",
+      "download": "https://cdn.freesound.org/previews/872/872227_19256798-hq.mp3",
+      "sha256": "244a081dd0e32e77559e8f0ce6adf5a01b694fb9ac6413a494d9c277924d9d5f",
+      "files": [
+        "hit1.wav",
+        "hit2.wav",
+        "hit3.wav"
+      ],
+      "changes": "取枕头压缩和回弹的中低频，作为接触声的柔软内层。分段变速与均衡后混入。"
+    },
+    {
+      "name": "Leather Gloves Clench Fist",
+      "author": "Err0rC0de",
+      "license": "CC0-1.0",
+      "url": "https://freesound.org/people/Err0rC0de/sounds/704770/",
+      "download": "https://cdn.freesound.org/previews/704/704770_6012783-hq.mp3",
+      "sha256": "7517e1fb0e664665208eb082c696b9531459a096f98ae47680c28e6e57c69820",
+      "files": [
+        "hit1.wav",
+        "hit2.wav",
+        "hit3.wav",
+        "heavy1.wav",
+        "heavy2.wav",
+        "heavy3.wav",
+        "guard1.wav",
+        "guard2.wav",
+        "guard3.wav"
+      ],
+      "changes": "裁取皮手套收紧时的细小摩擦声，调整速度与频带，作为护具压缩细节。"
+    },
+    {
+      "name": "Fabric flaps",
+      "author": "PelicanPolice",
+      "license": "CC0-1.0",
+      "url": "https://freesound.org/people/PelicanPolice/sounds/580967/",
+      "download": "https://cdn.freesound.org/previews/580/580967_13110737-hq.mp3",
+      "sha256": "585ac326d2337c785da3fc003b0f99548b0913a3b6883c83c068f7b2b386367c",
+      "files": [
+        "hit1.wav",
+        "hit2.wav",
+        "hit3.wav",
+        "heavy1.wav",
+        "heavy2.wav",
+        "heavy3.wav",
+        "fall1.wav",
+        "fall2.wav",
+        "cloth1.wav",
+        "cloth2.wav",
+        "cloth3.wav"
+      ],
+      "changes": "裁取多段抖动棉衫的实录，去掉多余空间尾音，变速后叠入衣摆和接触衣料声。"
+    },
+    {
+      "name": "Large duffel bag drop",
+      "author": "vintage2005",
+      "license": "CC0-1.0",
+      "url": "https://freesound.org/people/vintage2005/sounds/438988/",
+      "download": "https://cdn.freesound.org/previews/438/438988_4807538-hq.mp3",
+      "sha256": "3e9a55c9ed66e61dc626287409321747f4252c5ce1d18157400f4f3ce1342819",
+      "files": [
+        "heavy1.wav",
+        "heavy2.wav",
+        "heavy3.wav",
+        "fall1.wav",
+        "fall2.wav"
+      ],
+      "changes": "截取旅行袋着地时的闷响，按需要变速、滤波和错开落点。"
+    },
+    {
+      "name": "found matress hit.wav",
+      "author": "apinasaundi",
+      "license": "CC0-1.0",
+      "url": "https://freesound.org/people/apinasaundi/sounds/405705/",
+      "download": "https://cdn.freesound.org/previews/405/405705_2469791-hq.mp3",
+      "sha256": "625482f102bd40f22d5efc5ae3bcc7b252d2eb6ad7d6b41b2b8e89adda718558",
+      "files": [
+        "heavy1.wav",
+        "heavy2.wav",
+        "heavy3.wav"
+      ],
+      "changes": "截取床垫回弹，去除次声和多余尾音，仅用作低频衬底。"
+    },
+    {
+      "name": "Floppy Bag Taps",
+      "author": "GammaGool",
+      "license": "CC0-1.0",
+      "url": "https://freesound.org/people/GammaGool/sounds/855307/",
+      "download": "https://cdn.freesound.org/previews/855/855307_8908475-hq.mp3",
+      "sha256": "4f142e73c23b00264d8d0f89cdffebf67ec09aa0f9e3dea740db13f107505e6c",
+      "files": [
+        "guard1.wav",
+        "guard2.wav",
+        "guard3.wav"
+      ],
+      "changes": "截取轻敲充气包的弹性起音，降低音调，削弱尖锐高频，叠入布料和皮革声。"
+    },
+    {
+      "name": "clothxtra foley flap.wav",
+      "author": "martian",
+      "license": "CC0-1.0",
+      "url": "https://freesound.org/people/martian/sounds/19290/",
+      "download": "https://cdn.freesound.org/previews/19/19290_84709-hq.mp3",
+      "sha256": "109e617356df17540972ee460bc774c41aacf42e290ad3af8f50e6ddd3351b34",
+      "files": [
+        "guard1.wav",
+        "guard2.wav",
+        "guard3.wav",
+        "swing1.wav",
+        "swing2.wav",
+        "swing3.wav",
+        "cloth1.wav",
+        "cloth2.wav",
+        "cloth3.wav"
+      ],
+      "changes": "截取袖子甩动的不同段落，缩短起音及尾音，按动作长度变速，再与衣物摩擦声叠合。"
+    },
+    {
+      "name": "Bag Drops.aif",
+      "author": "Anakronizm",
+      "license": "CC0-1.0",
+      "url": "https://freesound.org/people/Anakronizm/sounds/494615/",
+      "download": "https://cdn.freesound.org/previews/494/494615_10532031-hq.mp3",
+      "sha256": "54d1f1aaec1e2803603dd7ba98f4d0a1ba940b3f4488f4b48baa5d7eba15a760",
+      "files": [
+        "fall1.wav",
+        "fall2.wav"
+      ],
+      "changes": "取真实背包落地和擦地的两次不同录音，处理包络、速度与频段，用于着地与重心移动。"
+    },
+    {
+      "name": "Bag Drop Soft Surface 1",
+      "author": "BenjaminNelan",
+      "license": "CC0-1.0",
+      "url": "https://freesound.org/people/BenjaminNelan/sounds/584442/",
+      "download": "https://cdn.freesound.org/previews/584/584442_1196020-hq.mp3",
+      "sha256": "9d5d8e1853ce1d8ddc919a327c91e565e52f16259f469dd59e93935546c42bca",
+      "files": [
+        "fall1.wav",
+        "fall2.wav"
+      ],
+      "changes": "取背包落在软垫上的两段声音，抑制低频风噪，分层安排二次着地时序。"
+    },
+    {
+      "name": "Foley_Whoosh_Clothes.wav",
+      "author": "Nox_Sound",
+      "license": "CC0-1.0",
+      "url": "https://freesound.org/people/Nox_Sound/sounds/495390/",
+      "download": "https://cdn.freesound.org/previews/495/495390_9250976-hq.mp3",
+      "sha256": "2b00c696b8028a79084cf54a120d12840241d05963d89fa21cc8b83b5c6a9230",
+      "files": [
+        "fall1.wav",
+        "fall2.wav",
+        "swing1.wav",
+        "swing2.wav",
+        "swing3.wav",
+        "cloth1.wav",
+        "cloth2.wav",
+        "cloth3.wav"
+      ],
+      "changes": "分别取夹克每次挥动的布料声，去除风压噪声，再与衣袖及衣料收势混合。"
+    },
+    {
+      "name": "Jacket/Cloth Rustle 7",
+      "author": "brandondelehoy",
+      "license": "CC0-1.0",
+      "url": "https://freesound.org/people/brandondelehoy/sounds/494793/",
+      "download": "https://cdn.freesound.org/previews/494/494793_4682121-hq.mp3",
+      "sha256": "d913afbc9af085d6bc2017fdabc07a75946e56480dcb6028d1382aa3320e9076",
+      "files": [
+        "swing1.wav",
+        "swing2.wav",
+        "swing3.wav"
+      ],
+      "changes": "裁取夹克摩擦声，用于擦过时的短暂衣料细节。"
+    }
+  ]
+}

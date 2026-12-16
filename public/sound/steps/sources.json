@@ -1,0 +1,108 @@
+{
+  "sources": [
+    {
+      "name": "Impact Sounds + Different steps on wood, stone, leaves, gravel and mud",
+      "author": "Kenney and TinyWorlds",
+      "url": "https://kenney.nl/assets/impact-sounds",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "files": [
+        "stone1.wav",
+        "stone2.wav",
+        "stone3.wav",
+        "stone4.wav",
+        "wood1.wav",
+        "wood2.wav",
+        "wood3.wav",
+        "wood4.wav",
+        "grass1.wav",
+        "grass2.wav",
+        "grass3.wav",
+        "grass4.wav"
+      ],
+      "additionalSources": [
+        {
+          "name": "Different steps on wood, stone, leaves, gravel and mud",
+          "author": "TinyWorlds",
+          "url": "https://opengameart.org/content/different-steps-on-wood-stone-leaves-gravel-and-mud",
+          "license": "CC0-1.0"
+        }
+      ],
+      "changes": "Mono PCM 16-bit, 32 kHz. Onsets trimmed, DC and subsonic rumble removed, attack and release faded, levels matched and transient peaks softened. Heel and surface takes layered at different timings and pitches. TinyWorlds second layer from https://opengameart.org/content/different-steps-on-wood-stone-leaves-gravel-and-mud"
+    },
+    {
+      "name": "Impact Sounds — footstep_carpet",
+      "author": "Kenney",
+      "url": "https://kenney.nl/assets/impact-sounds",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "files": [
+        "carpet1.wav",
+        "carpet2.wav",
+        "carpet3.wav",
+        "carpet4.wav"
+      ],
+      "changes": "Mono PCM 16-bit, 32 kHz. Onsets trimmed, DC and subsonic rumble removed, attack and release faded, levels matched and transient peaks softened. Four mixes of three distinct carpet sources, varied onset, pitch and low-pass."
+    },
+    {
+      "name": "Footsteps on different surfaces — fboots on aluminum ladder 01",
+      "author": "congusbongus, derived from Eelke",
+      "url": "https://opengameart.org/content/footsteps-on-different-surfaces",
+      "license": "CC-BY-3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "files": [
+        "metal1.wav",
+        "metal2.wav",
+        "metal3.wav",
+        "metal4.wav"
+      ],
+      "changes": "Mono PCM 16-bit, 32 kHz. Onsets trimmed, DC and subsonic rumble removed, attack and release faded, levels matched and transient peaks softened. Pack license https://creativecommons.org/licenses/by/3.0/ Original credits and licenses from footsteps/metal/license.txt — Derived from fboots on aluminum ladder 01 by Eelke\nhttps://freesound.org/people/Eelke/sounds/462598/\n\nhttp://creativecommons.org/licenses/by/3.0/",
+      "originalCredits": "Derived from fboots on aluminum ladder 01 by Eelke\nhttps://freesound.org/people/Eelke/sounds/462598/\n\nhttp://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "name": "Footsteps on different surfaces — footstep-concrete.wav and Squeaky footstep.wav",
+      "author": "congusbongus, derived from swuing and ceberation",
+      "url": "https://opengameart.org/content/footsteps-on-different-surfaces",
+      "license": "CC-BY-3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "files": [
+        "tile1.wav",
+        "tile2.wav",
+        "tile3.wav",
+        "tile4.wav"
+      ],
+      "changes": "Mono PCM 16-bit, 32 kHz. Onsets trimmed, DC and subsonic rumble removed, attack and release faded, levels matched and transient peaks softened. Pack license https://creativecommons.org/licenses/by/3.0/ Original credits and licenses from footsteps/tile/license.txt — Derived from footstep-concrete.wav by swuing\nhttp://www.freesound.org/people/swuing/sounds/38873/\n\nAnd Squeaky footstep.wav from ceberation\nhttps://freesound.org/people/ceberation/sounds/235524/\n\nhttp://creativecommons.org/licenses/by/3.0/",
+      "originalCredits": "Derived from footstep-concrete.wav by swuing\nhttp://www.freesound.org/people/swuing/sounds/38873/\n\nAnd Squeaky footstep.wav from ceberation\nhttps://freesound.org/people/ceberation/sounds/235524/\n\nhttp://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "name": "Footsteps on different surfaces — Water Footsteps and footstep-concrete.wav",
+      "author": "congusbongus, derived from EminYILDIRIM and swuing",
+      "url": "https://opengameart.org/content/footsteps-on-different-surfaces",
+      "license": "CC-BY-3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "files": [
+        "water1.wav",
+        "water2.wav",
+        "water3.wav",
+        "water4.wav"
+      ],
+      "changes": "Mono PCM 16-bit, 32 kHz. Onsets trimmed, DC and subsonic rumble removed, attack and release faded, levels matched and transient peaks softened. Pack license https://creativecommons.org/licenses/by/3.0/ Original credits and licenses from footsteps/water/license.txt — Derived from Water Footsteps by EminYILDIRIM\nhttps://freesound.org/people/EminYILDIRIM/sounds/608663/\n\nAnd footstep-concrete.wav by swuing\nhttp://www.freesound.org/people/swuing/sounds/38873/\n\nhttp://creativecommons.org/licenses/by/3.0/",
+      "originalCredits": "Derived from Water Footsteps by EminYILDIRIM\nhttps://freesound.org/people/EminYILDIRIM/sounds/608663/\n\nAnd footstep-concrete.wav by swuing\nhttp://www.freesound.org/people/swuing/sounds/38873/\n\nhttp://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "name": "Footsteps on different surfaces — Gravel Footsteps",
+      "author": "congusbongus, derived from Ali_6868",
+      "url": "https://opengameart.org/content/footsteps-on-different-surfaces",
+      "license": "CC-BY-3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "files": [
+        "sand1.wav",
+        "sand2.wav",
+        "sand3.wav",
+        "sand4.wav"
+      ],
+      "changes": "Mono PCM 16-bit, 32 kHz. Onsets trimmed, DC and subsonic rumble removed, attack and release faded, levels matched and transient peaks softened. Pack license https://creativecommons.org/licenses/by/3.0/ Original credits and licenses from footsteps/gravel/license.txt — Derived from Pack: Gravel Footsteps by Ali_6868\nhttps://freesound.org/people/Ali_6868/packs/21608/\n\nhttps://creativecommons.org/publicdomain/zero/1.0/",
+      "originalCredits": "Derived from Pack: Gravel Footsteps by Ali_6868\nhttps://freesound.org/people/Ali_6868/packs/21608/\n\nhttps://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ]
+}

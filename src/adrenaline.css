@@ -1,0 +1,87 @@
+.ax-stack,.ax-banner{
+  position:absolute;pointer-events:none;color:white;font:750 clamp(13px,1.48vh,17px)/1.32 var(--campus-font);
+  letter-spacing:.035em;font-variant-numeric:tabular-nums
+}
+.ax-stack{
+  top:var(--edge);right:var(--edge);max-width:min(30vw,248px);display:flex;
+  flex-direction:column;gap:10px;align-items:flex-end;filter:drop-shadow(0 3px 2px #11325548)
+}
+#stars:not([hidden])~.ax-stack{top:calc(var(--edge) + var(--heat-row))}
+.ax-stack>div{
+  background:linear-gradient(117deg,#183964ec,#145486e8 67%,#1766a3e8);
+  border:1px solid #b2eaffab;box-shadow:inset -4px 0 #65dbff;border-radius:14px 5px 14px 6px;
+  padding:.53em .92em .55em .8em;max-width:100%;box-sizing:border-box;overflow-wrap:anywhere
+}
+.ax-stack span{display:block;margin-top:6px;height:4px;border-radius:3px;background:#061e43a6;width:100%;overflow:hidden}
+.ax-stack span i{display:block;width:100%;height:100%;transform-origin:left;background:#6bf4ff}
+.ax-stack>.ax-heat{
+  display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:.3em;
+  width:var(--heat-size);max-width:none;padding:.33em .76em .47em;
+  border-radius:0 0 13px 5px;box-shadow:none;border-top-color:#ffffff2a
+}
+.ax-heat>span{grid-column:1/-1;background:#ffffff26}
+.ax-heat[data-phase=search]{background:linear-gradient(115deg,#063657f5,#05756ef2)}
+.ax-heat[data-phase=search] time{color:#a5ffdf}
+.ax-heat time{color:#aff8ff;font-weight:850;font-style:italic}
+.ax-stack .ax-heat[data-phase=close]{background:linear-gradient(120deg,#612344f5,#b41946f5)}
+.ax-heat[data-phase=close] time{color:white}
+.ax-heat[data-phase=close] i{background:#ffbd91}
+.ax-heat[data-phase=search] i{background:#94ff9e}
+.ax-combo{min-width:min(12em,100%)}
+.ax-combo div{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:0 .65em}
+.ax-combo small{display:block;color:#bbecff;font-weight:800}
+.ax-combo strong{font-size:1.93em;font-style:italic;font-weight:950;line-height:1.17}
+.ax-combo em{color:#ffe650;font-size:1.3em;font-weight:950;line-height:1}
+.ax-combo b{display:block;font-size:.9em;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.ax-earned{box-shadow:inset -4px 0 #ffe650!important}
+.ax-earned span i{background:#ffe650}
+.ax-banner{
+  top:var(--edge);left:50%;transform:translateX(-50%);max-width:min(42vw,550px);
+  width:max-content;padding:10px 28px 11px;text-align:center;box-sizing:border-box;overflow-wrap:anywhere;
+  border:2px solid white;border-radius:8px 22px 8px 19px;
+  background:linear-gradient(119deg,#1253a6ee 12%,#109ed7f2 80%,#2cd9f4e6);
+  box-shadow:inset 6px 0 #ffe747,0 4px 13px #12395b40
+}
+.ax-banner b{font-weight:950;font-size:1.2em;display:block;line-height:1.4;font-style:italic;text-shadow:0 2px 0 #003b7647}
+.ax-banner span{font-size:.92em;display:block;color:#f4fbff}
+/* Notices stay in the gap between the objective and the chase stack. */
+@media(min-width:721px){
+  body:has(.activity-strip:not([hidden])) :is(.ax-banner,#overlay #notice){max-width:min(29vw,540px)}
+  #overlay:has(#roam:not([hidden]) .ax-banner:not([hidden])) #notice{top:calc(var(--edge) + 88px)}
+}
+@media(max-height:655px),(max-width:840px){
+  .ax-stack,.ax-banner{font-size:12px}
+  .ax-stack{max-width:26vw;gap:6px}
+  .ax-stack>div{padding:6px 10px}
+  .ax-banner{max-width:38vw;top:11px;padding:6px 16px}
+  #overlay:has(#roam:not([hidden]) .ax-banner:not([hidden])) #notice{top:calc(var(--edge) + 70px)}
+}
+@media(max-height:680px) and (min-width:721px){
+  body:has(.ax-stack:not([hidden]),.ax-banner:not([hidden])) .activity-strip{max-width:32vw}
+}
+@media(max-width:720px){
+  .ax-stack{max-width:39vw}
+  .ax-banner{top:max(192px,25vh);max-width:77vw}
+  #overlay:has(#roam:not([hidden]) .ax-stack:not([hidden])) #notice,
+  body:has(.activity-strip:not([hidden])) #overlay #notice{top:max(192px,25vh)}
+  #overlay:has(#roam:not([hidden]) .ax-banner:not([hidden])) #notice{top:calc(max(192px,25vh) + 74px)}
+  .ax-combo strong{font-size:1.42em}
+  .ax-combo em{font-size:1.14em}
+}
+@media(max-height:490px){.ax-stack .ax-combo small,.ax-banner span{display:none}}
+@media(max-width:360px){
+  .activity-strip{left:10px;min-width:0;max-width:51vw}
+  .ax-stack{max-width:40vw}
+  .ax-stack .ax-heat{font-size:11px}
+}
+.ax-banner.ax-escape{
+  top:max(166px,28%);width:100%;max-width:none;border:0;border-radius:0;
+  background:linear-gradient(105deg,transparent 8%,#083a51d9 41%,#083a51d9 59%,transparent 92%);
+  box-shadow:none;padding:.68em 0 .83em
+}
+.ax-escape b{
+  color:#acffda;font-size:clamp(22px,3.6vh,44px);
+  letter-spacing:.22em;text-indent:.22em;text-shadow:0 2px 0 #07698e
+}
+.ax-escape span{font-weight:700;letter-spacing:.12em}
+@media(max-width:720px){.ax-banner.ax-escape{top:max(192px,25vh)}}

@@ -1,0 +1,12 @@
+#overlay #keybar [data-full]{
+  pointer-events:auto;white-space:nowrap;color:white;background:#097bbf;
+  padding:4px 10px;border-radius:6px;box-shadow:0 2px 0 #04568c
+}
+#overlay #keybar [data-full]:hover{background:#1266a7}
+:fullscreen #overlay #keybar [data-full],
+#overlay #roam-tools:has(#equipment:not([hidden])) [data-full]{display:none}
+#paper .paper-bottom [data-full]{justify-content:center;color:#1267ae}
+@media(max-width:510px){
+  #paper .paper-bottom button{font-size:13px;justify-content:center;padding:0 4px;gap:5px}
+  #paper .paper-bottom .ui-ic{display:none}
+}

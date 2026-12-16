@@ -1,0 +1,48 @@
+{
+  "sources": [
+    {
+      "name": "Sea and river wave sounds",
+      "author": "RandomMind",
+      "url": "https://opengameart.org/content/sea-and-river-wave-sounds",
+      "license": "CC0-1.0",
+      "files": [
+        "waves.ogg"
+      ],
+      "changes": "节选维斯瓦河实录 VistulaShort.mp3，削减风噪，交叉衔接成循环，调整响度并转为 Ogg Vorbis。"
+    },
+    {
+      "name": "Park ambiences",
+      "author": "Thimras",
+      "url": "https://opengameart.org/content/park-ambiences",
+      "license": "CC0-1.0",
+      "files": [
+        "fall.ogg",
+        "wind.ogg",
+        "birds.ogg"
+      ],
+      "changes": "节选 Adelaide 公园的低堰落水、林间鸟鸣和风声三条立体声录音，分别滤除低频扰动、交叉衔接、调整响度并转为 Ogg Vorbis。"
+    },
+    {
+      "name": "Rain (loopable)",
+      "author": "Ylmir",
+      "url": "https://opengameart.org/content/rain-loopable",
+      "license": "CC0-1.0",
+      "files": [
+        "rain.ogg"
+      ],
+      "changes": "节选 Rain OGG.zip 中 3.ogg 的窗前雨声，削减低频，交叉衔接、调整响度并转为 Ogg Vorbis。"
+    },
+    {
+      "name": "6 Short water splashes",
+      "author": "ezwa (submitted by qubodup)",
+      "url": "https://opengameart.org/content/6-short-water-splashes",
+      "license": "CC0-1.0",
+      "files": [
+        "splash1.ogg",
+        "splash2.ogg",
+        "splash3.ogg"
+      ],
+      "changes": "从 ezwa-water_splash.7z 选用 02、01、04 三个水花样本，裁切首尾、衰减边界、调整响度并转为 Ogg Vorbis。"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+#prism[hidden]{display:none}
+#prism{pointer-events:none;position:fixed;inset:0;display:grid;place-items:center;z-index:2;color:#fff;--hit:0;--a:0;--dust:0;--busy:1;--dry:0}
+#prism .reticle{width:clamp(40px,5.6vmin,70px);height:auto;overflow:visible;filter:drop-shadow(0 1px 1px #133558d9) drop-shadow(0 -1px 1px #185b99b5)}
+#prism .iris{fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;transform-origin:center;transform:scale(calc(1 - var(--a)*.36 + var(--dust)*.50));opacity:var(--busy)}
+#prism .bracket,#prism[data-style="5"] .cross,#prism[data-style="1"] .iris{display:none}
+#prism[data-style="5"] .bracket{display:block}
+#prism .reticle circle{stroke:#164377;stroke-width:.65;fill:rgb(255,calc(255 - 138*var(--dry)),calc(255 - 157*var(--dry)))}
+#prism[data-style="1"] .reticle circle{r:2.6px}
+#prism .ring-hit{fill:none;stroke:#79eeff;stroke-width:2.3;opacity:var(--hit);transform-origin:center;transform:scale(calc(1.42 - var(--hit)*.42))}
+#prism .refill{display:none;fill:none}
+#prism .impact-readout{position:absolute;top:calc(50% - 1.8em);left:calc(50% + clamp(24px,3vmin,40px));font:800 clamp(12px,1.66vmin,18px)/1.4 var(--campus-font);letter-spacing:.04em;color:#d1f8ff;text-shadow:0 1px 3px #14232f,0 -1px 2px #102338;white-space:nowrap}
+#prism .impact-readout.warning{color:#ffcaad}
+#prism.loading .refill{display:inline}
+#prism .refill path:last-child{stroke:var(--campus-cyan);stroke-dashoffset:var(--rest,100)}
+#prism.loading .reticle .iris{opacity:0}
+#prism .glass{position:absolute;inset:0;background:radial-gradient(circle at center,transparent 26vmin,#359cee10 36vmin,#22447445 42vmin,#0e2744ef 44.7vmin,#081b31 45.6vmin);display:none;place-items:center}
+#prism[data-mirror="yes"] .glass{display:grid;opacity:var(--a)}
+#prism .glass svg{width:90vmin;height:90vmin;color:#163453;filter:drop-shadow(0 0 1px #ffffff85)}
+#prism .scope-info{position:absolute;top:calc(50% + 39.5vmin);display:flex;align-items:center;padding:.45vmin .8vmin;gap:1vmin;background:linear-gradient(105deg,#225b8d,#16365af0);border:1px solid #85e5ff;border-radius:.55vmin;box-shadow:0 2px 7px #0a234567;transform:skewX(-8deg)}
+#prism .glass em{font:800 max(10px,1.48vmin) var(--campus-font);letter-spacing:.05em;color:#fafbfa}
+#prism .glass i{font:700 max(10px,1.45vmin) var(--campus-font);letter-spacing:.14em;color:#79eeff}
+#prism[data-mirror="yes"] .reticle .iris,#prism[data-mirror="yes"] .reticle circle{opacity:calc(1 - var(--a))}

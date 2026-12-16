@@ -1,0 +1,38 @@
+{
+  "name": "grand-theft-blue-archive",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "description": "Grand Theft Blue Archive · GTA：山海经 · 非官方同人沙盒项目",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yiyue-bapig/Grand-Theft-Blue-Archive.git"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "check:assets": "node tools/check-assets.mjs",
+    "check:surfaces": "node tools/procedural-check.mjs",
+    "test": "npm run typecheck && npm run check:assets && npm run check:surfaces",
+    "build": "npm run typecheck && node tools/package.mjs",
+    "sound:index": "node tools/pack-sound.mjs --write",
+    "verify:offline": "node tools/offline-check.mjs",
+    "verify:patrol": "node tools/offline-check.mjs --patrol",
+    "verify:dev": "node tools/offline-check.mjs --dev"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "0.12.0",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@types/three": "0.180.0",
+    "typescript": "5.9.3",
+    "vite": "7.3.8",
+    "sharp": "0.35.5",
+    "playwright": "1.62.1"
+  }
+}

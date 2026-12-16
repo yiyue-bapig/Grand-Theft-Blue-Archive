@@ -1,0 +1,43 @@
+.lg-round{
+  position:fixed;pointer-events:none;z-index:9;right:max(14px,2.75vw);top:50%;
+  width:396px;padding:16px 18px 14px;color:var(--campus-ink);overflow:hidden;border-radius:16px;
+  background:linear-gradient(127deg,transparent 72%,#76d5ff20 72% 80%,transparent 80%),linear-gradient(152deg,#fff,#e5f5fff7);
+  transform-origin:100% 50%;transform:translateY(-50%) scale(var(--lg-s,1));box-sizing:border-box;
+  font:14px/1.5 var(--campus-font);letter-spacing:.035em;
+  box-shadow:0 12px 32px #123a6840,0 0 0 2px #fff9,inset 0 0 0 1px #fff;backdrop-filter:blur(9px)
+}
+.lg-round header,.lg-round footer,.lg-controls,.lg-keys{display:flex;align-items:center;gap:12px}
+.lg-round header{
+  margin:-16px -18px 12px;padding:13px 18px;color:white;
+  background:linear-gradient(124deg,transparent 58%,#ffffff15 58% 71%,transparent 71% 73%,#ffffff14 73% 79%,transparent 79%),
+    linear-gradient(120deg,#21446b,#096fae 90%);
+}
+.lg-round footer{justify-content:space-between;color:var(--campus-muted);font-size:12px;margin-top:10px;border-top:1px dashed var(--campus-line);padding-top:10px}
+.lg-number{display:grid;place-items:center;width:39px;height:40px;background:linear-gradient(145deg,#ffffb6,var(--campus-sun));color:var(--campus-ink);font:800 italic 22px "Segoe UI",sans-serif;transform:skewX(-8deg);border-radius:7px;box-shadow:0 2px #dca340}
+.lg-round header small{font:600 12px/1.35 var(--campus-font);letter-spacing:.1em;color:#b7f2ff;display:block}
+.lg-name{font-size:22px;display:block;letter-spacing:.07em;line-height:1.35}
+.lg-counter{margin-left:auto;text-align:right;font-size:12px;color:var(--campus-sun);font-variant-numeric:tabular-nums}
+.lg-counter b{font:800 italic 26px/1.1 "Segoe UI",sans-serif}
+.lg-track{background:#c6e3f9;height:5px;margin-bottom:6px;border-radius:5px;overflow:hidden}
+.lg-bar{display:block;background:linear-gradient(90deg,#0b91f2,#23d9f0);height:100%;transition:width .16s}
+.lg-board{position:relative;overflow:hidden;background:var(--campus-navy);border-radius:8px;box-shadow:0 2px 5px #18467821}
+.lg-stage{width:360px;height:206px}
+.lg-stage canvas{display:block;width:100%;height:100%}
+.lg-result{position:absolute;inset:0;color:white;display:flex;justify-content:center;align-items:center;flex-direction:column;background:linear-gradient(120deg,#19436cee,#136daaeb);backdrop-filter:blur(3px)}
+.lg-star{color:var(--campus-sun);font-size:29px;letter-spacing:5px;text-shadow:0 2px #c7852b}
+.lg-grade{font-size:35px;font-style:italic;text-shadow:0 2px 4px #004f8299}
+.lg-best{font-size:14px;color:#aff6ff}
+.lg-say{line-height:1.55;font-size:15px;min-height:46px;margin:11px 0 5px;color:var(--campus-ink)}
+.lg-say[data-tone=ok]{color:#047866}.lg-say[data-tone=bad]{color:#bd4238}
+.lg-keys{gap:5px}
+.lg-round kbd{font:700 14px/1.55 var(--campus-font);color:var(--campus-ink);background:white;display:inline-block;min-width:22px;text-align:center;border-radius:4px;padding:0 5px;box-shadow:0 2px 0 #b3d3ef,0 0 0 1px #cce1f3}
+.lg-keys kbd{background:#157aca;color:#fff;box-shadow:0 2px 0 #16568f}
+.lg-hint{font-size:13px;color:#375e83}
+.playing-local #roam #tip,.playing-local #roam #keybar,.playing-local #roam #stars,.playing-local #notice{display:none}
+.guide-site{position:fixed;display:flex;flex-direction:column-reverse;align-items:center;z-index:4;transform:translate(-50%,-96%);pointer-events:none;filter:drop-shadow(0 2px 4px #12437866);font:700 13px/1.5 var(--campus-font);white-space:nowrap;letter-spacing:.06em}
+.guide-site i{height:28px;color:#64ebff}
+.guide-site span{padding:5px 11px;background:#f7fcfff5;box-shadow:inset 0 -3px #2bbaf5;color:var(--campus-ink);border-radius:6px;transform:skewX(-7deg)}
+.guide-site.guide-run span{letter-spacing:0;font:800 italic 15px "Segoe UI",sans-serif;background:#145796f5;color:white;padding:4px 10px}
+@media(max-width:840px){.lg-round{right:10px}}
+@media(max-aspect-ratio:1/1){.lg-round{top:auto;bottom:14px;right:50%;transform-origin:50% 100%;transform:translateX(50%) scale(var(--lg-s))}}
+@media(prefers-reduced-motion:reduce){.lg-bar{transition:none}}

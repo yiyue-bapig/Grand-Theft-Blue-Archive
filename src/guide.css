@@ -1,0 +1,67 @@
+.walk-guide,.walk-marker{
+  position:fixed;z-index:4;pointer-events:none;--nav-ink:#56dbff;
+  font-family:var(--campus-font);font-variant-numeric:tabular-nums
+}
+.walk-guide[hidden],.walk-marker[hidden],.cm-finish[hidden],.cm-routebar[hidden]{display:none!important}
+.walk-guide{
+  left:clamp(16px,2.5vw,36px);bottom:calc(clamp(12px,2.7vh,26px) + clamp(130px,min(23vh,17vw),208px) + 15px);
+  max-width:31vw;min-width:177px;color:var(--campus-ink);
+  background:linear-gradient(112deg,#fffffff7 61%,#e6f6fff7 61% 66%,#fafcfff7 66%);
+  border:1px solid #ffffffe6;border-radius:11px;box-shadow:0 3px 0 #7ab2e5ad,0 5px 14px #143c6347;
+  padding:8px 11px 8px 15px;font-size:clamp(12px,1.54vh,16px)
+}
+.walk-guide:before{
+  content:"";position:absolute;inset:8px auto 8px 4px;width:4px;border-radius:6px;background:var(--nav-ink);
+  box-shadow:inset 0 0 0 1px #136cb820
+}
+.walk-guide div{display:flex;align-items:center;gap:6px}
+.walk-guide svg{width:1.22em;height:1.22em;color:#0872bd;flex:none;transform:rotate(34deg)}
+.walk-guide b{letter-spacing:.05em;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.walk-guide span{margin-left:auto;padding:2px 7px;border-radius:6px;white-space:nowrap;background:var(--campus-navy);color:var(--nav-ink);font:italic 800 1em "Segoe UI",sans-serif}
+.walk-guide small{display:block;font-size:.84em;font-weight:600;color:#46688b;margin-top:4px;line-height:1.45;letter-spacing:.03em}
+.walk-marker{display:flex;align-items:center;justify-content:center;flex-direction:column;transform:translate(-50%,-100%);gap:6px;filter:drop-shadow(0 2px 3px #122f5b75)}
+.walk-marker div{width:24px;height:24px;position:relative}
+.walk-marker i{position:absolute;inset:2px;transform:rotate(45deg);border:2px solid white;background:#155285ed;border-radius:4px}
+.walk-marker u{position:absolute;inset:8px;transform:rotate(45deg);background:var(--nav-ink);border-radius:1px}
+.walk-marker.guide-end u{inset:6px}
+.walk-marker span{font:800 12px "Segoe UI",sans-serif;padding:2px 7px;color:var(--nav-ink);background:#193e66ee;border-radius:5px;white-space:nowrap}
+.walk-marker.guide-edge i,.walk-marker.guide-edge u{clip-path:polygon(50% 0,100% 100%,50% 79%,0 100%);background:var(--campus-navy);transform:none;inset:0;border:none}
+.walk-marker.guide-edge u{inset:4px;background:var(--nav-ink)}
+
+.cm-stage .cm-routebar{
+  position:absolute;right:90px;top:24px;z-index:4;background:#fffffff5;color:var(--cm-ink);
+  display:flex;align-items:center;padding:0 13px;height:42px;gap:9px;font-size:13px;line-height:1.3;
+  border-radius:9px;box-shadow:var(--cm-shadow);white-space:nowrap;max-width:calc(100% - 46px)
+}
+.cm-routebar b{color:#096ebd;max-width:17vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cm-routebar small{color:var(--cm-mute);letter-spacing:.03em;font-size:12px;border-left:1px solid var(--cm-line);padding-left:9px}
+.cm-routebar .cm-icon{width:16px}
+.cm-stage .cm-routebar:hover{background:#d7f7ff;color:#1264ad}
+.cm-detail .cm-buttons{display:flex;gap:7px;align-items:stretch;width:100%}
+.cm-detail .cm-buttons .cm-travel{flex:1;min-width:0;font-size:clamp(13px,1.46vh,16px);gap:5px;letter-spacing:.04em;line-height:1.25;padding:0 5px}
+.cm-buttons .cm-travel .cm-icon:last-child{display:none}
+.cm-buttons .cm-finish{
+  font-weight:800;gap:5px;padding:0 12px;color:#0967a8;font-size:14px;letter-spacing:.02em;white-space:nowrap;
+  border-radius:8px;background:#e4f4ff;box-shadow:inset 0 -3px #accfeb,inset 0 0 0 1px #add6f1
+}
+.cm-finish .cm-icon{width:17px}
+.cm-buttons .cm-finish:hover{background:#c8eeff}
+@media(max-height:680px){.cm-stage .cm-routebar{top:15px}}
+@media(max-width:1080px){
+  .cm-stage .cm-routebar{top:78px;left:26px;right:auto}
+  .cm-buttons .cm-travel .cm-icon{display:none}
+  .cm-buttons .cm-finish{padding:0 7px}
+}
+@media(max-width:675px),(max-aspect-ratio:9/10){
+  .cm-stage .cm-routebar{top:64px;left:14px;right:auto;height:34px}
+  .cm-routebar b{max-width:38vw}
+  .walk-guide{min-width:126px;max-width:42vw;padding-right:6px}
+  .walk-guide span{padding-inline:4px}
+  .walk-guide svg,.cm-buttons .cm-icon{display:none}
+  .cm-buttons .cm-finish{font-size:13px;padding:0 7px}
+  .cm-detail .cm-buttons .cm-travel{font-size:13px;padding:0 3px;letter-spacing:0}
+}
+@media(max-height:540px){
+  .walk-guide{bottom:calc(clamp(130px,min(23vh,17vw),208px) + 17px);font-size:11px;padding:5px 8px 5px 14px}
+  .walk-guide small{display:none}
+}

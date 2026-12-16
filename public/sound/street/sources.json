@@ -1,0 +1,44 @@
+{
+  "sources": [
+    {
+      "name": "S36-23 Man falling on car hood; foley.wav (USC Cinema collection)",
+      "author": "craigsmith",
+      "url": "https://freesound.org/people/craigsmith/sounds/675472/",
+      "license": "CC0-1.0",
+      "files": [
+        "hood1.ogg",
+        "hood2.ogg",
+        "hood3.ogg",
+        "hood4.ogg"
+      ],
+      "originalHash": "cd7464386dfaafcd3061e80e22ee68bea747d043d3a2eb12b0e25849d6b5249c",
+      "changes": "从原录音节选，去除底噪与过长的尾音，调整频率、响度及时间差。组合后做成单声道 Ogg 采样。"
+    },
+    {
+      "name": "One Heavy Thud (Southwestern Illinois College)",
+      "author": "AVstudent",
+      "url": "https://freesound.org/people/AVstudent/sounds/732783/",
+      "license": "CC0-1.0",
+      "files": [
+        "hood1.ogg",
+        "hood2.ogg",
+        "hood3.ogg",
+        "hood4.ogg"
+      ],
+      "originalHash": "1e48506e843671506fe8b154eeedee8786eb476d91a6e3a7f803b8285cae59b1",
+      "changes": "从原录音节选，去除底噪与过长的尾音，调整频率、响度及时间差。组合后做成单声道 Ogg 采样。"
+    },
+    {
+      "name": "Bag Drop Soft Surface 1",
+      "author": "BenjaminNelan",
+      "url": "https://freesound.org/people/BenjaminNelan/sounds/584442/",
+      "license": "CC0-1.0",
+      "files": [
+        "soft.ogg",
+        "slide.ogg"
+      ],
+      "originalHash": "9d5d8e1853ce1d8ddc919a327c91e565e52f16259f469dd59e93935546c42bca",
+      "changes": "从原录音节选，去除底噪与过长的尾音，调整频率、响度及时间差。组合后做成单声道 Ogg 采样。"
+    }
+  ]
+}
