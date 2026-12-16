@@ -384,6 +384,11 @@ export default function flight(h:Campus):Module{
     ripple(p.x,p.z,1);h.cue('splash',p,1)
   }
   h.on('flight:orbit',()=>{if(current&&!visual.move)orbit=1.36})
+  h.on('care:clearAircraft',()=>{
+    if(!current&&parked&&hull?.wear.disabled){
+      clearStand();parked=undefined;visual.remove()
+    }
+  })
   h.on('flight:repair',()=>{
     if(!hull)return
     hull.wear.reset()

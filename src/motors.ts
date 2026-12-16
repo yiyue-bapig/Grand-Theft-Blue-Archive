@@ -1552,6 +1552,25 @@ export class Fleet {
       }
     }
   }
+  refreshStreets(){
+    // recycle() removes from all; walk the stable pool and reuse normal
+    // hidden-bay respawns instead of creating a second car on the spot.
+    const policy=recoveryFor(this.city)
+    for(const car of this.roster.values()){
+      if(!car.body.active||car===this.active||car===this.transferCar||
+        car===this.courseCar||car.contactLock||car.awaitingPatrol)continue
+      const d=car.rig.root.userData,w=car.wear
+      if(d.locked||d.tethered||d.temporary||policy.retained(car))continue
+      if(w.disabled){this.recycle(car);continue}
+      if(d.garage||d.baseSpec||car.police||this.drivers.get(car)?.responding)continue
+      if(car.overturned||this.vacant.has(car)||this.borrowed.has(car))this.recycle(car)
+      else if(w.integrity<1||w.scars.length||w.lost||w.flat||w.engine||w.strut){
+        policy.forget(car)
+        w.reset()
+      }
+    }
+    for(const car of this.sinking.keys())this.endSink(car)
+  }
   private streetCondition(car:Car,dt:number,person:Person){
     const {wear,rig:{root:{userData:d}}}=car
     const home=this.home.get(car)

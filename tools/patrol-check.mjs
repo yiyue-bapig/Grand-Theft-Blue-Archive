@@ -121,7 +121,7 @@ export async function patrolChecks(page){
 
   })
   console.log('Dispatch, recovery, 30s boundary, one-star response, repeat hit, crowd and reset OK')
-  await page.reload({waitUntil:'domcontentloaded',timeout:60000})
+  await page.reload({waitUntil:'commit',timeout:150000})
   await page.waitForFunction(()=>window.lab?.game&&lab.studio.frameId>2,null,{timeout:150000})
   await page.evaluate(()=>{
     const {game:g}=lab,w=g.walker,f=g.fleet,h=g.live,life=g.life
@@ -170,4 +170,68 @@ export async function patrolChecks(page){
 
   })
   console.log('Street patrol, resident arrest and escort OK')
+  await careChecks(page)
+}
+
+// A skipped trip to the clinic and a full trip to the station must both
+// restore the entire map, including streets beyond the previous 100 m limit.
+export async function careChecks(page){
+  for(const kind of ['down','caught']){
+   await page.evaluate(kind=>{
+     const {game:g}=lab,h=g.live,w=g.walker,f=g.fleet,care=g.care
+     g.frame=()=>{};h.resume();g.input.clear();g.opt.remember=false;g.opt.traffic=0;f.trafficLevel(0)
+     g.opt.invincible=g.combat.invincible=false
+     const tick=n=>{for(let i=0;i<n;i++)g.simulate()}
+     const go=()=>{g.teleport(-35,.081,-62.18,Math.PI/2);tick(12)}
+     go()
+     const source=w.pos.clone(),near=(p)=>p.distanceToSquared(source)<65**2
+     const car=(id,x)=>{
+      const c=f.reserve(id);c.place(x,.081,-62.18,Math.PI/2);f.visible(c,true);c.halt()
+      if(!c.wear.wrecked)f.wreckNow(c)
+      return c
+     }
+     const c=car('sedan',-28),other=car('mini',103)
+     const poles=g.props.stands.filter(st=>st.pole&&near(st.home)&&!st.changed&&st.home.distanceTo(source)>10)
+     const pole=poles[0]
+     const distant=g.props.stands.find(st=>st.pole&&!st.changed&&st.home.distanceTo(source)>165)
+     for(const st of [pole,distant])st.pole.body.giveWay(1,0,17,4,0)
+     const state=()=>h.call('world:state').sites
+     const sites=state().filter(o=>!o.temporary)
+     const distance=o=>Math.hypot(o.x-source.x,o.z-source.z)
+     const localSites=sites.filter(o=>distance(o)<50).slice(0,7)
+     const remoteSites=sites.filter(o=>distance(o)>165).slice(0,5)
+     for(const o of [...localSites,...remoteSites])h.call('world:break',[o.x,o.y+.35,o.z],2.7,1,false)
+     const damaged=list=>state().some(o=>o.damage>0&&list.some(s=>s.id===o.id))
+     const obj=g.life.objects.find(o=>near(o.pos))
+     if(obj){obj.pos.x+=2;obj.toppled=true}
+     const check=(ok,what)=>{if(!ok)throw Error(kind+' recovery: '+what)}
+     check(c.wear.wrecked&&other.wear.wrecked&&pole.changed&&distant.changed&&damaged(localSites)&&damaged(remoteSites),'fixture setup')
+     const marks=g.fx.contacts.marks.marks
+     const track=(m,x)=>Object.assign(m,{x,z:-62.18,life:22,age:0})
+     const local=track(marks.at(-1),-36),far=track(marks.at(-2),105)
+     if(kind==='down')g.combat.hp=0
+     else h.call('heat:caught',12,3,false)
+     care.after()
+     if(care.event?.kind!==kind)throw Error('no outcome '+kind)
+     let restoredBefore=false
+     for(let i=0;i<345&&care.active;i++){
+       if(kind==='down'&&i===16)care.key('Space')
+       const r=care.clock(1/60)
+       if(r>0)g.simulate()
+       care.pose()
+       if(care.event&&!care.event.moved&&(!c.body.active||!c.wear.wrecked||!other.wear.wrecked))restoredBefore=true
+     }
+     check(!care.active&&!restoredBefore&&g.combat.hp===100,'transition')
+     check(local.life===0&&far.life===0,'tyre tracks')
+     const validate=()=>{
+       check(!c.body.active&&!c.wear.wrecked&&!other.body.active&&!other.wear.wrecked,'near and distant wrecks')
+       check(!pole.changed&&pole.pole.body.active&&!damaged(localSites)&&!obj?.changed,'street fixtures')
+       check(!distant.changed&&distant.pole.body.active&&!damaged(remoteSites),'distant fixtures')
+     }
+     validate()
+     go()
+     validate()
+   },kind)
+  }
+  console.log('Map-wide recovery on defeat and arrest OK')
 }

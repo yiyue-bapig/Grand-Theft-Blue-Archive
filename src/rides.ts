@@ -275,21 +275,27 @@ export class SideRides {
     return placed
   }
 
-  private returnPublic(r:Ride,eye:Vector3,dt:number){
+  restorePublic(eye:Vector3){
+    for(const r of this.all)if(r!==this.active&&r!==this.transferRide&&r.body.active)
+      this.returnPublic(r,eye,0,true)
+  }
+  private returnPublic(r:Ride,eye:Vector3,dt:number,immediate=false){
     if(r.action)return // A summoned special vehicle belongs to the player.
     const {home,pos,impact}=r
     const moved=(pos.x-home.x)**2+(pos.z-home.z)**2>.16**2||abs(angle(r.yaw-home.yaw))>.13
     const policy=recoveryFor(this.city)
-    if(!moved&&!impact?.fall||impact?.moving||r.pushX||r.pushZ){
+    const moving=impact?.moving||r.pushX||r.pushZ
+    if(moving?!immediate:!moved&&!impact?.fall){
       policy.forget(r)
       return
     }
-    if(!policy.ready(r,pos,dt,'cycle',eye))return
+    if(!immediate&&!policy.ready(r,pos,dt,'cycle',eye))return
     const {x,z,yaw}=home
     const y=r.kind==='boat'?WATER:this.space.ground(x,z,.55,r.body,false).height
     // Never choose a fallback pavement for automatic returns: keep the
     // existing pose until both the rack and the current spot are unseen.
-    if(!policy.canPlace(this.rack.set(x,y,z),eye,2.5)||
+    this.rack.set(x,y,z)
+    if((immediate?this.rack.distanceToSquared(eye)<9:!policy.canPlace(this.rack,eye,2.5))||
       policy.occupied(x,y,z,r.kind==='boat'?.83:.31,1.16,r.body,r.body.hd,yaw)||!this.clear(r,x,y,z,yaw))return
     this.reset(r)
   }

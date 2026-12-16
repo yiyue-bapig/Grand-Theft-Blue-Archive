@@ -160,6 +160,15 @@ export class RecoverySequence{
         g.combat.revive()
         g.lens.firstPerson=e.eye
         g.input.clear()
+        // Both the full sequence and the skip path reach this covered frame.
+        // Release vehicles before checking the original footprints of props.
+        g.fx.clear()
+        g.damageFX.clear()
+        g.fleet.refreshStreets()
+        h.call('care:clearAircraft')
+        g.rides.restorePublic(g.walker.pos)
+        g.props.restorePublic(g.walker.pos)
+        h.call('world:repair')
         h.call('care:arrived')
       }
     }

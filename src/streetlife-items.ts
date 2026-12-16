@@ -229,6 +229,12 @@ export class LooseItem {
     this.mesh.position.copy(this.home)
     if(this.type==='ball')this.mesh.position.y+=this.radius
   }
+  returnIfClear(eye?:T.Vector3){
+    const {x,y,z}=this.home,r=this.radius
+    if(eye&&eye.distanceToSquared(this.home)<(r+1.5)**2)return
+    if(!recoveryFor(this.city).occupied(x,y,z,r,this.height,this)&&!this.city.space.dynamic.some(b=>
+      b.active&&b.solid&&b.top>y&&b.bottom<y+this.height&&b.contains(x,z,r)))this.reset()
+  }
   snapshot():LoosePose{
     return {id:this.key,pos:this.pos.toArray(),vel:this.vel.toArray(),q:this.mesh.quaternion.toArray(),
       spin:this.spin,lean:this.lean,angular:this.angular,yaw:this.yaw,idle:this.idle,wet:this.wet,grounded:this.grounded,toppled:this.toppled}
@@ -417,11 +423,9 @@ export class LooseItem {
       }
     }
     if(this.toppled||this.wet||p.distanceToSquared(this.home)>.0036){
-      const policy=recoveryFor(this.city),{x,y,z}=this.home,r=this.radius
+      const policy=recoveryFor(this.city)
       this.idle=Math.min(30,this.idle+dt)
-      if(policy.ready(this,this.home,dt,'loose',person.pos,this.bundle)&&
-        !policy.occupied(x,y,z,r,this.height,this)&&!this.city.space.dynamic.some(b=>
-          b.active&&b.solid&&b.top>y&&b.bottom<y+this.height&&b.contains(x,z,r)))this.reset()
+      if(policy.ready(this,this.home,dt,'loose',person.pos,this.bundle))this.returnIfClear()
     }else if(this.idle>0){
       this.idle=0
       recoveryFor(this.city).forget(this)

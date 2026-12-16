@@ -110,6 +110,8 @@ export class PropWorld{
   private models:ReturnType<typeof modelLibrary>
   private stands:Stand[]=[]
   private blockedReturns=new Set<Stand>()
+  private careReturns=new Set<Stand>()
+  private careRetry=0
   private checkReturns=0
   private nextId=0
   private legacyForms=new Map<PropKind,PropForm>()
@@ -285,6 +287,7 @@ export class PropWorld{
   private clear(stand:Stand){
     recoveryFor(this.city).forget(stand)
     this.blockedReturns.delete(stand)
+    this.careReturns.delete(stand)
     this.portable=undefined
     for(const item of stand.pieces){
       this.release(item)
@@ -808,10 +811,12 @@ export class PropWorld{
   // Two fallen chairs can occupy one another's original spots. Coalesce
   // delayed checks, then restore a whole unobstructed subset atomically.
   // If a vehicle blocks B, any A that depends on B must keep waiting too.
-  private returnTogether(eye:T.Vector3){
-    const waiting=this.blockedReturns,recovery=recoveryFor(this.city),vacating=new Set<Body>()
+  private returnTogether(eye:T.Vector3,care=false){
+    const waiting=care?new Set(this.careReturns):this.blockedReturns
+    const recovery=recoveryFor(this.city),vacating=new Set<Body>()
     for(const st of waiting){
-      if(!st.changed||st.pinned||st.source||st.pieces.some(carried)||!recovery.stillHidden(st,st.home,st.pieces)){
+      if(!st.changed||st.pinned||st.source||st.pieces.some(carried)||!care&&!recovery.stillHidden(st,st.home,st.pieces)){
+        if(care)this.careReturns.delete(st)
         waiting.delete(st)
         continue
       }
@@ -826,6 +831,19 @@ export class PropWorld{
       }
     }while(waiting.size<size)
     for(const st of waiting)this.rebuild(st)
+  }
+  restorePublic(eye:T.Vector3){
+    for(let i=this.stands.length-1;i>=0;i--){
+      const st=this.stands[i]
+      if(!st.changed||st.pinned||st.pieces.some(carried))continue
+      // Thrown checkpoint signs expire. Authored placements and cargo stay.
+      if(st.expires)this.discard(st)
+      else if(!st.source)this.careReturns.add(st)
+    }
+    for(const o of this.loose)if(o.changed)o.returnIfClear(eye)
+    this.returnTogether(eye,true)
+    this.careRetry=this.now+.5
+    this.sample(1)
   }
   // No moving prop can leave this footprint while all native bodies sleep.
   // A hand preview or any wake-up restores the complete proxy neighborhood.
@@ -906,6 +924,14 @@ export class PropWorld{
         stand.primed=true
         for(const item of stand.pieces)this.wake(item)
       }
+    }
+    if(this.careReturns.size&&t>=this.careRetry&&!protectedMode){
+      const careRecovery=recoveryFor(this.city)
+      // A car or pedestrian may still occupy a lamp's socket at respawn.
+      // Stop forcing returns once the player is back at the scene.
+      for(const st of this.careReturns)if(st.home.distanceToSquared(eye)<22**2||careRecovery.inView(st.home,2))this.careReturns.delete(st)
+      this.returnTogether(eye,true)
+      this.careRetry=t+.5
     }
     if(this.blockedReturns.size&&t>=this.checkReturns){
       if(!protectedMode&&this.blockedReturns.size>1)this.returnTogether(eye)
